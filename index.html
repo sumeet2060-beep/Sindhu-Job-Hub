@@ -1156,7 +1156,13 @@ tailwind.config = {
     const EMAIL_ALERTS_KEY = 'sindhu_u_email_alerts_v1';
 
     function openEmailAlertModal() {}
-    function loadSavedEmailAlerts() {}
+    function loadSavedEmailAlerts() {
+      try {
+        const saved = JSON.parse(localStorage.getItem(EMAIL_ALERTS_KEY) || '[]');
+        if (Array.isArray(saved) && saved.length) {
+          mergeRemoteJobs_(saved);
+          renderJobBoard();
+        }
       } catch {}
     }
     
