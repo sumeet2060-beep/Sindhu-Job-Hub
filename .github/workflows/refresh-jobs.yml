@@ -1,0 +1,109 @@
+name: Refresh Sindhu Hyderabad Job Feed
+
+on:
+  schedule:
+    - cron: '0 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-jobs-json:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fetch public job feeds and merge email alerts
+        run: |
+          python - <<'EOF'
+          import json, urllib.request, urllib.parse, datetime, os
+
+          jobs = []
+          seen = set()
+
+          def add_job(j):
+              key = (j.get("company", "").lower(), j.get("role", "").lower())
+              if key in seen:
+                  return
+              seen.add(key)
+              jobs.append(j)
+
+          # Source 1: Arbeitnow (broader match for India/remote Java/Angular/Full-Stack)
+          try:
+              req = urllib.request.Request("https://www.arbeitnow.com/api/job-board-api", headers={"User-Agent": "Mozilla/5.0"})
+              with urllib.request.urlopen(req, timeout=20) as resp:
+                  data = json.loads(resp.read().decode("utf-8"))
+                  for item in data.get("data", [])[:200]:
+                      title = item.get("title", "")
+                      loc = item.get("location", "")
+                      blob = f"{title} {loc} {' '.join(item.get('tags', []))}".lower()
+                      if any(k in blob for k in ["java", "angular", "spring", "full stack", "fullstack", "software engineer", "india", "hyderabad"]):
+                          add_job({
+                              "id": f"arb-{item.get('slug', len(jobs))}",
+                              "type": "Product / GCC",
+                              "source": "Arbeitnow",
+                              "company": item.get("company_name", "Employer"),
+                              "role": title,
+                              "location": loc or "Remote",
+                              "ctc": "Market",
+                              "stack": [t for t in ["Java", "Spring Boot", "Angular", "React"] if t.lower() in blob] or ["Java"],
+                              "preset": "fullstack-angular",
+                              "applyUrl": item.get("url", "https://www.arbeitnow.com/"),
+                              "linkedinUrl": f"https://www.linkedin.com/jobs/search/?keywords={urllib.parse.quote(title)}"
+                          })
+          except Exception as e:
+              print("Arbeitnow fetch skipped:", e)
+
+          # Source 2: Remotive API
+          try:
+              req = urllib.request.Request("https://remotive.com/api/remote-jobs?search=java", headers={"User-Agent": "Mozilla/5.0"})
+              with urllib.request.urlopen(req, timeout=20) as resp:
+                  data = json.loads(resp.read().decode("utf-8"))
+                  for item in data.get("jobs", [])[:40]:
+                      title = item.get("title", "")
+                      add_job({
+                          "id": f"rem-{item.get('id', len(jobs))}",
+                          "type": "Product / GCC",
+                          "source": "Remotive",
+                          "company": item.get("company_name", "Employer"),
+                          "role": title,
+                          "location": item.get("candidate_required_location", "Remote"),
+                          "ctc": item.get("salary") or "Market",
+                          "stack": ["Java", "Spring Boot"],
+                          "preset": "backend-java",
+                          "applyUrl": item.get("url", "https://remotive.com/"),
+                          "linkedinUrl": f"https://www.linkedin.com/jobs/search/?keywords={urllib.parse.quote(title)}"
+                      })
+          except Exception as e:
+              print("Remotive fetch skipped:", e)
+
+          # Source 3: Optional repo-stored email_alerts.json (tagged as Email Alert)
+          if os.path.exists("email_alerts.json"):
+              try:
+                  with open("email_alerts.json", "r", encoding="utf-8") as ef:
+                      edata = json.load(ef)
+                      for item in (edata if isinstance(edata, list) else edata.get("jobs", [])):
+                          item["type"] = "Email Alert"
+                          item["source"] = "Email Alert"
+                          add_job(item)
+              except Exception as e:
+                  print("email_alerts.json skipped:", e)
+
+          out = {
+              "updatedAt": datetime.datetime.now(datetime.timezone.utc).isoformat(),
+              "count": len(jobs),
+              "jobs": jobs[:60]
+          }
+          with open("jobs.json", "w", encoding="utf-8") as f:
+              json.dump(out, f, indent=2)
+          print("Wrote jobs.json with", len(out["jobs"]), "items")
+          EOF
+      - name: Commit updated jobs.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add jobs.json
+          git diff --staged --quiet || (git commit -m "chore: refresh Hyderabad job board feed" && git pull --rebase origin main && git push)
