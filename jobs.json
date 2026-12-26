@@ -1,4 +1,142 @@
 {
-  "updatedAt": "2026-12-26T06:37:17.526320Z",
-  "jobs": []
+  "updatedAt": "2026-12-26T06:51:00Z",
+  "sourceCount": 0,
+  "jobs": [
+    {
+      "id": "sindhu-1",
+      "type": "Product / GCC",
+      "company": "Optum",
+      "role": "Software Engineer — Java Full Stack (2–4 YOE)",
+      "location": "Hyderabad (Gachibowli)",
+      "ctc": "₹10–15 LPA",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Angular",
+        "SQL"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://careers.unitedhealthgroup.com",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Optum%20Java%20Hyderabad"
+    },
+    {
+      "id": "sindhu-2",
+      "type": "Product / GCC",
+      "company": "JPMorgan Chase",
+      "role": "Software Engineer II — Java / Full Stack",
+      "location": "Hyderabad (HITEC City)",
+      "ctc": "₹12–18 LPA",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Microservices",
+        "React"
+      ],
+      "preset": "backend-java",
+      "applyUrl": "https://careers.jpmorgan.com",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=JPMorgan%20Java%20Hyderabad"
+    },
+    {
+      "id": "sindhu-3",
+      "type": "Product / GCC",
+      "company": "Wells Fargo",
+      "role": "Software Engineer — Java Full Stack",
+      "location": "Hyderabad",
+      "ctc": "₹11–16 LPA",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Angular",
+        "SQL"
+      ],
+      "preset": "backend-java",
+      "applyUrl": "https://www.wellsfargojobs.com",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Wells%20Fargo%20Java%20Hyderabad"
+    },
+    {
+      "id": "sindhu-4",
+      "type": "Product / GCC",
+      "company": "Oracle",
+      "role": "Associate / Software Engineer — Full Stack",
+      "location": "Hyderabad (HITEC City)",
+      "ctc": "₹11–16 LPA",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "SQL",
+        "React"
+      ],
+      "preset": "backend-java",
+      "applyUrl": "https://careers.oracle.com",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Oracle%20Java%20Hyderabad"
+    },
+    {
+      "id": "sindhu-5",
+      "type": "Consulting / Eng",
+      "company": "EPAM Systems",
+      "role": "Software Engineer — Java Full Stack",
+      "location": "Hyderabad (Hybrid)",
+      "ctc": "₹10–15 LPA",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Angular",
+        "AWS"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.epam.com/careers",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=EPAM%20Java%20Hyderabad"
+    },
+    {
+      "id": "sindhu-6",
+      "type": "Consulting / Eng",
+      "company": "Deloitte India",
+      "role": "Consultant — Java Full Stack",
+      "location": "Hyderabad",
+      "ctc": "₹9–14 LPA",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Angular",
+        "SQL"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www2.deloitte.com/ui/en/careers.html",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Deloitte%20Java%20Hyderabad"
+    },
+    {
+      "id": "sindhu-7",
+      "type": "Consulting / Eng",
+      "company": "Persistent Systems",
+      "role": "Software Engineer — Java / Microservices",
+      "location": "Hyderabad (Hybrid)",
+      "ctc": "₹9–14 LPA",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Docker",
+        "AWS"
+      ],
+      "preset": "cloud-modernization",
+      "applyUrl": "https://www.persistent.com/careers",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Persistent%20Java%20Hyderabad"
+    },
+    {
+      "id": "sindhu-8",
+      "type": "Product / GCC",
+      "company": "ServiceNow",
+      "role": "Software Engineer — Full Stack Platform",
+      "location": "Hyderabad",
+      "ctc": "₹14–22 LPA",
+      "stack": [
+        "Java",
+        "Microservices",
+        "React",
+        "REST API"
+      ],
+      "preset": "ai-native",
+      "applyUrl": "https://careers.servicenow.com",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=ServiceNow%20Java%20Hyderabad"
+    }
+  ]
 }
