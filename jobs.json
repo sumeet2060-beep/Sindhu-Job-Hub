@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T06:51:00Z",
-  "sourceCount": 0,
+  "updatedAt": "2026-12-26T06:54:18Z",
+  "sourceCount": 1,
   "jobs": [
     {
       "id": "sindhu-1",
@@ -137,6 +137,22 @@
       "preset": "ai-native",
       "applyUrl": "https://careers.servicenow.com",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=ServiceNow%20Java%20Hyderabad"
+    },
+    {
+      "id": "live-remotive-6978436",
+      "type": "Live Feed",
+      "company": "Lemon.io",
+      "role": "Senior React Full-stack Developer",
+      "location": "USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Lemon.io%20Senior%20React%20Full-stack%20Developer",
+      "source": "Remotive"
     }
   ]
 }
