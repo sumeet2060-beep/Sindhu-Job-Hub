@@ -16,24 +16,87 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Fetch and normalize jobs feed
+        env:
+          SEED_JOBS_JSON: '[{"id":"sindhu-1","type":"Product / GCC","company":"Optum","role":"Software Engineer — Java Full Stack (2–4 YOE)","location":"Hyderabad (Gachibowli)","ctc":"₹10–15 LPA","stack":["Java","Spring Boot","Angular","SQL"],"preset":"fullstack-angular","applyUrl":"https://careers.unitedhealthgroup.com","linkedinUrl":"https://www.linkedin.com/jobs/search/?keywords=Optum%20Java%20Hyderabad"},{"id":"sindhu-2","type":"Product / GCC","company":"JPMorgan Chase","role":"Software Engineer II — Java / Full Stack","location":"Hyderabad (HITEC City)","ctc":"₹12–18 LPA","stack":["Java","Spring Boot","Microservices","React"],"preset":"backend-java","applyUrl":"https://careers.jpmorgan.com","linkedinUrl":"https://www.linkedin.com/jobs/search/?keywords=JPMorgan%20Java%20Hyderabad"},{"id":"sindhu-3","type":"Product / GCC","company":"Wells Fargo","role":"Software Engineer — Java Full Stack","location":"Hyderabad","ctc":"₹11–16 LPA","stack":["Java","Spring Boot","Angular","SQL"],"preset":"backend-java","applyUrl":"https://www.wellsfargojobs.com","linkedinUrl":"https://www.linkedin.com/jobs/search/?keywords=Wells%20Fargo%20Java%20Hyderabad"},{"id":"sindhu-4","type":"Product / GCC","company":"Oracle","role":"Associate / Software Engineer — Full Stack","location":"Hyderabad (HITEC City)","ctc":"₹11–16 LPA","stack":["Java","Spring Boot","SQL","React"],"preset":"backend-java","applyUrl":"https://careers.oracle.com","linkedinUrl":"https://www.linkedin.com/jobs/search/?keywords=Oracle%20Java%20Hyderabad"},{"id":"sindhu-5","type":"Consulting / Eng","company":"EPAM Systems","role":"Software Engineer — Java Full Stack","location":"Hyderabad (Hybrid)","ctc":"₹10–15 LPA","stack":["Java","Spring Boot","Angular","AWS"],"preset":"fullstack-angular","applyUrl":"https://www.epam.com/careers","linkedinUrl":"https://www.linkedin.com/jobs/search/?keywords=EPAM%20Java%20Hyderabad"},{"id":"sindhu-6","type":"Consulting / Eng","company":"Deloitte India","role":"Consultant — Java Full Stack","location":"Hyderabad","ctc":"₹9–14 LPA","stack":["Java","Spring Boot","Angular","SQL"],"preset":"fullstack-angular","applyUrl":"https://www2.deloitte.com/ui/en/careers.html","linkedinUrl":"https://www.linkedin.com/jobs/search/?keywords=Deloitte%20Java%20Hyderabad"},{"id":"sindhu-7","type":"Consulting / Eng","company":"Persistent Systems","role":"Software Engineer — Java / Microservices","location":"Hyderabad (Hybrid)","ctc":"₹9–14 LPA","stack":["Java","Spring Boot","Docker","AWS"],"preset":"cloud-modernization","applyUrl":"https://www.persistent.com/careers","linkedinUrl":"https://www.linkedin.com/jobs/search/?keywords=Persistent%20Java%20Hyderabad"},{"id":"sindhu-8","type":"Product / GCC","company":"ServiceNow","role":"Software Engineer — Full Stack Platform","location":"Hyderabad","ctc":"₹14–22 LPA","stack":["Java","Microservices","React","REST API"],"preset":"ai-native","applyUrl":"https://careers.servicenow.com","linkedinUrl":"https://www.linkedin.com/jobs/search/?keywords=ServiceNow%20Java%20Hyderabad"}]'
         run: |
           python3 - <<'PY'
-          import json, datetime, os
+          import datetime
+          import json
+          import os
+          import urllib.parse
+          import urllib.request
 
           path = "jobs.json"
-          data = {"updatedAt": datetime.datetime.utcnow().isoformat() + "Z", "jobs": []}
+          existing_jobs = []
           if os.path.exists(path):
               try:
                   with open(path, "r", encoding="utf-8") as f:
                       existing = json.load(f)
                   if isinstance(existing, dict) and isinstance(existing.get("jobs"), list):
-                      data["jobs"] = existing["jobs"]
+                      existing_jobs = existing["jobs"]
               except Exception:
-                  pass
+                  existing_jobs = []
+
+          seed_jobs = json.loads(os.environ.get("SEED_JOBS_JSON", "[]"))
+
+          fetched_jobs = []
+          endpoints = [
+              ("Remotive", "https://remotive.com/api/remote-jobs?search=java"),
+              ("Arbeitnow", "https://www.arbeitnow.com/api/job-board-api"),
+          ]
+
+          keywords = ("java", "spring", "angular", "react", "full stack", "fullstack", "microservices")
+          for source_name, url in endpoints:
+              try:
+                  req = urllib.request.Request(url, headers={"User-Agent": "Sindhu-Job-Hub/1.5"})
+                  with urllib.request.urlopen(req, timeout=20) as resp:
+                      payload = json.loads(resp.read().decode("utf-8", errors="replace"))
+                  raw_items = payload.get("jobs") or payload.get("data") or []
+                  for item in raw_items[:40]:
+                      title = str(item.get("title") or "").strip()
+                      company = str(item.get("company_name") or item.get("company") or "").strip()
+                      loc = str(item.get("candidate_required_location") or item.get("location") or "Remote / India").strip()
+                      apply_url = str(item.get("url") or "").strip()
+                      hay = f"{title} {company} {loc}".lower()
+                      if not title or not company or not apply_url:
+                          continue
+                      if not any(k in hay for k in keywords):
+                          continue
+                      fetched_jobs.append({
+                          "id": f"live-{source_name.lower()}-{abs(hash((company.lower(), title.lower()))) % 10000000}",
+                          "type": "Live Feed",
+                          "company": company,
+                          "role": title,
+                          "location": loc,
+                          "ctc": "Market / Check JD",
+                          "stack": ["Java", "Full Stack"],
+                          "preset": "fullstack-angular",
+                          "applyUrl": apply_url,
+                          "linkedinUrl": f"https://www.linkedin.com/jobs/search/?keywords={urllib.parse.quote(company + ' ' + title)}",
+                          "source": source_name,
+                      })
+              except Exception as exc:
+                  print(f"Feed {source_name} skipped: {exc}")
+
+          merged = {}
+          for job in (seed_jobs + existing_jobs + fetched_jobs):
+              if not isinstance(job, dict):
+                  continue
+              key = f"{str(job.get('company', '')).strip().lower()}|{str(job.get('role', '')).strip().lower()}"
+              if key == "|":
+                  continue
+              if key not in merged:
+                  merged[key] = job
+
+          output = {
+              "updatedAt": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+              "sourceCount": len(fetched_jobs),
+              "jobs": list(merged.values()),
+          }
 
           with open(path, "w", encoding="utf-8") as f:
-              json.dump(data, f, indent=2)
-          print("jobs.json refreshed with", len(data["jobs"]), "jobs")
+              json.dump(output, f, indent=2, ensure_ascii=False)
+          print(f"Wrote {len(output['jobs'])} jobs ({len(fetched_jobs)} live) to jobs.json")
           PY
 
       - name: Commit updated jobs.json
