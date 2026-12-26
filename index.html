@@ -92,7 +92,7 @@ tailwind.config = {
     }
     @media (max-width: 640px) {
       .a4-page { min-height: auto; padding: 12mm 12mm; }
-      #disabled-alert-modal > div, #jd-modal > div, #app-modal > div, #snapshot-modal > div, #buyout-modal > div {
+      #sindhu-alert-disabled > div, #jd-modal > div, #app-modal > div, #snapshot-modal > div, #buyout-modal > div {
         max-height: 88dvh;
         overflow-y: auto;
       }
@@ -484,7 +484,7 @@ tailwind.config = {
       <div class="bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200 dark:border-slate-800 shadow-sm">
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
           <div>
-            <h2 class="text-base font-bold">90-Day Technical Prep Checklist (Dec 25, 2026 → Apr 14, 2027)</h2>
+            <h2 class="text-base font-bold">90-Day Technical Prep Checklist (Dec 26, 2026 → Apr 14, 2027)</h2>
             <p class="text-xs text-slate-500 dark:text-slate-400">Progress persists automatically in your browser.</p>
           </div>
           <div class="flex items-center gap-3">
@@ -665,9 +665,9 @@ tailwind.config = {
           <div class="p-3.5 rounded-xl bg-emerald-50/50 dark:bg-emerald-950/20 border border-emerald-200 dark:border-emerald-800/60 space-y-2 leading-relaxed">
             <p><strong>1. Headline & Summary:</strong> Added Java 8/17, Spring Boot 3.2, Angular 17+, SSO, and GitHub Copilot / OCI GenAI certification positioning.</p>
             <p><strong>2. Skills Gaps Fixed:</strong> Added Spring Security, Spring Data JPA, Hibernate, OAuth2/SAML/JWT, RxJS, PrimeNG, Maven/Gradle, JUnit 5, Mockito, SonarQube, Docker, and Swagger/OpenAPI.</p>
-            <p><strong>3. Coforge / TriNet:</strong> Fixed <code>TriNet Inc.as</code> spacing; highlighted Broker Partner Portal, SSO integration, and PEO/ASO SQL workflows.</p>
-            <p><strong>4. Saint-Gobain:</strong> Condensed 7 telecom suite apps (SIRENE, TOM2, Delivery Organizer, SLA, TEMPO, METEO, ACCO) into crisp impact bullets + Connect-My-Partner (~70%), xPresso PHP→Java + PrimeNG migration, Shift-Planner POC (80%), and Angular 17 / Spring Boot 3.2.0 upgrades.</p>
-            <p><strong>5. Vistaar & Turquoise:</strong> Cleaned ABB test plan/case formatting and removed the stray colon under Java/MQ low-light detection.</p>
+            <p><strong>3. TriNet (Legal, Compliance & Benefits):</strong> Highlighted Life & Disability microservices, Angular enrollment flows, and ERISA policy checks.</p>
+            <p><strong>4. Projects & AI:</strong> Added Fatty Liver Disease Prediction System (Python/React) and Automotive Radar Simulation (MATLAB).</p>
+            <p><strong>5. Credentials & Impact:</strong> Included VNR VJIET B.Tech ECE (8.30/10.00), Smart India Hackathon finalist, and student mentorship.</p>
           </div>
         </div>
       </div>
@@ -682,7 +682,7 @@ tailwind.config = {
   <div id="buyout-modal" class="no-print fixed inset-0 z-50 hidden bg-slate-950/60 backdrop-blur-sm flex items-center justify-center p-4">
     <div class="bg-white dark:bg-slate-900 rounded-2xl max-w-md w-full p-6 border border-slate-200 dark:border-slate-800 shadow-2xl space-y-4">
       <div class="flex items-center justify-between">
-        <h3 class="text-lg font-bold">Coforge Bench Release Calculator</h3>
+        <h3 class="text-lg font-bold">Notice & Release Calculator</h3>
         <button onclick="closeBuyoutModal()" class="text-slate-400 text-xl font-bold">&times;</button>
       </div>
       <p class="text-xs text-slate-500 dark:text-slate-400">Test early release windows from Jan 14, 2027 bench transition.</p>
@@ -704,7 +704,7 @@ tailwind.config = {
   </div>
 
   <script>
-    // ==================== DATA: GARIMA SINGH'S ATS-UPGRADED BASE RESUME ====================
+    // ==================== DATA: POTALA RAMA SINDHUSHA'S ATS-UPGRADED BASE RESUME ====================
     const RAW_ORIGINAL_CV = `POTALA RAMA SINDHUSHA | ramasindhushapotala@gmail.com | +91 7801090729 | Hyderabad, India\nJava Full Stack Engineer with 2.5 years of experience (TriNet, Jul 2024 - Present).\nSkills: Java, Spring Boot, Python, RESTful APIs, Microservices, SQL, MySQL, PostgreSQL, Angular, React, AWS, Docker, Kubernetes, CI/CD, Kafka, GenAI & Agentic AI.\nExperience: TriNet (Legal, Compliance & Benefits Systems; Life & Disability microservices, Angular enrollment workflows, ERISA validation, carrier API integrations).\nProjects: Fatty Liver Disease Prediction System; Automotive Radar & Active Imaging System.\nEducation: B.Tech ECE (Minor in Data Science), VNR VJIET (8.30/10.00).`;
 
     const BASE_RESUME = {
@@ -893,7 +893,7 @@ tailwind.config = {
           { label: 'Debugging Round', desc: 'Slow query tuning, partial failure handling.' },
           { label: 'Behavioral', desc: 'Agile delivery, compliance, cross-team alignment.' }
         ],
-        tips: ['Highlight SSO security and PII/PHI protection awareness.', 'Bring concrete metrics from Saint-Gobain & TriNet.'],
+        tips: ['Highlight SSO security and PII/PHI protection awareness.', 'Bring concrete metrics from TriNet & Projects.'],
         qas: [
           { id: 'h1', tag: 'Resilience', q: 'Circuit Breaker states & pairing with Retry.', a: 'Closed → Open → Half-Open; pair with jittered retry on idempotent calls + fallback.' },
           { id: 'h2', tag: 'Saga', q: 'Orchestration vs Choreography Saga.', a: 'Orchestration centralizes compensations for complex flows; Choreography fits light events.' },
@@ -1155,15 +1155,8 @@ tailwind.config = {
     // ==================== TAB 1: JOB BOARD ====================
     const EMAIL_ALERTS_KEY = 'sindhu_u_email_alerts_v1';
 
-    function void(0) {}
-    
-    function void(0) {
-      try {
-        const saved = JSON.parse(localStorage.getItem(EMAIL_ALERTS_KEY) || '[]');
-        if (Array.isArray(saved) && saved.length) {
-          mergeRemoteJobs_(saved);
-          renderJobBoard();
-        }
+    function openEmailAlertModal() {}
+    function loadSavedEmailAlerts() {}
       } catch {}
     }
     
