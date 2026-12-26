@@ -1,7 +1,187 @@
 {
-  "updatedAt": "2026-12-26T07:07:29Z",
-  "sourceCount": 3,
+  "updatedAt": "2026-12-26T07:15:40Z",
+  "sourceCount": 205,
   "jobs": [
+    {
+      "id": "live-gh-zenoti-2b6fc46592",
+      "type": "Hyderabad Priority",
+      "company": "Zenoti",
+      "role": "IT Engineer",
+      "location": "Hyderabad, Telangana, India",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zenoti/jobs/8004584003",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zenoti%20IT%20Engineer",
+      "source": "GH-Zenoti",
+      "priorityScore": 120
+    },
+    {
+      "id": "live-gh-zenoti-9204540e60",
+      "type": "Hyderabad Priority",
+      "company": "Zenoti",
+      "role": "Lead Engineer - Full Stack (AI)",
+      "location": "Hyderabad, Telangana, India",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zenoti/jobs/7825552003",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zenoti%20Lead%20Engineer%20-%20Full%20Stack%20%28AI%29",
+      "source": "GH-Zenoti",
+      "priorityScore": 120
+    },
+    {
+      "id": "live-gh-zenoti-5fa111b09b",
+      "type": "Hyderabad Priority",
+      "company": "Zenoti",
+      "role": "Lead Reliability Engineer - Network and Security",
+      "location": "Hyderabad, Telangana, India",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zenoti/jobs/8004593003",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zenoti%20Lead%20Reliability%20Engineer%20-%20Network%20and%20Security",
+      "source": "GH-Zenoti",
+      "priorityScore": 120
+    },
+    {
+      "id": "live-gh-zenoti-6aac40654e",
+      "type": "Hyderabad Priority",
+      "company": "Zenoti",
+      "role": "Lead Site Reliability Engineer  -   Platform Engineering / SRE",
+      "location": "Hyderabad, Telangana, India",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zenoti/jobs/8004591003",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zenoti%20Lead%20Site%20Reliability%20Engineer%20%20-%20%20%20Platform%20Engineering%20/%20SRE",
+      "source": "GH-Zenoti",
+      "priorityScore": 120
+    },
+    {
+      "id": "live-gh-zenoti-aa260457ea",
+      "type": "Hyderabad Priority",
+      "company": "Zenoti",
+      "role": "Senior Software Engineer - .NET + AI",
+      "location": "Hyderabad, Telangana, India",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zenoti/jobs/8004504003",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zenoti%20Senior%20Software%20Engineer%20-%20.NET%20%2B%20AI",
+      "source": "GH-Zenoti",
+      "priorityScore": 120
+    },
+    {
+      "id": "live-gh-zenoti-f163586299",
+      "type": "Hyderabad Priority",
+      "company": "Zenoti",
+      "role": "Senior Software Engineer - Python, Data Engineering, AI",
+      "location": "Hyderabad, Telangana, India",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zenoti/jobs/8004516003",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zenoti%20Senior%20Software%20Engineer%20-%20Python%2C%20Data%20Engineering%2C%20AI",
+      "source": "GH-Zenoti",
+      "priorityScore": 120
+    },
+    {
+      "id": "live-gh-tide-5da77612ab",
+      "type": "India",
+      "company": "Tide",
+      "role": "Director of Engineering, Commercial Services",
+      "location": "India, Bengaluru",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/tide/jobs/8213969003",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Tide%20Director%20of%20Engineering%2C%20Commercial%20Services",
+      "source": "GH-Tide",
+      "priorityScore": 90
+    },
+    {
+      "id": "live-gh-tide-e9861c39a1",
+      "type": "India",
+      "company": "Tide",
+      "role": "Engineer, Product Security - 3",
+      "location": "India, Delhi NCR",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/tide/jobs/8216874003",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Tide%20Engineer%2C%20Product%20Security%20-%203",
+      "source": "GH-Tide",
+      "priorityScore": 90
+    },
+    {
+      "id": "live-gh-tide-c822e0f220",
+      "type": "India",
+      "company": "Tide",
+      "role": "Lead Engineer, Data Platform",
+      "location": "India, Delhi NCR",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/tide/jobs/8096229003",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Tide%20Lead%20Engineer%2C%20Data%20Platform",
+      "source": "GH-Tide",
+      "priorityScore": 90
+    },
+    {
+      "id": "live-gh-tide-65ccace643",
+      "type": "India",
+      "company": "Tide",
+      "role": "Senior Engineering Manager, Developer Experience",
+      "location": "India, Delhi NCR",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/tide/jobs/7817071003",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Tide%20Senior%20Engineering%20Manager%2C%20Developer%20Experience",
+      "source": "GH-Tide",
+      "priorityScore": 90
+    },
     {
       "id": "live-remotive-java-a2a301a800",
       "type": "Live Feed",
@@ -18,6 +198,2742 @@
       "applyUrl": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Lemon.io%20Senior%20React%20Full-stack%20Developer",
       "source": "Remotive-Java",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-remotive-java-71b6ec69ea",
+      "type": "Global / Remote",
+      "company": "Mitre Media",
+      "role": "Tech Lead Full-Stack Rails Engineer",
+      "location": "USA, Canada, USA timezones",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Mitre%20Media%20Tech%20Lead%20Full-Stack%20Rails%20Engineer",
+      "source": "Remotive-Java",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-remotive-java-bb38ba25cf",
+      "type": "Global / Remote",
+      "company": "Unio Digital",
+      "role": "Tier III Service Desk Engineer",
+      "location": "Worldwide",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Unio%20Digital%20Tier%20III%20Service%20Desk%20Engineer",
+      "source": "Remotive-Java",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-remotive-java-498f5809b7",
+      "type": "Global / Remote",
+      "company": "Fluence International, Inc.",
+      "role": "Full-Stack Developer",
+      "location": "Worldwide",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Fluence%20International%2C%20Inc.%20Full-Stack%20Developer",
+      "source": "Remotive-Java",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-remotive-java-6e2f6441b8",
+      "type": "Global / Remote",
+      "company": "Steward Web Development",
+      "role": "WordPress Theme & Plugin Developer",
+      "location": "Americas, LATAM, Canada, USA timezones",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Steward%20Web%20Development%20WordPress%20Theme%20%26%20Plugin%20Developer",
+      "source": "Remotive-Java",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-7ea133a5c0",
+      "type": "Global / Remote",
+      "company": "Skdse",
+      "role": "Senior Radar Signal Processing Engineer (All Genders)",
+      "location": "Munich, Bavaria",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/skdse/senior-radar-signal-processing-engineer-all-genders-munich-bavaria-41843",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Skdse%20Senior%20Radar%20Signal%20Processing%20Engineer%20%28All%20Genders%29",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-58792a4117",
+      "type": "Global / Remote",
+      "company": "Telnyx",
+      "role": "Forward Deployed Engineer, DACH",
+      "location": "Munich",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/telnyx/forward-deployed-engineer-dach-munich-17436",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Telnyx%20Forward%20Deployed%20Engineer%2C%20DACH",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-8e73b2b9c5",
+      "type": "Global / Remote",
+      "company": "Camunda",
+      "role": "AI Process Forward Deployed Engineer",
+      "location": "Remote",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/camunda/remote-ai-process-forward-deployed-engineer-62163",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Camunda%20AI%20Process%20Forward%20Deployed%20Engineer",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-165d971916",
+      "type": "Global / Remote",
+      "company": "Pergolux",
+      "role": "GTM Engineer - Sales Operations CRM Management",
+      "location": "Berlin | Global Team",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/pergolux/gtm-engineer-sales-operations-crm-management-berlin-173932",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Pergolux%20GTM%20Engineer%20-%20Sales%20Operations%20CRM%20Management",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-2175f1fdc2",
+      "type": "Global / Remote",
+      "company": "væridion",
+      "role": "Mechanical Systems Engineer - Landing Gear (all genders)",
+      "location": "Munich HQ",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/vaeridion/mechanical-systems-engineer-landing-gear-all-genders-munich-409957",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=v%C3%A6ridion%20Mechanical%20Systems%20Engineer%20-%20Landing%20Gear%20%28all%20genders%29",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-d4f553267f",
+      "type": "Global / Remote",
+      "company": "atlantic.vc",
+      "role": "Lead Engineer (gn) @ AI Venture, Berlin",
+      "location": "Berlin, Berlin, Germany",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/atlanticvc/lead-engineer-gn-at-ai-venture-berlin-476249",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=atlantic.vc%20Lead%20Engineer%20%28gn%29%20%40%20AI%20Venture%2C%20Berlin",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-5dfe9f5cde",
+      "type": "Global / Remote",
+      "company": "Sonarsource",
+      "role": "AI Engineer (f/m/d)",
+      "location": "Bochum",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/sonarsource/ai-engineer-bochum-227251",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Sonarsource%20AI%20Engineer%20%28f/m/d%29",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-19c68c8f79",
+      "type": "Global / Remote",
+      "company": "anthropic",
+      "role": "Manager, Forward Deployed Engineering",
+      "location": "Munich",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/anthropic/manager-forward-deployed-engineering-munich-232777",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=anthropic%20Manager%2C%20Forward%20Deployed%20Engineering",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-7307d9eb75",
+      "type": "Global / Remote",
+      "company": "workato",
+      "role": "Senior Software Engineer (GOlang, Engine)",
+      "location": "Berlin; Frankfurt; Munich",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/workato/senior-software-engineer-golang-engine-berlin-frankfurt-munich-319492",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=workato%20Senior%20Software%20Engineer%20%28GOlang%2C%20Engine%29",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-84662ad1a1",
+      "type": "Global / Remote",
+      "company": "Se3",
+      "role": "Senior Systems & Infrastructure Engineer",
+      "location": "Munich",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/se3/senior-systems-infrastructure-engineer-munich-11756",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Se3%20Senior%20Systems%20%26%20Infrastructure%20Engineer",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-681070f7cb",
+      "type": "Global / Remote",
+      "company": "MY Humancapital GmbH",
+      "role": "IT System Engineer (m/w/d)",
+      "location": "Augsburg",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/it-system-engineer-augsburg-399289",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=MY%20Humancapital%20GmbH%20IT%20System%20Engineer%20%28m/w/d%29",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-1b4618e584",
+      "type": "Global / Remote",
+      "company": "MY Humancapital GmbH",
+      "role": "Application Engineer (m/w/d)",
+      "location": "Pfaffenhofen an der Ilm",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/application-engineer-pfaffenhofen-an-der-ilm-282480",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=MY%20Humancapital%20GmbH%20Application%20Engineer%20%28m/w/d%29",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-92a56f4955",
+      "type": "Global / Remote",
+      "company": "virtual7 GmbH",
+      "role": "Senior Oracle Data Engineer (m/w/d)",
+      "location": "Homeoffice",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-133997",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=virtual7%20GmbH%20Senior%20Oracle%20Data%20Engineer%20%28m/w/d%29",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-c33b22f6e1",
+      "type": "Global / Remote",
+      "company": "Skdse",
+      "role": "Senior UAV Systems Engineer (All Genders)",
+      "location": "Swindon",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/skdse/senior-uav-systems-engineer-all-genders-swindon-250293",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Skdse%20Senior%20UAV%20Systems%20Engineer%20%28All%20Genders%29",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-4e7808f34d",
+      "type": "Global / Remote",
+      "company": "Telnyx",
+      "role": "Technical Product Manager, Developer Experience & Product-Led Growth",
+      "location": "London",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/telnyx/technical-product-manager-developer-experience-product-led-growth-london-112870",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Telnyx%20Technical%20Product%20Manager%2C%20Developer%20Experience%20%26%20Product-Led%20Growth",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-0182426fab",
+      "type": "Global / Remote",
+      "company": "Scopely",
+      "role": "Senior Client Engineer - Stumble Guys!",
+      "location": "GB - Dundee",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/scopely/senior-client-engineer-stumble-guys-gb-dundee-347304",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Scopely%20Senior%20Client%20Engineer%20-%20Stumble%20Guys%21",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-68829a64cb",
+      "type": "Global / Remote",
+      "company": "Temporal Technologies",
+      "role": "Manager, Developer Advocacy, EMEA",
+      "location": "United Kingdom (Remote)",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/temporal-technologies/remote-manager-developer-advocacy-emea-11566",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Temporal%20Technologies%20Manager%2C%20Developer%20Advocacy%2C%20EMEA",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-e1ef2e7d04",
+      "type": "Global / Remote",
+      "company": "ABC Industries",
+      "role": "Software Engineer",
+      "location": "London",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/abc-industries/software-engineer-london-29130",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=ABC%20Industries%20Software%20Engineer",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-2505b09b84",
+      "type": "Global / Remote",
+      "company": "Samsara",
+      "role": "Senior Sales Engineer - UK",
+      "location": "Global / Remote",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/samsara/senior-sales-engineer-uk-176100",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Samsara%20Senior%20Sales%20Engineer%20-%20UK",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-a8ca425fd7",
+      "type": "Global / Remote",
+      "company": "Samsara",
+      "role": "Senior Sales Engineer - Enterprise UK&I",
+      "location": "Global / Remote",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/samsara/senior-sales-engineer-enterprise-uki-401214",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Samsara%20Senior%20Sales%20Engineer%20-%20Enterprise%20UK%26I",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-3afa557f53",
+      "type": "Global / Remote",
+      "company": "dataiku",
+      "role": "Sr Data Platform Engineer",
+      "location": "Remote",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/dataiku/remote-sr-data-platform-engineer-448429",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=dataiku%20Sr%20Data%20Platform%20Engineer",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-5adcf4a7d0",
+      "type": "Global / Remote",
+      "company": "nearform",
+      "role": "Senior DevOps Engineer",
+      "location": "Global / Remote",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/nearform/senior-devops-engineer-430011",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=nearform%20Senior%20DevOps%20Engineer",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-a72089a48f",
+      "type": "Global / Remote",
+      "company": "Airwallex",
+      "role": "Senior Fullstack Engineer, Scale",
+      "location": "UK - London",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/airwallex/senior-fullstack-engineer-scale-london-125077",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Airwallex%20Senior%20Fullstack%20Engineer%2C%20Scale",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-3d6ae2dda6",
+      "type": "Global / Remote",
+      "company": "Salience Labs",
+      "role": "Physical Verification Engineer",
+      "location": "Oxford, United Kingdom",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/salience-labs/physical-verification-engineer-oxford-403388",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Salience%20Labs%20Physical%20Verification%20Engineer",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-1317d3abf6",
+      "type": "Global / Remote",
+      "company": "Wayve",
+      "role": "Engineering Manager - Compute and Data Platform",
+      "location": "London, United Kingdom",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/wayve/engineering-manager-compute-and-data-platform-london-223951",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Wayve%20Engineering%20Manager%20-%20Compute%20and%20Data%20Platform",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-dfc491590d",
+      "type": "Global / Remote",
+      "company": "Wayve",
+      "role": "Embedded Automotive Platforms, Staff Software Engineer",
+      "location": "London, United Kingdom",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/wayve/embedded-automotive-platforms-staff-software-engineer-london-91086",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Wayve%20Embedded%20Automotive%20Platforms%2C%20Staff%20Software%20Engineer",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-c55ad88b65",
+      "type": "Global / Remote",
+      "company": "tem",
+      "role": "Senior Staff Engineer - Agentic",
+      "location": "United Kingdom",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/tem/senior-staff-engineer-agentic-united-kingdom-117771",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=tem%20Senior%20Staff%20Engineer%20-%20Agentic",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-a64b217641",
+      "type": "Global / Remote",
+      "company": "hyperexponential",
+      "role": "Senior Delivery Engineer",
+      "location": "London (hybrid)",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/hyperexponential/senior-delivery-engineer-london-101891",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=hyperexponential%20Senior%20Delivery%20Engineer",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-ab8bc26b68",
+      "type": "Global / Remote",
+      "company": "Nebius",
+      "role": "Staff Software Engineer (Agentic Search) - Index",
+      "location": "London",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/nebius/staff-software-engineer-agentic-search-index-london-54645",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Nebius%20Staff%20Software%20Engineer%20%28Agentic%20Search%29%20-%20Index",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-60f99f74b6",
+      "type": "Global / Remote",
+      "company": "veeamsoftware",
+      "role": "Senior Sales Systems Engineer",
+      "location": "Paris",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/veeamsoftware/senior-sales-systems-engineer-paris-186756",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=veeamsoftware%20Senior%20Sales%20Systems%20Engineer",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-b7b7336e7b",
+      "type": "Global / Remote",
+      "company": "The Exploration Company",
+      "role": "TCS and ECLSS Certification Engineer",
+      "location": "Bordeaux",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/tcs-and-eclss-certification-engineer-bordeaux-25183",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=The%20Exploration%20Company%20TCS%20and%20ECLSS%20Certification%20Engineer",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-bbbe0eaee0",
+      "type": "Global / Remote",
+      "company": "Loftorbital",
+      "role": "Senior Software Engineer - Test Infrastructure",
+      "location": "Toulouse, Occitanie",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/loftorbital/senior-software-engineer-test-infrastructure-toulouse-occitanie-436873",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Loftorbital%20Senior%20Software%20Engineer%20-%20Test%20Infrastructure",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-fc2a017cf7",
+      "type": "Global / Remote",
+      "company": "Loftorbital",
+      "role": "Flight Dynamics Software Engineer",
+      "location": "Toulouse, Occitanie",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/loftorbital/flight-dynamics-software-engineer-toulouse-occitanie-324053",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Loftorbital%20Flight%20Dynamics%20Software%20Engineer",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-258a085a62",
+      "type": "Global / Remote",
+      "company": "Samsara",
+      "role": "Enterprise Core Sales Engineer - France",
+      "location": "Global / Remote",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/samsara/enterprise-core-sales-engineer-france-386680",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Samsara%20Enterprise%20Core%20Sales%20Engineer%20-%20France",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-ae30c80892",
+      "type": "Global / Remote",
+      "company": "Backmarket",
+      "role": "Experienced Data Engineer",
+      "location": "Paris",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/backmarket/experienced-data-engineer-paris-247755",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Backmarket%20Experienced%20Data%20Engineer",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-0b12018529",
+      "type": "Global / Remote",
+      "company": "Pennylane SAS",
+      "role": "DevOps Engineer W/M (remote) 🇪🇺",
+      "location": "Remote",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/devops-engineer-w-m-remote-134332",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Pennylane%20SAS%20DevOps%20Engineer%20W/M%20%28remote%29%20%F0%9F%87%AA%F0%9F%87%BA",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-5e75b6bb61",
+      "type": "Global / Remote",
+      "company": "Nabla",
+      "role": "Senior full stack engineer",
+      "location": "Paris office",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/nabla/senior-full-stack-engineer-paris-387739",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Nabla%20Senior%20full%20stack%20engineer",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-2496c84967",
+      "type": "Global / Remote",
+      "company": "Signal Processing Engineer (RF Processing & Analytics)",
+      "role": "Global Sourcing Manager",
+      "location": "Paris",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/global-sourcing-manager-paris-479104",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Signal%20Processing%20Engineer%20%28RF%20Processing%20%26%20Analytics%29%20Global%20Sourcing%20Manager",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-f0c6043ac7",
+      "type": "Global / Remote",
+      "company": "Signal Processing Engineer (RF Processing & Analytics)",
+      "role": "Flight Mechanics Engineer - System Identification",
+      "location": "Paris",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/flight-mechanics-engineer-system-identification-paris-279917",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Signal%20Processing%20Engineer%20%28RF%20Processing%20%26%20Analytics%29%20Flight%20Mechanics%20Engineer%20-%20System%20Identification",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-efb8d95b30",
+      "type": "Global / Remote",
+      "company": "Signal Processing Engineer (RF Processing & Analytics)",
+      "role": "Drone System Reliability Technician and Pilot",
+      "location": "Orly",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/drone-system-reliability-technician-and-pilot-orly-388817",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Signal%20Processing%20Engineer%20%28RF%20Processing%20%26%20Analytics%29%20Drone%20System%20Reliability%20Technician%20and%20Pilot",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-cacd78626e",
+      "type": "Global / Remote",
+      "company": "Signal Processing Engineer (RF Processing & Analytics)",
+      "role": "Early Talent – Internships & Apprenticeships",
+      "location": "Paris",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/early-talent-internships-apprenticeships-paris-467646",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Signal%20Processing%20Engineer%20%28RF%20Processing%20%26%20Analytics%29%20Early%20Talent%20%E2%80%93%20Internships%20%26%20Apprenticeships",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-e98bdaf2ee",
+      "type": "Global / Remote",
+      "company": "Signal Processing Engineer (RF Processing & Analytics)",
+      "role": "Embedded Software Engineer - Cybersecurity",
+      "location": "Paris",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/embedded-software-engineer-cybersecurity-paris-115832",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Signal%20Processing%20Engineer%20%28RF%20Processing%20%26%20Analytics%29%20Embedded%20Software%20Engineer%20-%20Cybersecurity",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-792afb2905",
+      "type": "Global / Remote",
+      "company": "Signal Processing Engineer (RF Processing & Analytics)",
+      "role": "Deployment Lead - Software Platfom FR",
+      "location": "Paris",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/deployment-lead-software-platfom-fr-paris-164598",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Signal%20Processing%20Engineer%20%28RF%20Processing%20%26%20Analytics%29%20Deployment%20Lead%20-%20Software%20Platfom%20FR",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-0a2febcf0e",
+      "type": "Global / Remote",
+      "company": "Signal Processing Engineer (RF Processing & Analytics)",
+      "role": "Product Manager",
+      "location": "Paris",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/product-manager-paris-63096",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Signal%20Processing%20Engineer%20%28RF%20Processing%20%26%20Analytics%29%20Product%20Manager",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-f1dc1c8af8",
+      "type": "Global / Remote",
+      "company": "Legora",
+      "role": "Manager, Legal Engineering, Law-Firms - Paris",
+      "location": "Paris",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/legora/manager-legal-engineering-law-firms-paris-185868",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Legora%20Manager%2C%20Legal%20Engineering%2C%20Law-Firms%20-%20Paris",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-ea57025b79",
+      "type": "Global / Remote",
+      "company": "Legora",
+      "role": "Manager, Legal Engineer, In-House - Paris",
+      "location": "Paris",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/legora/manager-legal-engineer-in-house-paris-245464",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Legora%20Manager%2C%20Legal%20Engineer%2C%20In-House%20-%20Paris",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-remoteok-623e059697",
+      "type": "Global / Remote",
+      "company": "GitLab",
+      "role": "Engineering Manager, Trigger and Catalogue",
+      "location": "UK Only",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-engineering-manager-trigger-and-catalogue-gitlab-1139521",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=GitLab%20Engineering%20Manager%2C%20Trigger%20and%20Catalogue",
+      "source": "RemoteOK",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-remoteok-9705ef0ad9",
+      "type": "Global / Remote",
+      "company": "Solvative",
+      "role": "AI/ML Engineer",
+      "location": "Asia",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-ai-ml-engineer-solvative-1139508",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Solvative%20AI/ML%20Engineer",
+      "source": "RemoteOK",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-remoteok-3a0f7ca922",
+      "type": "Global / Remote",
+      "company": "Vultr",
+      "role": "Customer Reliability Engineer",
+      "location": "US Only",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-customer-reliability-engineer-vultr-1139500",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Vultr%20Customer%20Reliability%20Engineer",
+      "source": "RemoteOK",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-remoteok-15e2ffdbfd",
+      "type": "Global / Remote",
+      "company": "Vultr",
+      "role": "Senior Customer Reliability Engineer",
+      "location": "US Only",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-customer-reliability-engineer-vultr-1139498",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Vultr%20Senior%20Customer%20Reliability%20Engineer",
+      "source": "RemoteOK",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-remoteok-50b3b7c227",
+      "type": "Global / Remote",
+      "company": "Vultr",
+      "role": "Resident Network Engineer",
+      "location": "US Only",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-resident-network-engineer-vultr-1139497",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Vultr%20Resident%20Network%20Engineer",
+      "source": "RemoteOK",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-remoteok-237707578c",
+      "type": "Global / Remote",
+      "company": "Think Ahead",
+      "role": "Senior Security Engineer",
+      "location": "US Only",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-security-engineer-think-ahead-1139489",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Think%20Ahead%20Senior%20Security%20Engineer",
+      "source": "RemoteOK",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-remoteok-bc5a041d77",
+      "type": "Global / Remote",
+      "company": "eBay",
+      "role": "Senior Linux Security Engineer",
+      "location": "US Only",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-linux-security-engineer-ebay-1139484",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=eBay%20Senior%20Linux%20Security%20Engineer",
+      "source": "RemoteOK",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-remoteok-86947f1acb",
+      "type": "Global / Remote",
+      "company": "CDW",
+      "role": "Principal Solutions Engineer, Amazon Connect",
+      "location": "US Only",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-principal-solutions-engineer-amazon-connect-cdw-1139476",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=CDW%20Principal%20Solutions%20Engineer%2C%20Amazon%20Connect",
+      "source": "RemoteOK",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-remoteok-ca7ee16396",
+      "type": "Global / Remote",
+      "company": "NVIDIA",
+      "role": "System Software Integration and CI Engineer",
+      "location": "US Only",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-system-software-integration-and-ci-engineer-nvidia-1139457",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=NVIDIA%20System%20Software%20Integration%20and%20CI%20Engineer",
+      "source": "RemoteOK",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-remoteok-b75b6d51bb",
+      "type": "Global / Remote",
+      "company": "CrowdStrike",
+      "role": "Implementation Engineer - Identity Threat Detection & Response (Remote, IND)",
+      "location": "Asia",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-implementation-engineer-identity-threat-detection-response-remote-ind-crowdstrike-1139453",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=CrowdStrike%20Implementation%20Engineer%20-%20Identity%20Threat%20Detection%20%26%20Response%20%28Remote%2C%20IND%29",
+      "source": "RemoteOK",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-remoteok-f65ce338f6",
+      "type": "Global / Remote",
+      "company": "Vultr",
+      "role": "Senior Forward Deployed Engineer",
+      "location": "US Only",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-forward-deployed-engineer-vultr-1139451",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Vultr%20Senior%20Forward%20Deployed%20Engineer",
+      "source": "RemoteOK",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-remoteok-c8fb01edf5",
+      "type": "Global / Remote",
+      "company": "Vultr",
+      "role": "Principal Software Engineer Cloud Networking",
+      "location": "US Only",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-principal-software-engineer-cloud-networking-vultr-1139450",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Vultr%20Principal%20Software%20Engineer%20Cloud%20Networking",
+      "source": "RemoteOK",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-remoteok-e1578a4f6c",
+      "type": "Global / Remote",
+      "company": "Oportun",
+      "role": "Senior Staff Software Engineer (R14418)",
+      "location": "Asia",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-staff-software-engineer-r14418-oportun-1139447",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Oportun%20Senior%20Staff%20Software%20Engineer%20%28R14418%29",
+      "source": "RemoteOK",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-remoteok-ffd569f72a",
+      "type": "Global / Remote",
+      "company": "agiloft",
+      "role": "Staff Software Engineer - Backend",
+      "location": "US Only",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-backend-agiloft-1139441",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=agiloft%20Staff%20Software%20Engineer%20-%20Backend",
+      "source": "RemoteOK",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-remoteok-3a2d503b33",
+      "type": "Global / Remote",
+      "company": "Broadcom",
+      "role": "Solutions Engineer Management (India, Bangalore, Remote)",
+      "location": "Asia",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-solutions-engineer-management-india-bangalore-remote-broadcom-1139438",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Broadcom%20Solutions%20Engineer%20Management%20%28India%2C%20Bangalore%2C%20Remote%29",
+      "source": "RemoteOK",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-remoteok-d3f657e44f",
+      "type": "Global / Remote",
+      "company": "Unisys",
+      "role": "Monitoring Engineer",
+      "location": "US Only",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-monitoring-engineer-unisys-1139430",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Unisys%20Monitoring%20Engineer",
+      "source": "RemoteOK",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-remoteok-2afcdbd0eb",
+      "type": "Global / Remote",
+      "company": "GitLab",
+      "role": "Staff Software Engineer (Go), Security Platform: Secrets Manager",
+      "location": "Europe",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-go-security-platform-secrets-manager-gitlab-1139392",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=GitLab%20Staff%20Software%20Engineer%20%28Go%29%2C%20Security%20Platform%3A%20Secrets%20Manager",
+      "source": "RemoteOK",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-remoteok-ce51dc159b",
+      "type": "Global / Remote",
+      "company": "agiloft",
+      "role": "Staff Software Engineer - Procurement Integrations",
+      "location": "US Only",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-procurement-integrations-agiloft-1139391",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=agiloft%20Staff%20Software%20Engineer%20-%20Procurement%20Integrations",
+      "source": "RemoteOK",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-remoteok-0cbc6cf8de",
+      "type": "Global / Remote",
+      "company": "Mind Computing",
+      "role": "DevOps Engineer (Remote Opportunity)",
+      "location": "US Only",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-devops-engineer-remote-opportunity-mind-computing-1139382",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Mind%20Computing%20DevOps%20Engineer%20%28Remote%20Opportunity%29",
+      "source": "RemoteOK",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-remoteok-772fbe79f1",
+      "type": "Global / Remote",
+      "company": "Mind Computing",
+      "role": "AWS Developer (Remote Opportunity)",
+      "location": "US Only",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-aws-developer-remote-opportunity-mind-computing-1139381",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Mind%20Computing%20AWS%20Developer%20%28Remote%20Opportunity%29",
+      "source": "RemoteOK",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-remoteok-8345e9df75",
+      "type": "Global / Remote",
+      "company": "Mind Computing",
+      "role": "Pega Developer  (Remote Opportunity)",
+      "location": "US Only",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-pega-developer-remote-opportunity-mind-computing-1139380",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Mind%20Computing%20Pega%20Developer%20%20%28Remote%20Opportunity%29",
+      "source": "RemoteOK",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-caedfbe36b",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "AI Engineer",
+      "location": "Zagreb, HRV",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5297273007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20AI%20Engineer",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-9f986c9a89",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Commercial Sales Engineer - East",
+      "location": "Remote - Massachusetts, USA; Remote - New Jersey, USA; Remote - New York, USA; Remote - Virginia, USA",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5268700007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Commercial%20Sales%20Engineer%20-%20East",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-8181223824",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Deputy Manager, AI & Platform Engineer",
+      "location": "Mohali, IND",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5081527007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Deputy%20Manager%2C%20AI%20%26%20Platform%20Engineer",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-070a2ce261",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Designated Support Engineer III",
+      "location": "Escazu, CRI",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5267155007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Designated%20Support%20Engineer%20III",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-7746a6b0d8",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Director, Sales Engineering - SLED",
+      "location": "Remote - USA",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5277459007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Director%2C%20Sales%20Engineering%20-%20SLED",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-2f1e879bf8",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Director, Software Engineering",
+      "location": "Santa Clara, California, USA",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5230409007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Director%2C%20Software%20Engineering",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-203b9f66ff",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Escalation Engineer - ZIA/ZPA",
+      "location": "Bangalore, IND; Mohali, IND",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5123489007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Escalation%20Engineer%20-%20ZIA/ZPA",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-f11d382c99",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Escalation Engineer - ZTB",
+      "location": "Bangalore, IND",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5085027007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Escalation%20Engineer%20-%20ZTB",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-d9cee57f02",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Information Security Engineer",
+      "location": "Remote - Costa Rica",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5314190007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Information%20Security%20Engineer",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-67079233eb",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Insider Risk Security Engineer",
+      "location": "Remote - USA",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5208421007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Insider%20Risk%20Security%20Engineer",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-228de64fe8",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Manager, Production Engineering",
+      "location": "Bangalore, IND",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5271547007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Manager%2C%20Production%20Engineering",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-ec690e9292",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Manager, Software Development Engineering",
+      "location": "Bangalore, IND",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5279071007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Manager%2C%20Software%20Development%20Engineering",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-706d65bf76",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Principal DevOps Engineer",
+      "location": "Bangalore, IND",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5298621007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Principal%20DevOps%20Engineer",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-66c05fc57f",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Principal Machine Learning Engineer",
+      "location": "Bangalore, IND",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5267225007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Principal%20Machine%20Learning%20Engineer",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-eb3f79bd3a",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Principal Production Engineer",
+      "location": "Santa Clara, California, USA",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5303529007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Principal%20Production%20Engineer",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-2a4c77df3f",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Principal Sales Engineer - Federal",
+      "location": "Remote - Maryland, USA; Remote - New Jersey, USA; Remote - North Carolina, USA; Remote - Pennsylvania, USA; Remote - South Carolina, USA; Remote - Virginia, USA; Remote - West Virginia, USA",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5226899007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Principal%20Sales%20Engineer%20-%20Federal",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-e9707ab768",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Principal Sales Engineer - France",
+      "location": "Remote - France",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5301032007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Principal%20Sales%20Engineer%20-%20France",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-8a57248087",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Principal Site Reliability Engineer",
+      "location": "Remote - USA; Santa Clara, California, USA",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5277461007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Principal%20Site%20Reliability%20Engineer",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-744e5069b7",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Principal Software Development Engineer",
+      "location": "Burnaby, CAN",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5254098007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Principal%20Software%20Development%20Engineer",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-b01c47fc6a",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Principal Software Development Engineer - Agentic Systems",
+      "location": "Bangalore, IND",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5233066007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Principal%20Software%20Development%20Engineer%20-%20Agentic%20Systems",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-0c3f029b39",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Principal Software Development Engineer, AI Security (C++/Rust/Go)",
+      "location": "Bellevue, Washington, USA; Santa Clara, California, USA",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5291926007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Principal%20Software%20Development%20Engineer%2C%20AI%20Security%20%28C%2B%2B/Rust/Go%29",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-7c46a88292",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Principal Software Development Engineer (Backend Dev - C/Linux)",
+      "location": "Bangalore, IND",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5271579007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Principal%20Software%20Development%20Engineer%20%28Backend%20Dev%20-%20C/Linux%29",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-8981e963a8",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Principal Software Development Engineer- Go/Java",
+      "location": "Santa Clara, California, USA",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5256472007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Principal%20Software%20Development%20Engineer-%20Go/Java",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-582e927873",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Principal Software Development Engineer - Rust",
+      "location": "Bangalore, IND",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/4989978007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Principal%20Software%20Development%20Engineer%20-%20Rust",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-1eec092d74",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Principal Software Engineer - Intelligent Data Platform",
+      "location": "Santa Clara, California, USA",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5255854007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Principal%20Software%20Engineer%20-%20Intelligent%20Data%20Platform",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-9cc71c0be8",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Principal Specialist Sales Engineer, Data Security - Majors, East",
+      "location": "Remote - D.C., USA; Remote - Maryland, USA; Remote - Massachusetts, USA; Remote - New Jersey, USA; Remote - New York, USA; Remote - Virginia, USA",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5196229007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Principal%20Specialist%20Sales%20Engineer%2C%20Data%20Security%20-%20Majors%2C%20East",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-7708b818fe",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Principal Specialist Sales Engineer, Zero Trust Branch - South/East Majors",
+      "location": "Remote - USA",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5327792007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Principal%20Specialist%20Sales%20Engineer%2C%20Zero%20Trust%20Branch%20-%20South/East%20Majors",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-dfc7080c23",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Principal Speciality Sales Engineer - UK",
+      "location": "Remote - UK",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5304057007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Principal%20Speciality%20Sales%20Engineer%20-%20UK",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-41f5ace065",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Principal Technical Marketing Engineer",
+      "location": "Remote - USA",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5234216007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Principal%20Technical%20Marketing%20Engineer",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-acef92589a",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Production Engineer (SRE/Dev - Python)",
+      "location": "Bangalore, IND",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5271559007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Production%20Engineer%20%28SRE/Dev%20-%20Python%29",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-b25f8d0516",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Product Support Engineer III - ZTB (SDWAN)",
+      "location": "Bangalore, IND",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5297253007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Product%20Support%20Engineer%20III%20-%20ZTB%20%28SDWAN%29",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-1b9af82dc3",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Sales Engineer - Enterprise",
+      "location": "Tokyo, JPN",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5233191007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Sales%20Engineer%20-%20Enterprise",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-3a58156bbc",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Sales Engineer - Germany",
+      "location": "Remote - Germany",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5296733007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Sales%20Engineer%20-%20Germany",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-254af5392b",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Sales Engineer, Telco and Government",
+      "location": "Tokyo, JPN",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5284062007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Sales%20Engineer%2C%20Telco%20and%20Government",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-0d4b9f3896",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Sales Engineer - UK",
+      "location": "Remote - UK",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5211686007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Sales%20Engineer%20-%20UK",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-a419aeef08",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Senior Director, Sales Engineering - Majors",
+      "location": "Remote - USA",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5283484007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Senior%20Director%2C%20Sales%20Engineering%20-%20Majors",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-54d35651ba",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Senior Focal Support Engineer",
+      "location": "Tokyo, JPN",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5239106007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Senior%20Focal%20Support%20Engineer",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-8fc62f1c35",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Senior Manager, Sales Engineering - Enterprise, West",
+      "location": "Remote - California, USA; Remote - Colorado, USA; Remote - Minnesota, USA",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5326560007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Senior%20Manager%2C%20Sales%20Engineering%20-%20Enterprise%2C%20West",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-78f8ebd03f",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Senior Manager, Software Development Engineering",
+      "location": "Bangalore, IND",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5306440007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Senior%20Manager%2C%20Software%20Development%20Engineering",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-44dc3e66c7",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Senior Manager, Software Development Engineering (Backend - Java)",
+      "location": "Bangalore, IND",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5189381007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Senior%20Manager%2C%20Software%20Development%20Engineering%20%28Backend%20-%20Java%29",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-8e0a6e8ac9",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Senior Manager, Software Development Engineering - Client Connector Portal Team",
+      "location": "Santa Clara, California, USA",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5269992007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Senior%20Manager%2C%20Software%20Development%20Engineering%20-%20Client%20Connector%20Portal%20Team",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-2eeebda1a4",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Senior Premium Support Engineer",
+      "location": "Tokyo, JPN",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5318256007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Senior%20Premium%20Support%20Engineer",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-536943d3fd",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Senior Principal Engineer – Agentic AI & Distributed Systems",
+      "location": "Bangalore, IND",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5290020007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Senior%20Principal%20Engineer%20%E2%80%93%20Agentic%20AI%20%26%20Distributed%20Systems",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-29c25e1190",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Senior Product Support Engineer",
+      "location": "Tokyo, JPN",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5312563007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Senior%20Product%20Support%20Engineer",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-58e400e030",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Senior Sales Engineer",
+      "location": "Remote - Netherlands",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5235352007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Senior%20Sales%20Engineer",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-e5ac2fc0be",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Senior Sales Engineer - Brazil",
+      "location": "Brazil - Update Location",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5324892007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Senior%20Sales%20Engineer%20-%20Brazil",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-8c92b1e790",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Senior Sales Engineer - Eastern Canada",
+      "location": "Remote - Quebec, Canada",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5313889007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Senior%20Sales%20Engineer%20-%20Eastern%20Canada",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-28f91b2db8",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Senior Sales Engineer - Enterprise",
+      "location": "Tokyo, JPN",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5201259007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Senior%20Sales%20Engineer%20-%20Enterprise",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-ea5d5659f2",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Senior Sales Engineer, Enterprise - Chicago",
+      "location": "Remote - Illinois, USA",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5324888007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Senior%20Sales%20Engineer%2C%20Enterprise%20-%20Chicago",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-568d429736",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Senior Sales Engineer, Enterprise - Minnesota",
+      "location": "Remote - Minnesota, USA",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5244299007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Senior%20Sales%20Engineer%2C%20Enterprise%20-%20Minnesota",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-06aa275a4b",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Senior Sales Engineer, Enterprise - MI/OH/PA",
+      "location": "Remote - Michigan, USA; Remote - Ohio, USA; Remote - Pennsylvania, USA",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5324890007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Senior%20Sales%20Engineer%2C%20Enterprise%20-%20MI/OH/PA",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-e8261e1b29",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Senior Sales Engineer - Federal (NSA & CIA)",
+      "location": "Remote - Maryland, USA; Remote - Virginia, USA",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5284066007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Senior%20Sales%20Engineer%20-%20Federal%20%28NSA%20%26%20CIA%29",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-dea2a0c109",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Senior Sales Engineer - Finance and Strategic",
+      "location": "Tokyo, JPN",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5150538007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Senior%20Sales%20Engineer%20-%20Finance%20and%20Strategic",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-2ab8700e96",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Senior Sales Engineer - Germany",
+      "location": "Remote - Germany",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5193808007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Senior%20Sales%20Engineer%20-%20Germany",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-65af37a9ef",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Senior Sales Engineer - Italy",
+      "location": "Remote - Italy",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5279598007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Senior%20Sales%20Engineer%20-%20Italy",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-85baf2fb47",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Senior Sales Engineer - Major",
+      "location": "Tokyo, JPN",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5119847007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Senior%20Sales%20Engineer%20-%20Major",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-c56ac49f31",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Senior Sales Engineer, Majors - Central (Chicago)",
+      "location": "Remote - Illinois, USA; Remote - Wisconsin, USA",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5198876007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Senior%20Sales%20Engineer%2C%20Majors%20-%20Central%20%28Chicago%29",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-3fe6fb6207",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Senior Sales Engineer, Majors - Colorado",
+      "location": "Remote - Colorado, USA; Remote - Nevada, USA",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5254625007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Senior%20Sales%20Engineer%2C%20Majors%20-%20Colorado",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-d9244e959a",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Senior Sales Engineer - Majors, New England",
+      "location": "Remote - Maine, USA; Remote - Massachusetts, USA; Remote - New Hampshire, USA; Remote - Rhode Island, USA; Remote - Vermont, USA",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5198886007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Senior%20Sales%20Engineer%20-%20Majors%2C%20New%20England",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-inmobi-b0a277aff8",
+      "type": "ATS / Greenhouse",
+      "company": "InMobi",
+      "role": "AI Engineer",
+      "location": "San Mateo, CA",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/inmobi/jobs/8113314",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=InMobi%20AI%20Engineer",
+      "source": "GH-InMobi",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-inmobi-631194f00e",
+      "type": "ATS / Greenhouse",
+      "company": "InMobi",
+      "role": "Machine Learning Engineer – Ad Sciences",
+      "location": "San Mateo, CA",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/inmobi/jobs/8114927",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=InMobi%20Machine%20Learning%20Engineer%20%E2%80%93%20Ad%20Sciences",
+      "source": "GH-InMobi",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-inmobi-d1dd0969a8",
+      "type": "ATS / Greenhouse",
+      "company": "InMobi",
+      "role": "Product Manager - Platform Engineering",
+      "location": "Bangalore",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/inmobi/jobs/8420110",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=InMobi%20Product%20Manager%20-%20Platform%20Engineering",
+      "source": "GH-InMobi",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-inmobi-decce11b96",
+      "type": "ATS / Greenhouse",
+      "company": "InMobi",
+      "role": "SDE IV - Engineering",
+      "location": "Lucknow",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/inmobi/jobs/7270099",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=InMobi%20SDE%20IV%20-%20Engineering",
+      "source": "GH-InMobi",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-inmobi-81b3299b2b",
+      "type": "ATS / Greenhouse",
+      "company": "InMobi",
+      "role": "SDE IV (ML Engineering)",
+      "location": "Lucknow",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/inmobi/jobs/8073655",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=InMobi%20SDE%20IV%20%28ML%20Engineering%29",
+      "source": "GH-InMobi",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-inmobi-5c51a2f6ef",
+      "type": "ATS / Greenhouse",
+      "company": "InMobi",
+      "role": "Staff Engineer 1 – Salesforce AI",
+      "location": "Bangalore",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/inmobi/jobs/8019835",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=InMobi%20Staff%20Engineer%201%20%E2%80%93%20Salesforce%20AI",
+      "source": "GH-InMobi",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-inmobi-3787c2d25e",
+      "type": "ATS / Greenhouse",
+      "company": "InMobi",
+      "role": "Staff Engineer I",
+      "location": "Bangalore",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/inmobi/jobs/7493120",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=InMobi%20Staff%20Engineer%20I",
+      "source": "GH-InMobi",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zenoti-73bd6a261f",
+      "type": "ATS / Greenhouse",
+      "company": "Zenoti",
+      "role": "Senior Sales Engineer (Pre Sales Solution Consulting)",
+      "location": "Seattle, Washington, United States",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zenoti/jobs/8207947003",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zenoti%20Senior%20Sales%20Engineer%20%28Pre%20Sales%20Solution%20Consulting%29",
+      "source": "GH-Zenoti",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-tide-491026d744",
+      "type": "ATS / Greenhouse",
+      "company": "Tide",
+      "role": "Engineering Manager",
+      "location": "Bulgaria",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/tide/jobs/7569898003",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Tide%20Engineering%20Manager",
+      "source": "GH-Tide",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-tide-cb23693049",
+      "type": "ATS / Greenhouse",
+      "company": "Tide",
+      "role": "Engineering Manager - Company Formation",
+      "location": "Lithuania",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/tide/jobs/8033020003",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Tide%20Engineering%20Manager%20-%20Company%20Formation",
+      "source": "GH-Tide",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-tide-740d2d0867",
+      "type": "ATS / Greenhouse",
+      "company": "Tide",
+      "role": "Engineering Manager - Company Secretariat",
+      "location": "Lithuania",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/tide/jobs/8033016003",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Tide%20Engineering%20Manager%20-%20Company%20Secretariat",
+      "source": "GH-Tide",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-tide-957c0fdfd0",
+      "type": "ATS / Greenhouse",
+      "company": "Tide",
+      "role": "Engineering Manager, Core Infrastructure",
+      "location": "Lithuania",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/tide/jobs/8036679003",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Tide%20Engineering%20Manager%2C%20Core%20Infrastructure",
+      "source": "GH-Tide",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-tide-aff12e3804",
+      "type": "ATS / Greenhouse",
+      "company": "Tide",
+      "role": "Engineering Manager - Payroll",
+      "location": "United Kingdom",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/tide/jobs/8217817003",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Tide%20Engineering%20Manager%20-%20Payroll",
+      "source": "GH-Tide",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-tide-944b5c16e9",
+      "type": "ATS / Greenhouse",
+      "company": "Tide",
+      "role": "Head of Engineering, Tide Credit Services",
+      "location": "Serbia",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/tide/jobs/8046430003",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Tide%20Head%20of%20Engineering%2C%20Tide%20Credit%20Services",
+      "source": "GH-Tide",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-tide-69fac699e7",
+      "type": "ATS / Greenhouse",
+      "company": "Tide",
+      "role": "Senior Staff Software Engineer, Agentic Platform",
+      "location": "United Kingdom",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/tide/jobs/8229886003",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Tide%20Senior%20Staff%20Software%20Engineer%2C%20Agentic%20Platform",
+      "source": "GH-Tide",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-tide-31f6c35680",
+      "type": "ATS / Greenhouse",
+      "company": "Tide",
+      "role": "Site Reliability Engineering Manager",
+      "location": "Bulgaria",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/tide/jobs/8044286003",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Tide%20Site%20Reliability%20Engineering%20Manager",
+      "source": "GH-Tide",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-tide-ed8116d8ea",
+      "type": "ATS / Greenhouse",
+      "company": "Tide",
+      "role": "Staff Engineer - Ledger",
+      "location": "Lithuania",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/tide/jobs/8210388003",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Tide%20Staff%20Engineer%20-%20Ledger",
+      "source": "GH-Tide",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-tide-8531e17d11",
+      "type": "ATS / Greenhouse",
+      "company": "Tide",
+      "role": "Staff Platform Engineer",
+      "location": "Bulgaria",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/tide/jobs/8036817003",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Tide%20Staff%20Platform%20Engineer",
+      "source": "GH-Tide",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-tide-f5bd4c0081",
+      "type": "ATS / Greenhouse",
+      "company": "Tide",
+      "role": "Staff Product Security Engineer",
+      "location": "United Kingdom",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/tide/jobs/8032941003",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Tide%20Staff%20Product%20Security%20Engineer",
+      "source": "GH-Tide",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-tide-397460420e",
+      "type": "ATS / Greenhouse",
+      "company": "Tide",
+      "role": "Staff Software Engineer, AI Foundations",
+      "location": "United Kingdom",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/tide/jobs/8229893003",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Tide%20Staff%20Software%20Engineer%2C%20AI%20Foundations",
+      "source": "GH-Tide",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-tide-3f277387b7",
+      "type": "ATS / Greenhouse",
+      "company": "Tide",
+      "role": "Staff Workplace Engineer",
+      "location": "Bulgaria",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/tide/jobs/8215096003",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Tide%20Staff%20Workplace%20Engineer",
+      "source": "GH-Tide",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-tide-78bf66947b",
+      "type": "ATS / Greenhouse",
+      "company": "Tide",
+      "role": "VP Engineering, Ongoing Monitoring",
+      "location": "Berlin, Germany",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/tide/jobs/7993908003",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Tide%20VP%20Engineering%2C%20Ongoing%20Monitoring",
+      "source": "GH-Tide",
       "priorityScore": 50
     },
     {
