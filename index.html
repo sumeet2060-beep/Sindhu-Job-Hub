@@ -1183,7 +1183,7 @@ tailwind.config = {
 
     function clearLiveJobsCache() {
       localStorage.removeItem(LIVE_JOBS_CACHE_KEY);
-      updateFeedStatusUI_('Curated Hyderabad (25)', 'Cache cleared');
+      updateFeedStatusUI_(`Curated Hyderabad (${CURATED_JOBS.length})`, 'Cache cleared');
       showToast('Cleared cached job feed');
     }
 
@@ -1200,14 +1200,14 @@ tailwind.config = {
         const remoteJobs = Array.isArray(payload) ? payload : (payload.jobs || []);
         const updatedAt = payload.updatedAt || new Date().toISOString();
         if (!remoteJobs.length) {
-          updateFeedStatusUI_('Curated Hyderabad (25) + jobs.json', new Date(updatedAt).toLocaleString('en-IN'), typeof data !== 'undefined' ? data.sourceCount : undefined);
+          updateFeedStatusUI_(`Curated Hyderabad (${CURATED_JOBS.length}) + jobs.json`, new Date(updatedAt).toLocaleString('en-IN'), payload.sourceCount);
           if (isManual) showToast('No new jobs in jobs.json yet');
           return;
         }
         localStorage.setItem(LIVE_JOBS_CACHE_KEY, JSON.stringify({ updatedAt, jobs: remoteJobs }));
         mergeRemoteJobs_(remoteJobs);
         renderJobBoard();
-        updateFeedStatusUI_(`Live Feed (+${remoteJobs.length} from jobs.json)`, new Date(updatedAt).toLocaleString('en-IN'), data.sourceCount);
+        updateFeedStatusUI_(`Live Feed (+${remoteJobs.length} from jobs.json)`, new Date(updatedAt).toLocaleString('en-IN'), payload.sourceCount);
         showToast(`Refreshed ${remoteJobs.length} live jobs`);
       } catch {
         try {
@@ -1218,11 +1218,11 @@ tailwind.config = {
             updateFeedStatusUI_(`Cached Feed (+${cached.jobs.length})`, cached.updatedAt ? new Date(cached.updatedAt).toLocaleString('en-IN') : 'Cached');
             if (isManual) showToast('Offline/file mode: loaded cached feed');
           } else {
-            updateFeedStatusUI_('Curated Hyderabad (25) — Offline/Local', 'No jobs.json yet');
-            if (isManual) showToast('No jobs.json reachable; showing 25 curated roles');
+            updateFeedStatusUI_(`Curated Hyderabad (${CURATED_JOBS.length}) — Offline/Local`, 'No jobs.json yet');
+            if (isManual) showToast(`No jobs.json reachable; showing ${CURATED_JOBS.length} curated roles`);
           }
         } catch {
-          updateFeedStatusUI_('Curated Hyderabad (25) — Offline/Local', 'Static');
+          updateFeedStatusUI_(`Curated Hyderabad (${CURATED_JOBS.length}) — Offline/Local`, 'Static');
         }
       } finally {
         if (btn) {
