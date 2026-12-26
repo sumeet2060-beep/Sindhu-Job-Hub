@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-26T07:05:21Z",
-  "sourceCount": 0,
+  "updatedAt": "2026-12-26T07:07:29Z",
+  "sourceCount": 3,
   "jobs": [
+    {
+      "id": "live-remotive-java-a2a301a800",
+      "type": "Live Feed",
+      "company": "Lemon.io",
+      "role": "Senior React Full-stack Developer",
+      "location": "USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Lemon.io%20Senior%20React%20Full-stack%20Developer",
+      "source": "Remotive-Java",
+      "priorityScore": 50
+    },
     {
       "id": "sindhu-1",
       "type": "Product / GCC",
