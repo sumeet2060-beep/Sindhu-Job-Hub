@@ -1,0 +1,2056 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Potala Rama Sindhusha — Career Command Center (Hyderabad)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Merriweather:wght@300;400;700&display=swap" rel="stylesheet">
+  <script>
+tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            serif: ['Merriweather', 'Georgia', 'serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { font-family: 'Inter', system-ui, sans-serif; }
+
+    /* Subtle custom scrollbars */
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: rgba(100, 116, 139, 0.35); border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb:hover { background: rgba(100, 116, 139, 0.55); }
+
+    /* A4 Resume Preview */
+    .a4-page {
+      width: 100%;
+      max-width: 210mm;
+      min-height: 297mm;
+      background: #ffffff;
+      color: #0f172a;
+      box-shadow: 0 20px 45px -15px rgba(15, 23, 42, 0.35);
+      padding: 15mm 17mm;
+      box-sizing: border-box;
+    }
+    .resume-font-sans { font-family: 'Inter', system-ui, sans-serif; }
+    .resume-font-serif { font-family: 'Merriweather', Georgia, serif; }
+
+    .tailor-highlight {
+      background-color: #eef2ff;
+      border-left: 3px solid #4f46e5;
+      padding-left: 8px;
+      margin-left: -11px;
+      border-radius: 2px;
+    }
+
+    /* Clean Print Output for A4 Resume */
+    @media print {
+      @page { size: A4; margin: 0; }
+      html, body {
+        background: #ffffff !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        height: auto !important;
+        overflow: visible !important;
+      }
+      .no-print { display: none !important; }
+      #main-content { display: block !important; padding: 0 !important; margin: 0 !important; max-width: 100% !important; }
+      #tab-tailor { display: block !important; }
+      #tailor-left-panel { display: none !important; }
+      #tailor-preview-pane {
+        display: block !important;
+        width: 100% !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        background: #ffffff !important;
+        overflow: visible !important;
+      }
+      .a4-page {
+        max-width: 100% !important;
+        width: 100% !important;
+        min-height: auto !important;
+        box-shadow: none !important;
+        padding: 12mm 14mm !important;
+        margin: 0 !important;
+      }
+      .tailor-highlight {
+        background: transparent !important;
+        border-left: none !important;
+        padding-left: 0 !important;
+        margin-left: 0 !important;
+      }
+      section, li { break-inside: avoid; }
+    }
+    @media (max-width: 640px) {
+      .a4-page { min-height: auto; padding: 12mm 12mm; }
+      #email-alert-modal > div, #jd-modal > div, #app-modal > div, #snapshot-modal > div, #buyout-modal > div {
+        max-height: 88dvh;
+        overflow-y: auto;
+      }
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 min-h-screen overflow-x-hidden transition-colors duration-200">
+
+  <!-- Toast Container -->
+  <div id="toast-container" class="no-print fixed bottom-4 right-4 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+  <!-- Top Notice & Bench Countdown Header -->
+  <header class="no-print bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 lg:sticky lg:top-0 z-30 shadow-sm">
+    <div class="max-w-[1440px] mx-auto px-3 sm:px-6 lg:px-8 py-2.5 sm:py-3.5">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3">
+        <!-- Brand & Candidate -->
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-600 to-violet-600 flex items-center justify-center text-white font-extrabold text-base shadow">
+              GS
+            </div>
+            <div>
+              <div class="flex items-center gap-2 flex-wrap">
+                <h1 class="text-base sm:text-lg font-extrabold tracking-tight">Sindhu (Potala Rama Sindhusha) — Career Command Center</h1>
+                <span class="px-2 py-0.5 text-[11px] font-semibold rounded-full bg-indigo-100 text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800">
+                  2.5 YOE • Java Full-Stack
+                </span>
+              </div>
+              <p class="text-xs text-slate-500 dark:text-slate-400">
+                Hyderabad • Java • Spring Boot • Angular • React • AWS • Kafka • GenAI/Agentic AI
+              </p>
+            </div>
+          </div>
+
+          <button onclick="toggleTheme()" class="lg:hidden p-2 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300" aria-label="Toggle theme">
+            <svg id="theme-icon-mobile" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"></svg>
+          </button>
+        </div>
+
+        <!-- Countdown Pills + Release Calculator + Theme -->
+        <div class="flex flex-wrap items-center gap-2.5">
+          <div class="bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800/60 rounded-xl px-2.5 py-1 sm:px-3 sm:py-1.5">
+            <div class="text-[10px] font-bold uppercase tracking-wider text-amber-700 dark:text-amber-400">Roll-Off (Jan 14, 2027)</div>
+            <div class="flex items-baseline gap-1">
+              <span id="days-to-jan14" class="text-base font-extrabold text-amber-900 dark:text-amber-200">--</span>
+              <span class="text-[11px] text-amber-700 dark:text-amber-400">days to bench</span>
+            </div>
+          </div>
+
+          <div class="bg-indigo-50 dark:bg-indigo-950/40 border border-indigo-200 dark:border-indigo-800/60 rounded-xl px-2.5 py-1 sm:px-3 sm:py-1.5">
+            <div class="text-[10px] font-bold uppercase tracking-wider text-indigo-700 dark:text-indigo-400">90d Notice (Apr 14, 2027)</div>
+            <div class="flex items-baseline gap-1">
+              <span id="days-to-apr14" class="text-base font-extrabold text-indigo-900 dark:text-indigo-200">--</span>
+              <span class="text-[11px] text-indigo-700 dark:text-indigo-400">days max</span>
+            </div>
+          </div>
+
+          <button onclick="openBuyoutModal()" class="px-3 py-2 rounded-xl bg-emerald-50 dark:bg-emerald-950/40 hover:bg-emerald-100 dark:hover:bg-emerald-900/50 border border-emerald-200 dark:border-emerald-800/60 text-xs font-bold text-emerald-700 dark:text-emerald-300 transition">
+            Release Calc
+          </button>
+
+          <button onclick="toggleTheme()" class="hidden lg:flex p-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition" title="Toggle Dark/Light Theme">
+            <svg id="theme-icon-desktop" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Compact KPI Strip -->
+      <div class="grid grid-cols-3 sm:grid-cols-5 gap-1.5 sm:gap-2.5 mt-2 sm:mt-3 pt-2 sm:pt-3 border-t border-slate-100 dark:border-slate-800/80">
+        <div class="bg-slate-50 dark:bg-slate-800/50 rounded-xl px-2 py-1.5 sm:px-3 sm:py-2 border border-slate-200/70 dark:border-slate-800">
+          <p class="text-[11px] text-slate-500 dark:text-slate-400">Wishlist</p>
+          <p id="kpi-shortlisted" class="text-lg font-bold">0</p>
+        </div>
+        <div class="bg-slate-50 dark:bg-slate-800/50 rounded-xl px-2 py-1.5 sm:px-3 sm:py-2 border border-slate-200/70 dark:border-slate-800">
+          <p class="text-[11px] text-slate-500 dark:text-slate-400">Active Apps</p>
+          <p id="kpi-applied" class="text-lg font-bold text-indigo-600 dark:text-indigo-400">0</p>
+        </div>
+        <div class="bg-slate-50 dark:bg-slate-800/50 rounded-xl px-2 py-1.5 sm:px-3 sm:py-2 border border-slate-200/70 dark:border-slate-800">
+          <p class="text-[11px] text-slate-500 dark:text-slate-400">Interviews</p>
+          <p id="kpi-interviews" class="text-lg font-bold text-emerald-600 dark:text-emerald-400">0</p>
+        </div>
+        <div class="bg-slate-50 dark:bg-slate-800/50 rounded-xl px-2 py-1.5 sm:px-3 sm:py-2 border border-slate-200/70 dark:border-slate-800">
+          <p class="text-[11px] text-slate-500 dark:text-slate-400">Snapshots Saved</p>
+          <p id="kpi-snapshots" class="text-lg font-bold text-violet-600 dark:text-violet-400">0</p>
+        </div>
+        <div class="col-span-2 sm:col-span-1 bg-slate-50 dark:bg-slate-800/50 rounded-xl px-2 py-1.5 sm:px-3 sm:py-2 border border-slate-200/70 dark:border-slate-800">
+          <p class="text-[11px] text-slate-500 dark:text-slate-400">Target FTE CTC</p>
+          <p class="text-lg font-bold text-amber-600 dark:text-amber-400">₹9L – ₹16L</p>
+        </div>
+      </div>
+
+      <!-- 6 Unified Navigation Tabs -->
+      <nav class="flex gap-1.5 overflow-x-auto mt-2.5 sm:mt-3 pt-1 pb-1 snap-x" style="-webkit-overflow-scrolling: touch;" role="tablist">
+        <button onclick="switchTab('jobs')" id="tab-btn-jobs" class="tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition flex items-center gap-1.5 bg-indigo-600 text-white shadow-sm">
+          <span>1. Hyderabad Job Board</span>
+          <span id="badge-jobs-count" class="px-1.5 py-0.5 text-[11px] rounded-full bg-white/20">25</span>
+        </button>
+        <button onclick="switchTab('tracker')" id="tab-btn-tracker" class="tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition flex items-center gap-1.5 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800">
+          <span>2. Application Tracker</span>
+          <span id="badge-tracker-count" class="px-1.5 py-0.5 text-[11px] rounded-full bg-slate-200 dark:bg-slate-700">0</span>
+        </button>
+        <button onclick="switchTab('tailor')" id="tab-btn-tailor" class="tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition flex items-center gap-1.5 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800">
+          <span>3. Resume Tailor & ATS Editor</span>
+          <span id="badge-snapshots-count" class="px-1.5 py-0.5 text-[11px] rounded-full bg-violet-100 text-violet-700 dark:bg-violet-950 dark:text-violet-300">0</span>
+        </button>
+        <button onclick="switchTab('cv')" id="tab-btn-cv" class="tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition flex items-center gap-1.5 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800">
+          <span>4. CV Analyzer & Scripts</span>
+        </button>
+        <button onclick="switchTab('prep')" id="tab-btn-prep" class="tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition flex items-center gap-1.5 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800">
+          <span>5. 90-Day Sprint</span>
+        </button>
+        <button onclick="switchTab('roleprep')" id="tab-btn-roleprep" class="tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition flex items-center gap-1.5 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800">
+          <span>6. Role Interview Prep</span>
+          <span id="badge-roleprep-pct" class="px-1.5 py-0.5 text-[11px] rounded-full bg-emerald-100 text-emerald-700 dark:bg-emerald-950 dark:text-emerald-300">0%</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content" class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 py-6">
+
+    <!-- ==================== TAB 1: HYDERABAD JOB BOARD ==================== -->
+    <section id="tab-jobs" class="tab-panel space-y-5">
+      <div class="bg-white dark:bg-slate-900 rounded-2xl p-3 sm:p-4 border border-slate-200 dark:border-slate-800 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-2.5 sm:gap-4">
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="text-xs font-semibold uppercase tracking-wider text-slate-400 mr-1">Type:</span>
+          <button onclick="setJobFilter('type', 'ALL')" data-filter-type="ALL" class="filter-type-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-indigo-600 text-white">All Targets</button>
+          <button onclick="setJobFilter('type', 'Product / GCC')" data-filter-type="Product / GCC" class="filter-type-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">Product & GCCs</button>
+          <button onclick="setJobFilter('type', 'Consulting / Eng')" data-filter-type="Consulting / Eng" class="filter-type-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">Tier-1 Digital Eng</button>
+          <select id="notice-filter-select" onchange="jobFilters.notice = this.value; renderJobBoard();" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700">
+            <option value="ALL">Notice: All</option>
+            <option value="bench">Bench / Early Release OK</option>
+            <option value="90d">90-Day Notice OK</option>
+          </select>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="text-xs font-semibold uppercase tracking-wider text-slate-400 mr-1">Stack:</span>
+          <button onclick="setJobFilter('stack', 'ALL')" data-filter-stack="ALL" class="filter-stack-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-indigo-600 text-white">All</button>
+          <button onclick="setJobFilter('stack', 'Angular')" data-filter-stack="Angular" class="filter-stack-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">Angular</button>
+          <button onclick="setJobFilter('stack', 'React')" data-filter-stack="React" class="filter-stack-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">React</button>
+          <button onclick="toggleHyderabadFirst()" id="hyd-first-btn" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-emerald-600 text-white">Hyderabad First: ON</button>
+          <button onclick="toggleHyderabadOnly()" id="hyd-only-btn" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">Hyderabad Only: OFF</button>
+          <button onclick="resetHiddenJobs()" id="hidden-jobs-btn" class="hidden px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200">Show Hidden (0)</button>
+        </div>
+
+        <div class="relative w-full md:w-64">
+          <input type="text" id="job-search-input" oninput="renderJobBoard()" placeholder="Search company, skill, area..." class="w-full pl-9 pr-3 py-2 text-sm rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+          <svg class="w-4 h-4 text-slate-400 absolute left-3 top-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+          </svg>
+        </div>
+      </div>
+
+            <div class="bg-slate-100/80 dark:bg-slate-900/70 rounded-xl px-4 py-2.5 border border-slate-200/80 dark:border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs">
+        <div class="flex items-center gap-2 flex-wrap">
+          <span class="inline-flex items-center gap-1.5 font-semibold text-slate-700 dark:text-slate-300">
+            <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+            Feed Source: <span id="feed-source-label" class="text-indigo-600 dark:text-indigo-400">Curated Hyderabad (25) + Local Cache</span>
+          </span>
+          <span class="text-slate-400">•</span>
+          <span class="text-slate-500 dark:text-slate-400">Last Sync: <strong id="feed-updated-label" class="text-slate-700 dark:text-slate-200">Offline / Static</strong></span>
+        </div>
+        <div class="flex items-center gap-2">
+          <button onclick="refreshLiveJobsFeed(true)" id="refresh-jobs-btn" class="px-3 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold transition flex items-center gap-1.5">
+            <span>↻ Refresh Feed</span>
+          </button>
+          <button onclick="clearLiveJobsCache()" class="px-2.5 py-1.5 rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 text-xs font-semibold hover:bg-slate-50 dark:hover:bg-slate-700">
+            Clear Cache
+          </button>
+        </div>
+      </div>
+
+      <div id="job-board-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+    </section>
+
+    <!-- ==================== TAB 2: APPLICATION TRACKER ==================== -->
+    <section id="tab-tracker" class="tab-panel hidden space-y-5">
+      <div class="rounded-xl bg-amber-50 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-800/60 px-4 py-2.5 text-xs text-amber-900 dark:text-amber-200 flex items-center justify-between gap-2">
+        <span>Tip: Browser storage stays local to this device. Export <strong>Backup JSON</strong> once a week.</span>
+        <button onclick="exportJSON()" class="px-2.5 py-1 rounded-lg bg-amber-600 text-white font-bold">Backup Now</button>
+      </div>
+      <div class="bg-white dark:bg-slate-900 rounded-2xl p-4 border border-slate-200 dark:border-slate-800 shadow-sm flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+        <div class="flex flex-wrap items-center gap-2">
+          <button onclick="openAppModal()" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs sm:text-sm font-semibold transition">+ Add Application</button>
+          <select id="tracker-status-filter" onchange="renderTracker()" class="px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs sm:text-sm font-medium">
+            <option value="ALL">All Statuses</option>
+            <option value="Wishlist">Wishlist / Referral Needed</option>
+            <option value="Applied">Applied</option>
+            <option value="OA / Screening">OA / Recruiter Screen</option>
+            <option value="Tech Round 1">Tech Round 1</option>
+            <option value="Tech Round 2">Tech Round 2 / System Design</option>
+            <option value="Managerial / HR">Managerial / HR</option>
+            <option value="Offer">Offer Received 🎉</option>
+            <option value="Rejected">Closed / Rejected</option>
+            <option value="OVERDUE">Overdue Follow-ups</option>
+          </select>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <button onclick="exportCSV()" class="px-3 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-xs font-semibold">Export CSV</button>
+          <button onclick="exportJSON()" class="px-3 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-xs font-semibold">Backup JSON</button>
+          <label class="px-3 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-xs font-semibold cursor-pointer">
+            Restore JSON
+            <input type="file" accept=".json" onchange="importJSON(event)" class="hidden" />
+          </label>
+        </div>
+      </div>
+
+      <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden">
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="border-b border-slate-200 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-800/60 text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+                <th class="py-3.5 px-4">Company & Role</th>
+                <th class="py-3.5 px-4">Resume Snapshot</th>
+                <th class="py-3.5 px-4">Source</th>
+                <th class="py-3.5 px-4">Status</th>
+                <th class="py-3.5 px-4">Target CTC</th>
+                <th class="py-3.5 px-4">Notes</th>
+                <th class="py-3.5 px-4 text-right">Actions</th>
+              </tr>
+            </thead>
+            <tbody id="tracker-table-body" class="divide-y divide-slate-100 dark:divide-slate-800 text-sm"></tbody>
+          </table>
+        </div>
+        <div id="tracker-empty-state" class="hidden p-10 text-center">
+          <p class="text-slate-500 dark:text-slate-400 font-medium">No applications matching this filter yet.</p>
+          <button onclick="openAppModal()" class="mt-3 px-4 py-2 rounded-xl bg-indigo-600 text-white text-xs font-semibold">Add First Application</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 3: INTEGRATED RESUME TAILOR & ATS EDITOR ==================== -->
+    <section id="tab-tailor" class="tab-panel hidden">
+      <!-- Tailor Action Bar -->
+      <div class="no-print bg-white dark:bg-slate-900 rounded-2xl p-4 border border-slate-200 dark:border-slate-800 shadow-sm mb-5 flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+        <div class="flex items-center gap-2.5 flex-wrap">
+          <span class="text-xs font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">Target Context:</span>
+          <input id="tailor-company-input" type="text" placeholder="Company (e.g., EPAM Systems)" class="px-3 py-1.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-semibold w-44" />
+          <input id="tailor-role-input" type="text" placeholder="Role (e.g., Java FS Angular)" class="px-3 py-1.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-semibold w-52" />
+          <div class="inline-flex rounded-lg bg-slate-100 dark:bg-slate-800 p-0.5 border border-slate-200 dark:border-slate-700">
+            <button id="font-btn-sans" onclick="setResumeFont('sans')" class="px-2.5 py-1 text-[11px] font-semibold rounded-md bg-indigo-600 text-white">Sans</button>
+            <button id="font-btn-serif" onclick="setResumeFont('serif')" class="px-2.5 py-1 text-[11px] font-semibold rounded-md text-slate-600 dark:text-slate-300">Serif</button>
+          </div>
+        </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <button onclick="copyPlainTextATS()" class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-xs font-semibold">Copy Plain Text</button>
+            <button onclick="downloadHTMLCopy()" class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-xs font-semibold">Download HTML</button>
+            <button onclick="openOriginalCVModal()" class="px-3 py-1.5 rounded-xl bg-amber-100 dark:bg-amber-950/60 hover:bg-amber-200 dark:hover:bg-amber-900 text-amber-900 dark:text-amber-200 border border-amber-300 dark:border-amber-800 text-xs font-semibold">View Raw Original CV</button>
+            <button onclick="openSnapshotModal(false)" class="px-3 py-1.5 rounded-xl bg-violet-600 hover:bg-violet-700 text-white text-xs font-semibold">Save Snapshot</button>
+            <button onclick="openSnapshotModal(true)" class="px-3.5 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold">Save Snapshot & Log App</button>
+            <button onclick="window.print()" class="px-4 py-1.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold shadow">Download PDF (A4)</button>
+          </div>
+      </div>
+
+      <!-- Split-Screen Workspace -->
+      <div class="grid grid-cols-1 xl:grid-cols-12 gap-6 items-start">
+        <!-- Left Controls (5 cols) -->
+        <aside id="tailor-left-panel" class="no-print xl:col-span-5 bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden">
+          <div class="flex border-b border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-800/60 px-3 pt-2 gap-1">
+            <button onclick="switchTailorSubTab('auto')" id="tsub-auto" class="tsub-btn px-3 py-2 text-xs font-bold rounded-t-lg border-t border-x border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-indigo-600 dark:text-indigo-400 -mb-px">🎯 Auto-Tailor & JD</button>
+            <button onclick="switchTailorSubTab('edit')" id="tsub-edit" class="tsub-btn px-3 py-2 text-xs font-semibold rounded-t-lg text-slate-600 dark:text-slate-300">✏️ Edit Data</button>
+            <button onclick="switchTailorSubTab('snaps')" id="tsub-snaps" class="tsub-btn px-3 py-2 text-xs font-semibold rounded-t-lg text-slate-600 dark:text-slate-300">🗂 Snapshots</button>
+          </div>
+
+          <div class="p-4 space-y-4 max-h-[820px] overflow-y-auto">
+            <!-- Subtab 1: Auto-Tailor -->
+            <div id="tpanel-auto" class="tpanel space-y-4">
+              <div id="tailor-status-banner" class="hidden rounded-xl bg-indigo-50 dark:bg-indigo-950/50 border border-indigo-200 dark:border-indigo-800 p-3 flex items-center justify-between gap-2">
+                <div class="text-xs text-indigo-900 dark:text-indigo-200">
+                  <span class="font-bold">✨ Tailored:</span> <span id="tailor-status-text"></span>
+                </div>
+                <button onclick="resetToUpgradedBase()" class="px-2.5 py-1 rounded-lg bg-white dark:bg-slate-900 border border-indigo-200 dark:border-indigo-700 text-[11px] font-bold text-indigo-700 dark:text-indigo-300">Reset to Upgraded Base</button>
+              </div>
+
+              <div>
+                <div class="flex items-center justify-between mb-1.5">
+                  <label class="text-xs font-bold uppercase tracking-wider text-slate-500">Role Archetype Preset</label>
+                  <button onclick="resetToUpgradedBase()" class="text-[11px] font-semibold text-indigo-600 dark:text-indigo-400 hover:underline">Reset to Upgraded Base</button>
+                </div>
+                <select id="role-preset-select" onchange="applyRolePreset(this.value)" class="w-full px-3 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-300 dark:border-slate-700 text-xs font-semibold">
+                  <option value="base">— Upgraded Base Resume (ATS-Optimized) —</option>
+                  <option value="fullstack-angular">Full-Stack Java + Angular (EPAM / Deloitte / Infosys)</option>
+                  <option value="backend-java">Backend-Heavy Java / Microservices (JPMorgan / DTCC / ICE)</option>
+                  <option value="ai-native">AI-Native Full-Stack Java (Optum / ServiceNow / GCCs)</option>
+                  <option value="cloud-modernization">Cloud & Modernization Engineer (CGI / Luxoft / Persistent)</option>
+                </select>
+              </div>
+
+              <div>
+                <div class="flex items-center justify-between mb-1.5">
+                  <label class="text-xs font-bold uppercase tracking-wider text-slate-500">Paste Job Description (JD)</label>
+                  <button onclick="loadSampleJD()" class="text-[11px] font-semibold text-indigo-600 dark:text-indigo-400 hover:underline">Try Sample JD</button>
+                </div>
+                <textarea id="jd-input" rows="6" placeholder="Paste JD requirements to scan ATS match %, reorder bullets, and tailor keywords..." class="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-300 dark:border-slate-700 text-xs leading-relaxed"></textarea>
+                <button onclick="analyzeAndAutoTailor()" class="mt-2 w-full py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold shadow-sm transition">
+                  ⚡ Analyze & Auto-Tailor Resume
+                </button>
+              </div>
+
+              <div id="ats-results-card" class="hidden rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-800/50 p-4 space-y-3">
+                <div class="grid grid-cols-2 gap-3">
+                  <div class="bg-white dark:bg-slate-900 rounded-xl p-3 border border-slate-200 dark:border-slate-800">
+                    <p class="text-[10px] font-bold uppercase text-slate-400">Base ATS Match</p>
+                    <p id="ats-score-before" class="text-xl font-extrabold">--%</p>
+                  </div>
+                  <div class="bg-emerald-50 dark:bg-emerald-950/40 rounded-xl p-3 border border-emerald-200 dark:border-emerald-800">
+                    <p class="text-[10px] font-bold uppercase text-emerald-700 dark:text-emerald-300">Tailored Match</p>
+                    <div class="flex items-baseline gap-1.5">
+                      <p id="ats-score-after" class="text-xl font-extrabold text-emerald-700 dark:text-emerald-300">--%</p>
+                      <span id="ats-score-delta" class="text-[11px] font-bold text-emerald-600"></span>
+                    </div>
+                  </div>
+                </div>
+                <div>
+                  <p class="text-[10px] font-bold uppercase text-emerald-600 mb-1">Matched Keywords</p>
+                  <div id="matched-chips" class="flex flex-wrap gap-1.5"></div>
+                </div>
+                <div>
+                  <p class="text-[10px] font-bold uppercase text-amber-600 mb-1">Missing (Click to Add to Skills)</p>
+                  <div id="missing-chips" class="flex flex-wrap gap-1.5"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Subtab 2: Edit Base Data -->
+            <div id="tpanel-edit" class="tpanel hidden space-y-3">
+              <input id="edit-name" oninput="syncFromEditor()" type="text" class="w-full px-3 py-2 rounded-lg bg-slate-50 dark:bg-slate-800 border border-slate-300 dark:border-slate-700 text-xs font-semibold" />
+              <input id="edit-headline" oninput="syncFromEditor()" type="text" class="w-full px-3 py-2 rounded-lg bg-slate-50 dark:bg-slate-800 border border-slate-300 dark:border-slate-700 text-xs" />
+              <input id="edit-contact" oninput="syncFromEditor()" type="text" class="w-full px-3 py-2 rounded-lg bg-slate-50 dark:bg-slate-800 border border-slate-300 dark:border-slate-700 text-xs" />
+              <textarea id="edit-summary" oninput="syncFromEditor()" rows="4" class="w-full p-2.5 rounded-lg bg-slate-50 dark:bg-slate-800 border border-slate-300 dark:border-slate-700 text-xs"></textarea>
+              <div id="edit-skills-container" class="space-y-2"></div>
+              <div id="edit-experience-container" class="space-y-2.5"></div>
+            </div>
+
+            <!-- Subtab 3: Snapshots -->
+            <div id="tpanel-snaps" class="tpanel hidden space-y-3">
+              <div id="snapshots-list" class="space-y-2.5"></div>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Right A4 Preview (7 cols) -->
+        <div id="tailor-preview-pane" class="xl:col-span-7 bg-slate-200/90 dark:bg-slate-800/70 rounded-2xl p-4 sm:p-6 flex justify-center items-start overflow-x-auto">
+          <article id="resume-preview" class="a4-page resume-font-sans"></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 4: CV ANALYZER & PITCH SCRIPTS ==================== -->
+    <section id="tab-cv" class="tab-panel hidden space-y-6">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div class="lg:col-span-7 bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">
+          <div class="flex items-center justify-between">
+            <div>
+              <h2 class="text-base font-bold">CV ATS Gap Scorecard (Sindhu's Profile)</h2>
+              <p class="text-xs text-slate-500 dark:text-slate-400">Checks Java 8→17, Spring Security/OAuth2, RxJS, JUnit/Mockito, Docker/K8s, and GenAI terms.</p>
+            </div>
+            <button onclick="loadGarimaBaseCVIntoAnalyzer()" class="text-xs font-semibold text-indigo-600 dark:text-indigo-400 hover:underline">Load Sindhu's CV</button>
+          </div>
+          <textarea id="cv-input-text" rows="9" class="w-full p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-mono"></textarea>
+          <button onclick="analyzeCV()" class="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold">Run ATS Gap Audit</button>
+          <div id="cv-analysis-output" class="hidden pt-4 border-t border-slate-200 dark:border-slate-800 space-y-3">
+            <div class="flex items-center justify-between bg-slate-50 dark:bg-slate-800/70 p-3.5 rounded-xl">
+              <span class="text-xs font-bold text-slate-500">ATS Match Score</span>
+              <span id="cv-score-text" class="text-xl font-extrabold text-indigo-600 dark:text-indigo-400">0%</span>
+            </div>
+            <div id="cv-matched-keywords" class="flex flex-wrap gap-1.5"></div>
+            <div id="cv-missing-keywords" class="flex flex-wrap gap-1.5"></div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">
+          <h2 class="text-base font-bold">Outreach, HR Notice & Naukri Scripts</h2>
+          <div class="flex gap-2">
+            <button onclick="showPitchScript('linkedin')" id="pitch-btn-linkedin" class="pitch-btn flex-1 py-2 rounded-xl text-xs font-semibold bg-indigo-600 text-white">Referral DM</button>
+            <button onclick="showPitchScript('hr')" id="pitch-btn-hr" class="pitch-btn flex-1 py-2 rounded-xl text-xs font-semibold bg-slate-100 dark:bg-slate-800">HR Call</button>
+            <button onclick="showPitchScript('naukri')" id="pitch-btn-naukri" class="pitch-btn flex-1 py-2 rounded-xl text-xs font-semibold bg-slate-100 dark:bg-slate-800">Naukri</button>
+          </div>
+          <textarea id="pitch-script-box" rows="9" readonly class="w-full p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs leading-relaxed"></textarea>
+          <button onclick="copyPitchScript()" class="w-full py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold">Copy Script</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 5: 90-DAY SPRINT & CHECKLIST ==================== -->
+    <section id="tab-prep" class="tab-panel hidden space-y-6">
+      <div class="bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200 dark:border-slate-800 shadow-sm">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+          <div>
+            <h2 class="text-base font-bold">90-Day Technical Prep Checklist (Dec 25, 2026 → Apr 14, 2027)</h2>
+            <p class="text-xs text-slate-500 dark:text-slate-400">Progress persists automatically in your browser.</p>
+          </div>
+          <div class="flex items-center gap-3">
+            <div class="w-36 h-2.5 bg-slate-200 dark:bg-slate-800 rounded-full overflow-hidden">
+              <div id="prep-progress-bar" class="h-full bg-emerald-500 transition-all" style="width:0%"></div>
+            </div>
+            <span id="prep-progress-text" class="text-xs font-bold text-emerald-600 dark:text-emerald-400">0%</span>
+          </div>
+        </div>
+        <div id="prep-checklist-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 6: ROLE-SPECIFIC INTERVIEW PREP ==================== -->
+    <section id="tab-roleprep" class="tab-panel hidden space-y-6">
+      <div id="role-archetype-cards" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3"></div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        <div class="lg:col-span-8 space-y-5">
+          <div id="selected-role-header" class="bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200 dark:border-slate-800 shadow-sm"></div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div class="bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200 dark:border-slate-800 shadow-sm space-y-3">
+              <h3 class="text-sm font-bold">Typical Interview Rounds</h3>
+              <ol id="role-rounds-list" class="space-y-2.5 text-xs"></ol>
+            </div>
+            <div class="bg-amber-50/70 dark:bg-amber-950/25 rounded-2xl p-5 border border-amber-200 dark:border-amber-800/60 shadow-sm space-y-3">
+              <h3 class="text-sm font-bold text-amber-900 dark:text-amber-300">Company-Specific Tips</h3>
+              <ul id="role-company-tips" class="space-y-2 text-xs text-amber-900/90 dark:text-amber-200/90"></ul>
+            </div>
+          </div>
+          <div class="bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">
+            <div class="flex items-center justify-between">
+              <h3 class="text-base font-bold">High-Probability Technical Q&As</h3>
+              <button onclick="expandAllRoleQAs()" id="toggle-all-qa-btn" class="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-xs font-semibold">Expand All</button>
+            </div>
+            <div id="role-qa-list" class="space-y-3"></div>
+          </div>
+        </div>
+
+        <aside class="lg:col-span-4 space-y-5 lg:sticky lg:top-28">
+          <div class="bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">
+            <div class="flex items-center justify-between">
+              <h3 class="text-sm font-bold">⏱️ Mock Interview Timer</h3>
+              <span id="timer-status-badge" class="px-2 py-0.5 text-[10px] font-bold uppercase rounded-full bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300">Ready</span>
+            </div>
+            <div class="grid grid-cols-3 gap-2">
+              <button onclick="setMockTimer(30)" data-preset="30" class="timer-preset-btn py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800">30 min</button>
+              <button onclick="setMockTimer(45)" data-preset="45" class="timer-preset-btn py-1.5 rounded-lg text-xs font-semibold bg-indigo-600 text-white">45 min</button>
+              <button onclick="setMockTimer(60)" data-preset="60" class="timer-preset-btn py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800">60 min</button>
+            </div>
+            <div id="mock-timer-card" class="rounded-2xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 py-5 px-4 text-center">
+              <div id="mock-timer-display" class="text-4xl font-extrabold tabular-nums">45:00</div>
+            </div>
+            <div class="flex gap-2">
+              <button onclick="toggleMockTimer()" id="timer-start-btn" class="flex-1 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold">Start Timer</button>
+              <button onclick="resetMockTimer()" class="px-4 py-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-xs font-semibold">Reset</button>
+            </div>
+          </div>
+
+          <div class="bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200 dark:border-slate-800 shadow-sm space-y-3">
+            <div class="flex items-center justify-between">
+              <h3 class="text-sm font-bold">📝 Practice Scratchpad</h3>
+              <span id="scratchpad-saved-label" class="text-[11px] text-emerald-600 dark:text-emerald-400 font-medium">Auto-saved</span>
+            </div>
+            <textarea id="practice-scratchpad" oninput="saveScratchpad()" rows="9" placeholder="Jot down system design notes, Java snippets, or STAR outlines..." class="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-xs font-mono"></textarea>
+            <div class="flex gap-2">
+              <button onclick="copyScratchpad()" class="flex-1 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 text-xs font-semibold">Copy</button>
+              <button onclick="clearScratchpad()" class="px-3 py-2 rounded-xl text-xs font-semibold text-rose-600 hover:bg-rose-50 dark:hover:bg-rose-950/40">Clear</button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== MODAL: ADD / EDIT APPLICATION ==================== -->
+  <div id="app-modal" class="no-print fixed inset-0 z-50 hidden bg-slate-950/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white dark:bg-slate-900 rounded-2xl max-w-lg w-full p-6 border border-slate-200 dark:border-slate-800 shadow-2xl space-y-4">
+      <div class="flex items-center justify-between">
+        <h3 id="modal-title" class="text-lg font-bold">Add Job Application</h3>
+        <button onclick="closeAppModal()" class="text-slate-400 hover:text-slate-200 text-xl font-bold">&times;</button>
+      </div>
+      <form id="app-form" onsubmit="saveApplication(event)" class="space-y-3">
+        <input type="hidden" id="app-id" />
+        <input type="hidden" id="app-snapshot-id" />
+        <input type="hidden" id="app-snapshot-label" />
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-semibold mb-1">Company *</label>
+            <input type="text" id="app-company" required class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold mb-1">Role *</label>
+            <input type="text" id="app-role" required class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm" />
+          </div>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-semibold mb-1">Source / Referral</label>
+            <input type="text" id="app-source" placeholder="Career Portal / LinkedIn" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold mb-1">Status</label>
+            <select id="app-status" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm">
+              <option value="Wishlist">Wishlist / Referral Needed</option>
+              <option value="Applied">Applied</option>
+              <option value="OA / Screening">OA / Recruiter Screen</option>
+              <option value="Tech Round 1">Tech Round 1</option>
+              <option value="Tech Round 2">Tech Round 2 / System Design</option>
+              <option value="Managerial / HR">Managerial / HR</option>
+              <option value="Offer">Offer Received 🎉</option>
+              <option value="Rejected">Closed / Rejected</option>
+            </select>
+          </div>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-semibold mb-1">Target CTC</label>
+            <input type="text" id="app-ctc" placeholder="e.g., ₹24–30 LPA" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold mb-1">Notes</label>
+            <input type="text" id="app-notes" placeholder="Recruiter, referral, round info" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm" />
+          </div>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold mb-1">Saved Job Description (JD) & Next Follow-Up</label>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 mb-2">
+            <input type="date" id="app-followup" class="px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs" />
+            <input type="text" id="app-release-tag" placeholder="Notice / Release note (e.g., 30d early release)" class="sm:col-span-2 px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs" />
+          </div>
+          <textarea id="app-jd" rows="3" placeholder="Paste JD text here so Sindhu can reopen it before interviews..." class="w-full p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-mono"></textarea>
+        </div>
+        <div class="flex justify-end gap-2 pt-2">
+          <button type="button" onclick="closeAppModal()" class="px-4 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 text-xs font-semibold">Cancel</button>
+          <button type="submit" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold">Save</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: SAVE SNAPSHOT ==================== -->
+  <div id="snapshot-modal" class="no-print fixed inset-0 z-50 hidden bg-slate-950/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white dark:bg-slate-900 rounded-2xl max-w-md w-full p-6 border border-slate-200 dark:border-slate-800 shadow-2xl space-y-4">
+      <div class="flex items-center justify-between">
+        <h3 id="snapshot-modal-title" class="text-lg font-bold">Save Resume Snapshot</h3>
+        <button onclick="closeSnapshotModal()" class="text-slate-400 hover:text-slate-200 text-xl font-bold">&times;</button>
+      </div>
+      <div class="space-y-2">
+        <label class="block text-xs font-semibold">Snapshot Label</label>
+        <input type="text" id="snapshot-label-input" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm" />
+      </div>
+      <div class="flex justify-end gap-2 pt-2">
+        <button onclick="closeSnapshotModal()" class="px-4 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 text-xs font-semibold">Cancel</button>
+        <button onclick="confirmSaveSnapshot()" class="px-4 py-2 rounded-xl bg-violet-600 hover:bg-violet-700 text-white text-xs font-bold">Save Snapshot</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: VIEW RAW ORIGINAL CV COMPARISON ==================== -->
+  <div id="original-cv-modal" class="no-print fixed inset-0 z-50 hidden bg-slate-950/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white dark:bg-slate-900 rounded-2xl max-w-3xl w-full max-h-[85vh] flex flex-col border border-slate-200 dark:border-slate-800 shadow-2xl overflow-hidden">
+      <div class="px-6 py-4 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between">
+        <div>
+          <h3 class="text-base font-bold">Raw Original CV vs. ATS-Upgraded Base</h3>
+          <p class="text-xs text-slate-500 dark:text-slate-400">Verify what was cleaned, condensed, and added for Hyderabad ATS filters.</p>
+        </div>
+        <button onclick="closeOriginalCVModal()" class="text-slate-400 hover:text-slate-200 text-xl font-bold">&times;</button>
+      </div>
+      <div class="p-6 overflow-y-auto grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
+        <div class="space-y-2">
+          <div class="font-bold uppercase tracking-wider text-rose-600 dark:text-rose-400">Raw Original CV (Before)</div>
+          <pre id="raw-original-cv-text" class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 whitespace-pre-wrap font-mono leading-relaxed text-[11px]"></pre>
+        </div>
+        <div class="space-y-2">
+          <div class="font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">Key ATS Upgrades Applied</div>
+          <div class="p-3.5 rounded-xl bg-emerald-50/50 dark:bg-emerald-950/20 border border-emerald-200 dark:border-emerald-800/60 space-y-2 leading-relaxed">
+            <p><strong>1. Headline & Summary:</strong> Added Java 8/17, Spring Boot 3.2, Angular 17+, SSO, and GitHub Copilot / OCI GenAI certification positioning.</p>
+            <p><strong>2. Skills Gaps Fixed:</strong> Added Spring Security, Spring Data JPA, Hibernate, OAuth2/SAML/JWT, RxJS, PrimeNG, Maven/Gradle, JUnit 5, Mockito, SonarQube, Docker, and Swagger/OpenAPI.</p>
+            <p><strong>3. Coforge / TriNet:</strong> Fixed <code>TriNet Inc.as</code> spacing; highlighted Broker Partner Portal, SSO integration, and PEO/ASO SQL workflows.</p>
+            <p><strong>4. Saint-Gobain:</strong> Condensed 7 telecom suite apps (SIRENE, TOM2, Delivery Organizer, SLA, TEMPO, METEO, ACCO) into crisp impact bullets + Connect-My-Partner (~70%), xPresso PHP→Java + PrimeNG migration, Shift-Planner POC (80%), and Angular 17 / Spring Boot 3.2.0 upgrades.</p>
+            <p><strong>5. Vistaar & Turquoise:</strong> Cleaned ABB test plan/case formatting and removed the stray colon under Java/MQ low-light detection.</p>
+          </div>
+        </div>
+      </div>
+      <div class="px-6 py-3.5 border-t border-slate-200 dark:border-slate-800 flex justify-between items-center bg-slate-50 dark:bg-slate-900/80">
+        <button onclick="resetToUpgradedBase(); closeOriginalCVModal();" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold">Reset to Upgraded Base</button>
+        <button onclick="closeOriginalCVModal()" class="px-4 py-2 rounded-xl bg-slate-200 dark:bg-slate-800 text-xs font-semibold">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: RELEASE CALCULATOR ==================== -->
+  <div id="buyout-modal" class="no-print fixed inset-0 z-50 hidden bg-slate-950/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white dark:bg-slate-900 rounded-2xl max-w-md w-full p-6 border border-slate-200 dark:border-slate-800 shadow-2xl space-y-4">
+      <div class="flex items-center justify-between">
+        <h3 class="text-lg font-bold">Coforge Bench Release Calculator</h3>
+        <button onclick="closeBuyoutModal()" class="text-slate-400 text-xl font-bold">&times;</button>
+      </div>
+      <p class="text-xs text-slate-500 dark:text-slate-400">Test early release windows from Jan 14, 2027 bench transition.</p>
+      <div class="space-y-3">
+        <input type="date" id="calc-start-date" value="2027-01-14" onchange="updateReleaseCalc()" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm" />
+        <div>
+          <label class="block text-xs font-semibold mb-1">Release Days: <span id="calc-days-label" class="text-indigo-500 font-bold">30 days</span></label>
+          <input type="range" id="calc-days-slider" min="15" max="90" step="15" value="30" oninput="updateReleaseCalc()" class="w-full accent-indigo-600" />
+        </div>
+        <div class="p-3.5 rounded-xl bg-indigo-50 dark:bg-indigo-950/50 border border-indigo-200 dark:border-indigo-800 text-center">
+          <p class="text-xs text-indigo-700 dark:text-indigo-300">Estimated Joining Date</p>
+          <p id="calc-result-date" class="text-lg font-extrabold mt-0.5">February 13, 2027</p>
+        </div>
+      </div>
+      <div class="flex justify-end">
+        <button onclick="closeBuyoutModal()" class="px-4 py-2 rounded-xl bg-indigo-600 text-white text-xs font-semibold">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // ==================== DATA: GARIMA SINGH'S ATS-UPGRADED BASE RESUME ====================
+    const RAW_ORIGINAL_CV = `POTALA RAMA SINDHUSHA | ramasindhushapotala@gmail.com | +91 7801090729 | Hyderabad, India\nJava Full Stack Engineer with 2.5 years of experience (TriNet, Jul 2024 - Present).\nSkills: Java, Spring Boot, Python, RESTful APIs, Microservices, SQL, MySQL, PostgreSQL, Angular, React, AWS, Docker, Kubernetes, CI/CD, Kafka, GenAI & Agentic AI.\nExperience: TriNet (Legal, Compliance & Benefits Systems; Life & Disability microservices, Angular enrollment workflows, ERISA validation, carrier API integrations).\nProjects: Fatty Liver Disease Prediction System; Automotive Radar & Active Imaging System.\nEducation: B.Tech ECE (Minor in Data Science), VNR VJIET (8.30/10.00).`;
+
+    const BASE_RESUME = {
+      "name": "Potala Rama Sindhusha",
+      "contact": "Hyderabad, India | +91 7801090729 | ramasindhushapotala@gmail.com",
+      "headline": "Java Full-Stack Engineer (2.5 Yrs) | Java • Spring Boot • Microservices • Angular • React • AWS • Kafka | GenAI & Agentic AI | Hyderabad",
+      "summary": "Java Full-Stack Engineer with 2.5 years of experience building and maintaining enterprise microservices and web workflows across legal, compliance, and benefits domains at TriNet. Skilled in Java, Spring Boot, RESTful APIs, SQL (MySQL/PostgreSQL), Angular, React, AWS, Docker, Kubernetes, and Kafka, with an AI-first mindset across Generative AI and Agentic AI.",
+      "skills": [
+            {
+                  "label": "Languages",
+                  "items": "Java, Python, TypeScript, JavaScript, SQL"
+            },
+            {
+                  "label": "Backend",
+                  "items": "Spring Boot, RESTful APIs, Microservices, Kafka, OOP, SOLID, Design Patterns"
+            },
+            {
+                  "label": "Frontend",
+                  "items": "Angular, React, HTML5, CSS3, Responsive Web Design"
+            },
+            {
+                  "label": "Databases",
+                  "items": "MySQL, PostgreSQL"
+            },
+            {
+                  "label": "Cloud, DevOps & AI",
+                  "items": "AWS, Docker, Kubernetes, CI/CD Pipelines, Git, IaC concepts, Generative AI, Agentic AI, Prompt Engineering"
+            },
+            {
+                  "label": "Projects & Domain",
+                  "items": "ERISA & Benefits Compliance, Fatty Liver Disease Prediction System (Python/React), Radar Simulation (MATLAB)"
+            }
+      ],
+      "experience": [
+            {
+                  "company": "TriNet",
+                  "role": "Java Full-Stack Engineer — Legal, Compliance & Benefits Systems",
+                  "location": "Hyderabad",
+                  "dates": "Jul 2024 – Present",
+                  "bullets": [
+                        "Developed and maintained core Life & Disability benefits microservices using Java, Spring Boot, REST APIs, and SQL, enforcing policy limits and ERISA compliance.",
+                        "Built Angular enrollment and plan-modification workflows and integrated third-party insurance carrier APIs for status tracking and payroll deductions.",
+                        "Refactored REST endpoints and database schemas, implemented global exception handling and unified logging, and tuned SQL queries and API payloads within SLAs."
+                  ]
+            }
+      ],
+      "certifications": [
+            "Full Stack Development Master Training — Completed",
+            "Masterclass in Python & Data Science Foundations — Completed",
+            "Deep Learning & Neural Networks Architectural Workshop (3-Day Intensive)",
+            "PCB Designing and Fabrication Training — Technotran"
+      ],
+      "achievements": [
+            "Smart India Hackathon (SIH) — National-level Finalist",
+            "Academic Student Mentor at VNR VJIET — Guided 30+ student teams",
+            "Active NSS Volunteer — Community service and civic events"
+      ],
+      "education": [
+            {
+                  "degree": "B.Tech, Electronics & Communication Engineering (Minor in Data Science)",
+                  "school": "VNR Vignana Jyothi Institute of Engineering & Technology (8.30/10.00)",
+                  "years": "2020 – 2024"
+            },
+            {
+                  "degree": "Intermediate (Class XII)",
+                  "school": "Narayana Junior College (8.50/10.00)",
+                  "years": ""
+            }
+      ]
+};
+
+    const ROLE_PRESETS = {
+      "fullstack-angular": {
+            "label": "Full-Stack Java + Angular / React",
+            "headline": "Java Full-Stack Engineer (2.5 Yrs) | Java • Spring Boot • Angular • React • AWS",
+            "summary": "Java Full-Stack Engineer with 2.5 years of experience delivering compliance-driven microservices and responsive Angular/React web applications. Strong in REST APIs, SQL tuning, Kafka integration, and AWS/Docker delivery.",
+            "priorityKeywords": [
+                  "angular",
+                  "react",
+                  "microservices",
+                  "sql",
+                  "aws"
+            ]
+      },
+      "backend-java": {
+            "label": "Backend Java / Microservices (2–4 YOE)",
+            "headline": "Java Backend & Microservices Engineer | Spring Boot • Kafka • MySQL/PostgreSQL",
+            "summary": "Backend-focused Java Engineer with 2.5 years of experience building resilient benefits and compliance services, third-party carrier API integrations, and query/payload optimizations.",
+            "priorityKeywords": [
+                  "microservices",
+                  "kafka",
+                  "sql",
+                  "api",
+                  "compliance"
+            ]
+      },
+      "ai-native": {
+            "label": "AI-Enabled Java Full-Stack Engineer",
+            "headline": "Java Full-Stack Engineer | Spring Boot • Angular/React • GenAI & Agentic AI",
+            "summary": "Java Full-Stack Engineer combining enterprise Spring Boot/Angular engineering with practical Python ML, prompt engineering, and workflow automation.",
+            "priorityKeywords": [
+                  "python",
+                  "ai",
+                  "automation",
+                  "react",
+                  "microservices"
+            ]
+      },
+      "cloud-modernization": {
+            "label": "Cloud & DevOps-Oriented Java Engineer",
+            "headline": "Java Full-Stack & Cloud Engineer | AWS • Docker • Kubernetes • CI/CD",
+            "summary": "Full-Stack Engineer experienced in containerized deployments, CI/CD pipelines, structured logging, and schema refactoring across AWS environments.",
+            "priorityKeywords": [
+                  "aws",
+                  "docker",
+                  "kubernetes",
+                  "ci/cd",
+                  "schema"
+            ]
+      }
+};
+
+    const JD_KEYWORDS = [
+      'Java 17', 'Java 8', 'Java', 'Spring Boot', 'Spring Security', 'Microservices',
+      'Angular', 'React', 'TypeScript', 'JavaScript', 'RxJS', 'PrimeNG',
+      'REST API', 'SQL', 'Oracle', 'MySQL', 'PostgreSQL', 'Kafka', 'Docker',
+      'Kubernetes', 'AWS', 'Azure', 'CI/CD', 'GitHub Copilot', 'GenAI',
+      'Generative AI', 'SSO', 'OAuth2', 'JWT', 'JUnit', 'Mockito', 'Maven', 'Agile'
+    ];
+
+    const PREP_TOPICS = [
+      { category: 'Core Java 17 & Concurrency', items: ['Streams, Optional, Records', 'ExecutorService & CompletableFuture', 'JVM GC & Heap Tuning', 'HashMap & ConcurrentHashMap'] },
+      { category: 'Spring Boot 3 & Microservices', items: ['Auto-config & Actuator', 'Spring Security, OAuth2 & SSO', 'Resilience4j Circuit Breaker', 'Kafka / Idempotency'] },
+      { category: 'Angular 17+ & Frontend', items: ['RxJS (switchMap, debounceTime)', 'Change Detection & Signals', 'Auth Guards & Interceptors', 'Bundle Lazy Loading'] },
+      { category: 'SQL & Persistence', items: ['Indexing & Explain Plans', 'Hibernate N+1 Fixes', '@Transactional Rollbacks', 'Oracle/MySQL Tuning'] },
+      { category: 'System Design', items: ['SOLID & Strategy Pattern', 'Rate Limiting & Caching', 'Multi-Tenant HR/Payroll Design', 'API Versioning'] },
+      { category: 'AI-SDLC & Behavioral', items: ['Copilot Code Review Guardrails', 'TriNet Portal Ownership Story', 'PHP→Java Migration Story', 'Bench Release Pitch'] }
+    ];
+
+    const ROLE_ARCHETYPES = [
+      {
+        id: 'product', shortTitle: 'Product & Big Tech', companies: 'Apple, ServiceNow',
+        badgeClass: 'bg-violet-100 text-violet-700 dark:bg-violet-950 dark:text-violet-300',
+        focusSummary: 'DSA, multi-tenant SaaS design, frontend rendering performance & Java concurrency.',
+        rounds: [
+          { label: 'Coding / DSA', desc: 'Arrays, HashMap, Trees, Sliding Window + complexity.' },
+          { label: 'Full-Stack Deep-Dive', desc: 'Java 17 internals, SSO/security, Angular 17+ performance.' },
+          { label: 'System Design', desc: 'Rate limiters, notifications, workflow engines.' },
+          { label: 'Hiring Manager', desc: 'Ownership, ambiguity, production incident response.' }
+        ],
+        tips: ['Highlight building TriNet’s Broker Partner Portal from scratch.', 'Connect OCI GenAI & Copilot certs to faster, safer PR reviews.'],
+        qas: [
+          { id: 'p1', tag: 'DSA', q: 'Design a thread-safe LRU Cache in Java.', a: 'HashMap + Doubly Linked List with a ReentrantLock around compound get/put mutations.' },
+          { id: 'p2', tag: 'HLD', q: 'Design a distributed rate limiter for SaaS APIs.', a: 'Redis atomic Lua script (Token Bucket / Sliding Window) at the API Gateway with 429 + Retry-After.' },
+          { id: 'p3', tag: 'Angular', q: 'Optimize an Angular table with 5,000+ rows.', a: 'CDK Virtual Scroll, OnPush change detection, trackBy, and server-side pagination.' },
+          { id: 'p4', tag: 'Concurrency', q: 'CompletableFuture vs parallelStream for I/O calls.', a: 'Use CompletableFuture with a dedicated bounded ExecutorService, timeouts, and fallbacks.' },
+          { id: 'p5', tag: 'LLD', q: 'Model evolving validation rules cleanly.', a: 'Strategy Pattern + Spring Registry injection to keep code Open/Closed.' }
+        ]
+      },
+      {
+        id: 'fintech', shortTitle: 'FinTech & Banking', companies: 'JPMorgan, Wells Fargo, ICE, DTCC',
+        badgeClass: 'bg-sky-100 text-sky-700 dark:bg-sky-950 dark:text-sky-300',
+        focusSummary: 'JVM GC, concurrency, ACID transactions, Kafka idempotency & Spring Security.',
+        rounds: [
+          { label: 'Core Java & Streams', desc: 'Collections, equals/hashCode, immutability.' },
+          { label: 'JVM & DB Internals', desc: 'G1GC, @Transactional pitfalls, locking & isolation.' },
+          { label: 'Event-Driven HLD', desc: 'Outbox pattern, retries, reconciliation.' },
+          { label: 'VP / Director', desc: 'Risk controls, auditability, release stability.' }
+        ],
+        tips: ['Emphasize zero-data-loss mindset from TriNet PEO/ASO & invoice workflows.', 'Know Pessimistic vs Optimistic locking cold.'],
+        qas: [
+          { id: 'f1', tag: 'JVM', q: 'Debug an OutOfMemoryError in production.', a: 'HeapDumpOnOutOfMemoryError + MAT dominator analysis + container RAM limit check.' },
+          { id: 'f2', tag: 'Kafka', q: 'Ensure idempotent event processing.', a: 'Idempotent producer + Transactional Outbox + unique DB constraint on consumer.' },
+          { id: 'f3', tag: 'Spring', q: 'Why does @Transactional fail to roll back?', a: 'Self-invocation bypassing proxy, checked exceptions without rollbackFor, or caught errors.' },
+          { id: 'f4', tag: 'SQL', q: 'Optimistic vs Pessimistic locking.', a: 'Pessimistic for high-contention ledger rows; Optimistic (@Version) for low/medium contention.' },
+          { id: 'f5', tag: 'Security', q: 'JWT revocation & SSO.', a: 'Short-lived RS256 access tokens, HttpOnly refresh cookies, Redis denylist for jti.' }
+        ]
+      },
+      {
+        id: 'healthcare', shortTitle: 'Healthcare & GCCs', companies: 'Optum, Johnson & Johnson',
+        badgeClass: 'bg-emerald-100 text-emerald-700 dark:bg-emerald-950 dark:text-emerald-300',
+        focusSummary: 'Resilience4j, Saga pattern, Cloud/K8s health probes, SQL tuning & PII safety.',
+        rounds: [
+          { label: 'Full-Stack Screen', desc: 'REST APIs, SQL joins, Angular/React state.' },
+          { label: 'Microservices & Cloud', desc: 'Circuit breakers, CI/CD, observability.' },
+          { label: 'Debugging Round', desc: 'Slow query tuning, partial failure handling.' },
+          { label: 'Behavioral', desc: 'Agile delivery, compliance, cross-team alignment.' }
+        ],
+        tips: ['Highlight SSO security and PII/PHI protection awareness.', 'Bring concrete metrics from Saint-Gobain & TriNet.'],
+        qas: [
+          { id: 'h1', tag: 'Resilience', q: 'Circuit Breaker states & pairing with Retry.', a: 'Closed → Open → Half-Open; pair with jittered retry on idempotent calls + fallback.' },
+          { id: 'h2', tag: 'Saga', q: 'Orchestration vs Choreography Saga.', a: 'Orchestration centralizes compensations for complex flows; Choreography fits light events.' },
+          { id: 'h3', tag: 'JPA', q: 'Fix Hibernate N+1 queries.', a: 'JOIN FETCH, @EntityGraph, @BatchSize, or DTO projections.' },
+          { id: 'h4', tag: 'K8s', q: 'Readiness vs Liveness probes.', a: 'Readiness controls traffic routing; Liveness restarts deadlocked pods.' },
+          { id: 'h5', tag: 'API', q: 'REST vs GraphQL trade-offs.', a: 'REST for standard CRUD/caching; GraphQL for multi-client over-fetching relief.' }
+        ]
+      },
+      {
+        id: 'consulting', shortTitle: 'Digital Eng & Consulting', companies: 'EPAM, Persistent, Deloitte, Luxoft, CGI',
+        badgeClass: 'bg-indigo-100 text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300',
+        focusSummary: 'Java 17/21 features, live Stream coding, Spring Boot 3, Agile & client delivery.',
+        rounds: [
+          { label: 'Live Coding', desc: 'Java Streams, string/array logic, UI component.' },
+          { label: 'Spring & Architecture', desc: 'DI, lifecycle, REST conventions, DB design.' },
+          { label: 'Client Fit', desc: 'Modernization stories, sprint ownership, QA.' }
+        ],
+        tips: ['EPAM & Deloitte love clear modernization narratives (PHP→Java, Angular 17 upgrade).', 'Keep 2-minute STAR stories ready.'],
+        qas: [
+          { id: 'c1', tag: 'Java 17+', q: 'Records, Sealed Classes & Virtual Threads.', a: 'Immutable DTOs, restricted hierarchies, and lightweight I/O concurrency.' },
+          { id: 'c2', tag: 'Streams', q: 'Top-paid employee per department via Streams.', a: 'Collectors.groupingBy(dept, Collectors.maxBy(Comparator.comparingDouble(salary))).' },
+          { id: 'c3', tag: 'Spring', q: 'Bean lifecycle & @Repository.', a: 'Instantiation → DI → PostProcessors → @PostConstruct; @Repository translates DB exceptions.' },
+          { id: 'c4', tag: 'Angular', q: 'Cancel stale search API calls.', a: 'debounceTime + distinctUntilChanged + switchMap.' },
+          { id: 'c5', tag: 'STAR', q: 'Handling a pre-release production bug.', a: 'Triage, rollback/hotfix, add regression tests, transparent stakeholder updates.' }
+        ]
+      }
+    ];
+
+        const CURATED_JOBS = [
+  {
+    "id": "sindhu-1",
+    "type": "Product / GCC",
+    "company": "Optum",
+    "role": "Software Engineer — Java Full Stack (2–4 YOE)",
+    "location": "Hyderabad (Gachibowli)",
+    "ctc": "₹10–15 LPA",
+    "stack": [
+      "Java",
+      "Spring Boot",
+      "Angular",
+      "SQL"
+    ],
+    "preset": "fullstack-angular",
+    "applyUrl": "https://careers.unitedhealthgroup.com",
+    "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Optum%20Java%20Hyderabad"
+  },
+  {
+    "id": "sindhu-2",
+    "type": "Product / GCC",
+    "company": "JPMorgan Chase",
+    "role": "Software Engineer II — Java / Full Stack",
+    "location": "Hyderabad (HITEC City)",
+    "ctc": "₹12–18 LPA",
+    "stack": [
+      "Java",
+      "Spring Boot",
+      "Microservices",
+      "React"
+    ],
+    "preset": "backend-java",
+    "applyUrl": "https://careers.jpmorgan.com",
+    "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=JPMorgan%20Java%20Hyderabad"
+  },
+  {
+    "id": "sindhu-3",
+    "type": "Product / GCC",
+    "company": "Wells Fargo",
+    "role": "Software Engineer — Java Full Stack",
+    "location": "Hyderabad",
+    "ctc": "₹11–16 LPA",
+    "stack": [
+      "Java",
+      "Spring Boot",
+      "Angular",
+      "SQL"
+    ],
+    "preset": "backend-java",
+    "applyUrl": "https://www.wellsfargojobs.com",
+    "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Wells%20Fargo%20Java%20Hyderabad"
+  },
+  {
+    "id": "sindhu-4",
+    "type": "Product / GCC",
+    "company": "Oracle",
+    "role": "Associate / Software Engineer — Full Stack",
+    "location": "Hyderabad (HITEC City)",
+    "ctc": "₹11–16 LPA",
+    "stack": [
+      "Java",
+      "Spring Boot",
+      "SQL",
+      "React"
+    ],
+    "preset": "backend-java",
+    "applyUrl": "https://careers.oracle.com",
+    "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Oracle%20Java%20Hyderabad"
+  },
+  {
+    "id": "sindhu-5",
+    "type": "Consulting / Eng",
+    "company": "EPAM Systems",
+    "role": "Software Engineer — Java Full Stack",
+    "location": "Hyderabad (Hybrid)",
+    "ctc": "₹10–15 LPA",
+    "stack": [
+      "Java",
+      "Spring Boot",
+      "Angular",
+      "AWS"
+    ],
+    "preset": "fullstack-angular",
+    "applyUrl": "https://www.epam.com/careers",
+    "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=EPAM%20Java%20Hyderabad"
+  },
+  {
+    "id": "sindhu-6",
+    "type": "Consulting / Eng",
+    "company": "Deloitte India",
+    "role": "Consultant — Java Full Stack",
+    "location": "Hyderabad",
+    "ctc": "₹9–14 LPA",
+    "stack": [
+      "Java",
+      "Spring Boot",
+      "Angular",
+      "SQL"
+    ],
+    "preset": "fullstack-angular",
+    "applyUrl": "https://www2.deloitte.com/ui/en/careers.html",
+    "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Deloitte%20Java%20Hyderabad"
+  },
+  {
+    "id": "sindhu-7",
+    "type": "Consulting / Eng",
+    "company": "Persistent Systems",
+    "role": "Software Engineer — Java / Microservices",
+    "location": "Hyderabad (Hybrid)",
+    "ctc": "₹9–14 LPA",
+    "stack": [
+      "Java",
+      "Spring Boot",
+      "Docker",
+      "AWS"
+    ],
+    "preset": "cloud-modernization",
+    "applyUrl": "https://www.persistent.com/careers",
+    "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Persistent%20Java%20Hyderabad"
+  },
+  {
+    "id": "sindhu-8",
+    "type": "Product / GCC",
+    "company": "ServiceNow",
+    "role": "Software Engineer — Full Stack Platform",
+    "location": "Hyderabad",
+    "ctc": "₹14–22 LPA",
+    "stack": [
+      "Java",
+      "Microservices",
+      "React",
+      "REST API"
+    ],
+    "preset": "ai-native",
+    "applyUrl": "https://careers.servicenow.com",
+    "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=ServiceNow%20Java%20Hyderabad"
+  }
+];
+
+    // ==================== STATE ====================
+    let jobFilters = { type: 'ALL', stack: 'ALL', excludeEmailAlerts: false, hyderabadFirst: true, hyderabadOnly: false, notice: 'ALL' };
+    let hiddenJobIds = [];
+    let activeJdModalPacket = '';
+    let applications = [];
+    let snapshots = [];
+    let completedPrepIds = [];
+    let masteredRoleQAs = [];
+    let allQAsExpanded = false;
+    let currentResume = deepClone(BASE_RESUME);
+    let tailoredFields = { headline: false, summary: false, skills: false, bullets: false };
+    let resumeFont = 'sans';
+    let pendingSnapshotAndLogApp = false;
+    let currentPitchTab = 'linkedin';
+
+    // Mock Timer
+    let mockTimerPresetMins = 45;
+    let mockTimerRemainingSecs = 45 * 60;
+    let mockTimerInterval = null;
+    let mockTimerRunning = false;
+
+    function deepClone(o) { return JSON.parse(JSON.stringify(o)); }
+
+    // ==================== INIT ====================
+    window.addEventListener('DOMContentLoaded', () => {
+      initTheme();
+      updateCountdowns();
+      loadState();
+      renderJobBoard();
+      renderTracker();
+      populateEditorFields();
+      renderResumePreview();
+      renderSnapshots();
+      loadGarimaBaseCVIntoAnalyzer();
+      showPitchScript('linkedin');
+      renderPrepChecklist();
+      renderRolePrepSection();
+      loadScratchpad();
+      updateKPIs();
+      
+      refreshLiveJobsFeed();
+    });
+
+    function loadState() {
+      try { applications = JSON.parse(localStorage.getItem('sindhu_u_apps_v1') || '[]'); } catch { applications = []; }
+      try { snapshots = JSON.parse(localStorage.getItem('sindhu_u_snaps_v1') || '[]'); } catch { snapshots = []; }
+      try { completedPrepIds = JSON.parse(localStorage.getItem('sindhu_u_prep_v1') || '[]'); } catch { completedPrepIds = []; }
+      try { masteredRoleQAs = JSON.parse(localStorage.getItem('sindhu_u_qa_v1') || '[]'); } catch { masteredRoleQAs = []; }
+      try { hiddenJobIds = JSON.parse(localStorage.getItem('sindhu_u_hidden_jobs_v1') || '[]'); } catch { hiddenJobIds = []; }
+    }
+
+    function saveApps() {
+      localStorage.setItem('sindhu_u_apps_v1', JSON.stringify(applications));
+      updateKPIs();
+    }
+
+    function saveSnapshots() {
+      localStorage.setItem('sindhu_u_snaps_v1', JSON.stringify(snapshots));
+      updateKPIs();
+    }
+
+    function updateKPIs() {
+      document.getElementById('kpi-shortlisted').textContent = applications.filter(a => a.status === 'Wishlist').length;
+      document.getElementById('kpi-applied').textContent = applications.filter(a => !['Wishlist', 'Rejected'].includes(a.status)).length;
+      document.getElementById('kpi-interviews').textContent = applications.filter(a => ['OA / Screening', 'Tech Round 1', 'Tech Round 2', 'Managerial / HR', 'Offer'].includes(a.status)).length;
+      document.getElementById('kpi-snapshots').textContent = snapshots.length;
+      document.getElementById('badge-tracker-count').textContent = applications.length;
+      document.getElementById('badge-snapshots-count').textContent = snapshots.length;
+    }
+
+    function updateCountdowns() {
+      const now = new Date();
+      const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+      const ms = 86400000;
+      document.getElementById('days-to-jan14').textContent = Math.max(0, Math.ceil((new Date(2027, 0, 14) - today) / ms));
+      document.getElementById('days-to-apr14').textContent = Math.max(0, Math.ceil((new Date(2027, 3, 14) - today) / ms));
+    }
+
+    // ==================== TAB SWITCHING ====================
+    function switchTab(tab) {
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.add('hidden'));
+      document.getElementById(`tab-${tab}`).classList.remove('hidden');
+      document.querySelectorAll('.tab-btn').forEach(b => {
+        b.classList.remove('bg-indigo-600', 'text-white', 'shadow-sm');
+        b.classList.add('text-slate-600', 'dark:text-slate-300', 'hover:bg-slate-100', 'dark:hover:bg-slate-800');
+      });
+      const active = document.getElementById(`tab-btn-${tab}`);
+      active.classList.add('bg-indigo-600', 'text-white', 'shadow-sm');
+      active.classList.remove('text-slate-600', 'dark:text-slate-300', 'hover:bg-slate-100', 'dark:hover:bg-slate-800');
+    }
+
+    // ==================== TAB 1: JOB BOARD ====================
+    const EMAIL_ALERTS_KEY = 'sindhu_u_email_alerts_v1';
+
+    function openEmailAlertModal() {}
+    
+    function loadSavedEmailAlerts() {
+      try {
+        const saved = JSON.parse(localStorage.getItem(EMAIL_ALERTS_KEY) || '[]');
+        if (Array.isArray(saved) && saved.length) {
+          mergeRemoteJobs_(saved);
+          renderJobBoard();
+        }
+      } catch {}
+    }
+    
+    
+
+    const LIVE_JOBS_URL = './jobs.json';
+    const LIVE_JOBS_CACHE_KEY = 'sindhu_u_live_jobs_v1';
+
+    function updateFeedStatusUI_(sourceText, updatedText) {
+      const srcEl = document.getElementById('feed-source-label');
+      const updEl = document.getElementById('feed-updated-label');
+      if (srcEl) srcEl.textContent = sourceText;
+      if (updEl) updEl.textContent = updatedText;
+    }
+
+    function clearLiveJobsCache() {
+      localStorage.removeItem(LIVE_JOBS_CACHE_KEY);
+      updateFeedStatusUI_('Curated Hyderabad (25)', 'Cache cleared');
+      showToast('Cleared cached job feed');
+    }
+
+    async function refreshLiveJobsFeed(isManual = false) {
+      const btn = document.getElementById('refresh-jobs-btn');
+      if (btn) {
+        btn.disabled = true;
+        btn.innerHTML = '<span>↻ Syncing...</span>';
+      }
+      try {
+        const res = await fetch(`${LIVE_JOBS_URL}?t=${Date.now()}`, { cache: 'no-store' });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const payload = await res.json();
+        const remoteJobs = Array.isArray(payload) ? payload : (payload.jobs || []);
+        const updatedAt = payload.updatedAt || new Date().toISOString();
+        if (!remoteJobs.length) {
+          updateFeedStatusUI_('Curated Hyderabad (25) + jobs.json (0 new)', new Date(updatedAt).toLocaleString('en-IN'));
+          if (isManual) showToast('No new jobs in jobs.json yet');
+          return;
+        }
+        localStorage.setItem(LIVE_JOBS_CACHE_KEY, JSON.stringify({ updatedAt, jobs: remoteJobs }));
+        mergeRemoteJobs_(remoteJobs);
+        renderJobBoard();
+        updateFeedStatusUI_(`Live Feed (+${remoteJobs.length} from jobs.json)`, new Date(updatedAt).toLocaleString('en-IN'));
+        showToast(`Refreshed ${remoteJobs.length} live jobs`);
+      } catch {
+        try {
+          const cached = JSON.parse(localStorage.getItem(LIVE_JOBS_CACHE_KEY) || 'null');
+          if (cached && Array.isArray(cached.jobs) && cached.jobs.length) {
+            mergeRemoteJobs_(cached.jobs);
+            renderJobBoard();
+            updateFeedStatusUI_(`Cached Feed (+${cached.jobs.length})`, cached.updatedAt ? new Date(cached.updatedAt).toLocaleString('en-IN') : 'Cached');
+            if (isManual) showToast('Offline/file mode: loaded cached feed');
+          } else {
+            updateFeedStatusUI_('Curated Hyderabad (25) — Offline/Local', 'No jobs.json yet');
+            if (isManual) showToast('No jobs.json reachable; showing 25 curated roles');
+          }
+        } catch {
+          updateFeedStatusUI_('Curated Hyderabad (25) — Offline/Local', 'Static');
+        }
+      } finally {
+        if (btn) {
+          btn.disabled = false;
+          btn.innerHTML = '<span>↻ Refresh Feed</span>';
+        }
+      }
+    }
+
+    function mergeRemoteJobs_(remoteJobs) {
+      const seenIds = new Set(CURATED_JOBS.map(j => j.id));
+      const seenPairs = new Set(CURATED_JOBS.map(j => `${String(j.company||'').toLowerCase().trim()}|${String(j.role||'').toLowerCase().trim()}`));
+      for (const rj of remoteJobs) {
+        if (!rj || !rj.id || seenIds.has(rj.id)) continue;
+        const pairKey = `${String(rj.company||'').toLowerCase().trim()}|${String(rj.role||'').toLowerCase().trim()}`;
+        if (seenPairs.has(pairKey)) continue;
+        CURATED_JOBS.push({
+          id: String(rj.id),
+          type: rj.type || 'Product / GCC',
+          source: rj.source || '',
+          company: rj.company || 'Company',
+          role: rj.role || 'Java Full-Stack Engineer',
+          location: rj.location || 'Hyderabad',
+          ctc: rj.ctc || 'Market',
+          stack: Array.isArray(rj.stack) && rj.stack.length ? rj.stack : ['Java', 'Spring Boot'],
+          preset: rj.preset || 'fullstack-angular',
+          applyUrl: rj.applyUrl || 'https://www.linkedin.com/jobs/',
+          linkedinUrl: rj.linkedinUrl || 'https://www.linkedin.com/jobs/'
+        });
+        seenIds.add(rj.id);
+        seenPairs.add(pairKey);
+      }
+    }
+
+    function setJobFilter(cat, val) {
+      jobFilters[cat] = val;
+      const cls = cat === 'type' ? 'filter-type-btn' : 'filter-stack-btn';
+      const attr = cat === 'type' ? 'data-filter-type' : 'data-filter-stack';
+      document.querySelectorAll(`.${cls}`).forEach(b => {
+        b.className = `${cls} px-3 py-1.5 rounded-lg text-xs font-semibold ${b.getAttribute(attr) === val ? 'bg-indigo-600 text-white' : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300'}`;
+      });
+      renderJobBoard();
+    }
+
+    function toggleExcludeEmailAlerts() {
+      jobFilters.excludeEmailAlerts = !jobFilters.excludeEmailAlerts;
+      if (jobFilters.excludeEmailAlerts && jobFilters.type === 'Email Alert') {
+        setJobFilter('type', 'ALL');
+        return;
+      }
+      const btn = document.getElementById('exclude-email-alerts-btn');
+      if (btn) {
+        btn.textContent = jobFilters.excludeEmailAlerts ? 'Hide Email Alerts: ON' : 'Hide Email Alerts: OFF';
+        btn.className = jobFilters.excludeEmailAlerts
+          ? 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-amber-600 text-white border border-amber-600'
+          : 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-amber-50 dark:bg-amber-950/40 text-amber-800 dark:text-amber-300 border border-amber-200 dark:border-amber-800/60';
+      }
+      renderJobBoard();
+    }
+
+    function renderJobBoard() {
+      const q = (document.getElementById('job-search-input').value || '').toLowerCase().trim();
+      const isEmailAlertJob = j => {
+        const t = String(j.type || '').toLowerCase();
+        const src = String(j.source || '').toLowerCase();
+        return t.includes('email') || t.includes('alert') || src.includes('email') || src.includes('alert');
+      };
+      const hiddenBtn = document.getElementById('hidden-jobs-btn');
+      if (hiddenBtn) {
+        if (hiddenJobIds.length) {
+          hiddenBtn.classList.remove('hidden');
+          hiddenBtn.textContent = `Show Hidden (${hiddenJobIds.length})`;
+        } else {
+          hiddenBtn.classList.add('hidden');
+        }
+      }
+      const filtered = CURATED_JOBS.filter(j => {
+        if (hiddenJobIds.includes(j.id)) return false;
+        const emailFlag = isEmailAlertJob(j);
+        if (jobFilters.excludeEmailAlerts && emailFlag) return false;
+        const tOk = jobFilters.type === 'ALL'
+          || (jobFilters.type === 'Email Alert' ? emailFlag : j.type === jobFilters.type);
+        const nOk = jobFilters.notice === 'ALL' || (jobFilters.notice === 'bench' ? j.type === 'Consulting / Eng' : j.type !== 'Consulting / Eng');
+        const sOk = jobFilters.stack === 'ALL' || j.stack.some(s => s.toLowerCase().includes(jobFilters.stack.toLowerCase()));
+        const qOk = !q || j.company.toLowerCase().includes(q) || j.role.toLowerCase().includes(q) || j.location.toLowerCase().includes(q);
+        const isHyd = String(j.location || '').toLowerCase().includes('hyderabad');
+        const hOk = !jobFilters.hyderabadOnly || isHyd;
+        return tOk && nOk && sOk && qOk && hOk;
+      });
+      if (jobFilters.hyderabadFirst) {
+        filtered.sort((a, b) => {
+          const ah = String(a.location || '').toLowerCase().includes('hyderabad') ? 0 : 1;
+          const bh = String(b.location || '').toLowerCase().includes('hyderabad') ? 0 : 1;
+          return ah - bh;
+        });
+      }
+      document.getElementById('badge-jobs-count').textContent = filtered.length;
+      document.getElementById('job-board-grid').innerHTML = filtered.map(j => `
+        <div class="bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200 dark:border-slate-800 shadow-sm flex flex-col justify-between gap-4">
+          <div class="space-y-2.5">
+            <div class="flex items-start justify-between gap-2">
+              <div>
+                <span class="px-2 py-0.5 text-[10px] font-bold rounded-md ${j.type === 'Product / GCC' ? 'bg-violet-100 text-violet-700 dark:bg-violet-950 dark:text-violet-300' : 'bg-sky-100 text-sky-700 dark:bg-sky-950 dark:text-sky-300'}">${j.type}</span>
+                <h3 class="text-base font-bold mt-1">${j.company}</h3>
+                <p class="text-xs font-medium text-indigo-600 dark:text-indigo-400">${j.role}</p>
+              </div>
+              <div class="flex flex-col items-end gap-1">
+                <span class="px-2.5 py-1 rounded-lg bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 text-xs font-bold whitespace-nowrap">${j.ctc}</span>
+                <span class="px-1.5 py-0.5 text-[10px] font-bold rounded ${String(j.location||'').toLowerCase().includes('hyderabad') ? 'bg-teal-100 text-teal-800 dark:bg-teal-950 dark:text-teal-300' : 'bg-slate-200 text-slate-700 dark:bg-slate-800 dark:text-slate-300'}">${String(j.location||'').toLowerCase().includes('hyderabad') ? 'HYD' : 'REMOTE'}</span>
+              </div>
+            </div>
+            <div class="flex items-center justify-between gap-2 flex-wrap">
+              <p class="text-xs text-slate-500 dark:text-slate-400">📍 ${j.location}</p>
+              <span class="px-2 py-0.5 text-[10px] font-semibold rounded bg-amber-50 text-amber-800 dark:bg-amber-950/60 dark:text-amber-300">${j.type === 'Consulting / Eng' ? '30–45d Early OK' : '90d Notice OK'}</span>
+            </div>
+            <div class="flex flex-wrap gap-1.5">
+              ${j.stack.map(t => `<span class="px-2 py-0.5 text-[11px] rounded-md bg-slate-100 dark:bg-slate-800">${t}</span>`).join('')}
+            </div>
+          </div>
+          <div class="pt-3 border-t border-slate-100 dark:border-slate-800 space-y-2">
+            <div class="flex gap-2">
+              <a href="${j.applyUrl}" target="_blank" rel="noopener noreferrer" class="flex-1 text-center py-1.5 px-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-xs font-semibold">Portal ↗</a>
+              <a href="${j.linkedinUrl}" target="_blank" rel="noopener noreferrer" class="flex-1 text-center py-1.5 px-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-xs font-semibold">LinkedIn ↗</a>
+            </div>
+            <div class="flex gap-2">
+              <button onclick="quickAddJob('${j.id}')" class="flex-1 py-2 px-2 rounded-xl bg-slate-900 dark:bg-slate-700 hover:bg-slate-800 text-white text-xs font-semibold">+ Tracker</button>
+              <button onclick="tailorForJob('${j.id}')" class="flex-1 py-2 px-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold">✨ Tailor</button>
+              <button onclick="atsAuditJob('${j.id}')" class="py-2 px-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold">ATS</button>
+              <button onclick="hideJobCard('${j.id}')" title="Hide card" class="py-2 px-2 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-rose-50 text-slate-500 hover:text-rose-600 text-xs font-semibold">Hide</button>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function quickAddJob(id) {
+      const j = CURATED_JOBS.find(x => x.id === id);
+      if (!j) return;
+      applications.unshift({ id: 'app-' + Date.now(), company: j.company, role: j.role, source: 'Portal', status: 'Wishlist', ctc: j.ctc, notes: j.location, snapshotId: '', snapshotLabel: '' });
+      saveApps();
+      renderTracker();
+      showToast(`Added ${j.company} to Tracker`);
+    }
+
+
+    function atsAuditJob(id) {
+      const j = CURATED_JOBS.find(x => x.id === id);
+      if (!j) return;
+      const jdText = `${j.company} - ${j.role} (${j.location}). Stack: ${(j.stack || []).join(', ')}. Java 17, Spring Boot 3, Microservices, Angular 17+, SQL.`;
+      document.getElementById('cv-input-text').value = `${getResumePlainText(currentResume || BASE_RESUME)}\n\nTARGET JD:\n${jdText}`;
+      analyzeCV();
+      switchTab('cv');
+      showToast(`Ran ATS audit for ${j.company}`);
+    }
+
+    function tailorForJob(id) {
+      const j = CURATED_JOBS.find(x => x.id === id);
+      if (!j) return;
+      document.getElementById('tailor-company-input').value = j.company;
+      document.getElementById('tailor-role-input').value = j.role;
+      document.getElementById('role-preset-select').value = j.preset;
+      applyRolePreset(j.preset);
+      switchTab('tailor');
+      showToast(`Loaded ${j.company} preset in Resume Tailor`);
+    }
+
+
+    function toggleHyderabadOnly() {
+      jobFilters.hyderabadOnly = !jobFilters.hyderabadOnly;
+      const btn = document.getElementById('hyd-only-btn');
+      if (btn) {
+        btn.textContent = jobFilters.hyderabadOnly ? 'Hyderabad Only: ON' : 'Hyderabad Only: OFF';
+        btn.className = jobFilters.hyderabadOnly
+          ? 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-teal-600 text-white'
+          : 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300';
+      }
+      renderJobBoard();
+    }
+
+    function toggleHyderabadFirst() {
+      jobFilters.hyderabadFirst = !jobFilters.hyderabadFirst;
+      const btn = document.getElementById('hyd-first-btn');
+      if (btn) {
+        btn.textContent = jobFilters.hyderabadFirst ? 'Hyderabad First: ON' : 'Hyderabad First: OFF';
+        btn.className = jobFilters.hyderabadFirst
+          ? 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-emerald-600 text-white'
+          : 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300';
+      }
+      renderJobBoard();
+    }
+    function hideJobCard(id) {
+      if (!hiddenJobIds.includes(id)) {
+        hiddenJobIds.push(id);
+        localStorage.setItem('sindhu_u_hidden_jobs_v1', JSON.stringify(hiddenJobIds));
+        renderJobBoard();
+        showToast('Hid job card');
+      }
+    }
+    function resetHiddenJobs() {
+      hiddenJobIds = [];
+      localStorage.removeItem('sindhu_u_hidden_jobs_v1');
+      renderJobBoard();
+      showToast('Restored hidden cards');
+    }
+    function openJdModal(id) {
+      const a = applications.find(x => x.id === id);
+      if (!a) return;
+      document.getElementById('jd-modal-title').textContent = `${a.company} — ${a.role}`;
+      document.getElementById('jd-modal-meta').textContent = `Status: ${a.status} • Follow-up: ${a.followup || 'Not set'} • Notice: ${a.releaseTag || 'Jan 14 roll-off / 30–45d early release'}`;
+      document.getElementById('jd-modal-body').textContent = a.jd || 'No JD saved yet. Click Edit on this row to paste the JD.';
+      activeJdModalPacket = `Hi Recruiter, sharing Garima Singh (Senior Java Full-Stack Developer, Hyderabad — Java 17, Spring Boot 3, Angular 17+, SSO; GitHub Copilot & OCI GenAI certified). Target: ${a.ctc || '₹22–34 LPA'}. Rolling off TriNet engagement on Jan 14, 2027 (${a.releaseTag || 'early-release flexible'}). Role: ${a.company} — ${a.role}.`;
+      document.getElementById('jd-modal').classList.remove('hidden');
+    }
+    function closeJdModal() { document.getElementById('jd-modal').classList.add('hidden'); }
+    function copyRecruiterPacketFromModal() {
+      const ta = document.createElement('textarea');
+      ta.value = activeJdModalPacket;
+      document.body.appendChild(ta); ta.select(); document.execCommand('copy'); document.body.removeChild(ta);
+      showToast('Copied recruiter packet');
+    }
+
+    // ==================== TAB 2: TRACKER ====================
+    function renderTracker() {
+      const filter = document.getElementById('tracker-status-filter').value;
+      const todayIso = new Date().toISOString().slice(0, 10);
+      const rows = applications.filter(a => {
+        if (filter === 'ALL') return true;
+        if (filter === 'OVERDUE') return Boolean(a.followup && a.followup < todayIso && a.status !== 'Offer' && a.status !== 'Rejected');
+        return a.status === filter;
+      });
+      const tbody = document.getElementById('tracker-table-body');
+      const empty = document.getElementById('tracker-empty-state');
+      if (!rows.length) { tbody.innerHTML = ''; empty.classList.remove('hidden'); return; }
+      empty.classList.add('hidden');
+      tbody.innerHTML = rows.map(a => `
+        <tr class="hover:bg-slate-50/70 dark:hover:bg-slate-800/40">
+          <td class="py-3 px-4"><div class="font-bold">${escapeHtml(a.company)}</div><div class="text-xs text-slate-500">${escapeHtml(a.role)}</div></td>
+          <td class="py-3 px-4 text-xs">
+            ${a.snapshotId
+              ? `<button onclick="restoreSnapshot('${a.snapshotId}'); switchTab('tailor');" class="px-2 py-1 rounded-lg bg-violet-100 text-violet-800 dark:bg-violet-950 dark:text-violet-300 font-semibold hover:underline">📄 ${escapeHtml(a.snapshotLabel || 'View Copy')}</button>`
+              : '<span class="text-slate-400">Base / Unlinked</span>'}
+          </td>
+          <td class="py-3 px-4 text-xs">${escapeHtml(a.source || '-')}</td>
+          <td class="py-3 px-4">
+            <select onchange="updateAppStatus('${a.id}', this.value)" class="px-2 py-1 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800">
+              ${['Wishlist','Applied','OA / Screening','Tech Round 1','Tech Round 2','Managerial / HR','Offer','Rejected'].map(s => `<option value="${s}" ${a.status===s?'selected':''}>${s}</option>`).join('')}
+            </select>
+          </td>
+          <td class="py-3 px-4 text-xs font-semibold text-emerald-600 dark:text-emerald-400 whitespace-nowrap">${escapeHtml(a.ctc || '-')}</td>
+          <td class="py-3 px-4 text-xs max-w-xs space-y-1">
+            <div>${escapeHtml(a.notes || '-')}</div>
+            <div class="flex flex-wrap gap-1.5">
+              ${a.followup ? `<span class="px-1.5 py-0.5 rounded bg-amber-100 text-amber-800 dark:bg-amber-950 dark:text-amber-300 text-[10px] font-semibold">Follow-up: ${escapeHtml(a.followup)}</span>` : ''}
+              <button onclick="openJdModal('${a.id}')" class="px-1.5 py-0.5 rounded bg-indigo-50 text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300 text-[10px] font-semibold hover:underline">JD & Packet</button>
+            </div>
+          </td>
+          <td class="py-3 px-4 text-right whitespace-nowrap space-x-1">
+            <button onclick="openAppModal('${a.id}')" class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800">Edit</button>
+            <button onclick="deleteApp('${a.id}')" class="px-2.5 py-1 rounded-lg text-xs font-semibold text-rose-600">Del</button>
+          </td>
+        </tr>
+      `).join('');
+    }
+
+    function updateAppStatus(id, status) {
+      const a = applications.find(x => x.id === id);
+      if (a) { a.status = status; saveApps(); renderTracker(); showToast(`${a.company} → ${status}`); }
+    }
+
+    function openAppModal(id = null) {
+      document.getElementById('app-form').reset();
+      document.getElementById('app-snapshot-id').value = '';
+      document.getElementById('app-snapshot-label').value = '';
+      if (id) {
+        const a = applications.find(x => x.id === id);
+        if (a) {
+          document.getElementById('modal-title').textContent = 'Edit Application';
+          document.getElementById('app-id').value = a.id;
+          document.getElementById('app-company').value = a.company;
+          document.getElementById('app-role').value = a.role;
+          document.getElementById('app-source').value = a.source || '';
+          document.getElementById('app-status').value = a.status;
+          document.getElementById('app-ctc').value = a.ctc || '';
+          document.getElementById('app-notes').value = a.notes || '';
+          document.getElementById('app-followup').value = a.followup || '';
+          document.getElementById('app-release-tag').value = a.releaseTag || '';
+          document.getElementById('app-jd').value = a.jd || '';
+          document.getElementById('app-snapshot-id').value = a.snapshotId || '';
+          document.getElementById('app-snapshot-label').value = a.snapshotLabel || '';
+        }
+      } else {
+        document.getElementById('modal-title').textContent = 'Add Job Application';
+        document.getElementById('app-id').value = '';
+      }
+      document.getElementById('app-modal').classList.remove('hidden');
+    }
+
+    function closeAppModal() { document.getElementById('app-modal').classList.add('hidden'); }
+
+    function saveApplication(e) {
+      e.preventDefault();
+      const id = document.getElementById('app-id').value;
+      const entry = {
+        id: id || 'app-' + Date.now(),
+        company: document.getElementById('app-company').value.trim(),
+        role: document.getElementById('app-role').value.trim(),
+        source: document.getElementById('app-source').value.trim(),
+        status: document.getElementById('app-status').value,
+        ctc: document.getElementById('app-ctc').value.trim(),
+        notes: document.getElementById('app-notes').value.trim(),
+        followup: document.getElementById('app-followup').value,
+        releaseTag: document.getElementById('app-release-tag').value.trim(),
+        jd: document.getElementById('app-jd').value.trim(),
+        snapshotId: document.getElementById('app-snapshot-id').value,
+        snapshotLabel: document.getElementById('app-snapshot-label').value
+      };
+      if (id) {
+        const idx = applications.findIndex(x => x.id === id);
+        if (idx !== -1) applications[idx] = entry;
+      } else {
+        applications.unshift(entry);
+      }
+      saveApps();
+      renderTracker();
+      closeAppModal();
+      showToast('Saved application');
+    }
+
+    function deleteApp(id) {
+      applications = applications.filter(x => x.id !== id);
+      saveApps();
+      renderTracker();
+      showToast('Removed application');
+    }
+
+    function exportCSV() {
+      const hdr = ['Company','Role','Source','Status','CTC','Snapshot','Notes'];
+      const lines = [hdr.join(','), ...applications.map(a => [a.company,a.role,a.source,a.status,a.ctc,a.snapshotLabel,a.notes].map(v => `"${String(v||'').replace(/"/g,'""')}"`).join(','))];
+      downloadFile(lines.join('\n'), 'Garima_Applications.csv', 'text/csv');
+    }
+
+    function exportJSON() {
+      downloadFile(JSON.stringify({ applications, snapshots }, null, 2), 'Garima_Career_Backup.json', 'application/json');
+    }
+
+    function importJSON(ev) {
+      const f = ev.target.files[0];
+      if (!f) return;
+      const r = new FileReader();
+      r.onload = e => {
+        try {
+          const d = JSON.parse(e.target.result);
+          if (Array.isArray(d)) { applications = d; saveApps(); }
+          else if (d.applications) { applications = d.applications; snapshots = d.snapshots || snapshots; saveApps(); saveSnapshots(); }
+          renderTracker(); renderSnapshots(); showToast('Restored backup');
+        } catch { showToast('Invalid JSON'); }
+      };
+      r.readAsText(f);
+    }
+
+    function downloadFile(content, name, type) {
+      const b = new Blob([content], { type });
+      const u = URL.createObjectURL(b);
+      const a = document.createElement('a'); a.href = u; a.download = name; a.click(); URL.revokeObjectURL(u);
+    }
+
+    // ==================== TAB 3: RESUME TAILOR & EDITOR ====================
+    function switchTailorSubTab(sub) {
+      document.querySelectorAll('.tpanel').forEach(p => p.classList.add('hidden'));
+      document.getElementById(`tpanel-${sub}`).classList.remove('hidden');
+      document.querySelectorAll('.tsub-btn').forEach(b => b.className = 'tsub-btn px-3 py-2 text-xs font-semibold rounded-t-lg text-slate-600 dark:text-slate-300');
+      document.getElementById(`tsub-${sub}`).className = 'tsub-btn px-3 py-2 text-xs font-bold rounded-t-lg border-t border-x border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-indigo-600 dark:text-indigo-400 -mb-px';
+    }
+
+    function setResumeFont(font) {
+      resumeFont = font;
+      const p = document.getElementById('resume-preview');
+      p.classList.remove('resume-font-sans', 'resume-font-serif');
+      p.classList.add(`resume-font-${font}`);
+      document.getElementById('font-btn-sans').className = font === 'sans' ? 'px-2.5 py-1 text-[11px] font-semibold rounded-md bg-indigo-600 text-white' : 'px-2.5 py-1 text-[11px] font-semibold rounded-md text-slate-600 dark:text-slate-300';
+      document.getElementById('font-btn-serif').className = font === 'serif' ? 'px-2.5 py-1 text-[11px] font-semibold rounded-md bg-indigo-600 text-white' : 'px-2.5 py-1 text-[11px] font-semibold rounded-md text-slate-600 dark:text-slate-300';
+    }
+
+    function renderResumePreview() {
+      const r = currentResume;
+      const hl = f => f ? 'tailor-highlight' : '';
+      document.getElementById('resume-preview').innerHTML = `
+        <header class="border-b-2 border-slate-800 pb-2.5 mb-3.5 text-center">
+          <h1 class="text-[23px] font-extrabold text-slate-900">${escapeHtml(r.name)}</h1>
+          <p class="text-[12px] font-semibold text-indigo-700 mt-0.5 ${hl(tailoredFields.headline)}">${escapeHtml(r.headline)}</p>
+          <p class="text-[10.2px] text-slate-600 mt-1">${escapeHtml(r.contact)}</p>
+        </header>
+        <section class="mb-3.5">
+          <h2 class="text-[10.5px] font-bold uppercase tracking-widest border-b border-slate-300 pb-0.5 mb-1">Summary</h2>
+          <p class="text-[10.5px] leading-[1.42] text-slate-800 ${hl(tailoredFields.summary)}">${escapeHtml(r.summary)}</p>
+        </section>
+        <section class="mb-3.5">
+          <h2 class="text-[10.5px] font-bold uppercase tracking-widest border-b border-slate-300 pb-0.5 mb-1">Skills</h2>
+          <div class="space-y-0.5 text-[10.2px] ${hl(tailoredFields.skills)}">
+            ${r.skills.map(s => `<div><strong>${escapeHtml(s.label)}:</strong> ${escapeHtml(s.items)}</div>`).join('')}
+          </div>
+        </section>
+        <section class="mb-3.5">
+          <h2 class="text-[10.5px] font-bold uppercase tracking-widest border-b border-slate-300 pb-0.5 mb-1.5">Experience</h2>
+          <div class="space-y-2.5">
+            ${r.experience.map((e, i) => `
+              <div>
+                <div class="flex justify-between items-baseline gap-2">
+                  <div class="text-[11px] font-bold text-slate-900">${escapeHtml(e.company)} <span class="font-semibold text-slate-700">| ${escapeHtml(e.role)}</span></div>
+                  <div class="text-[9.8px] text-slate-600 whitespace-nowrap">${escapeHtml(e.location)} | ${escapeHtml(e.dates)}</div>
+                </div>
+                <ul class="list-disc pl-4 mt-0.5 space-y-0.5 text-[10.2px] leading-[1.4] text-slate-800 ${i < 2 && tailoredFields.bullets ? 'tailor-highlight' : ''}">
+                  ${e.bullets.map(b => `<li>${escapeHtml(b)}</li>`).join('')}
+                </ul>
+              </div>
+            `).join('')}
+          </div>
+        </section>
+        <div class="grid grid-cols-2 gap-4 mb-3.5">
+          <section>
+            <h2 class="text-[10.5px] font-bold uppercase tracking-widest border-b border-slate-300 pb-0.5 mb-1">Certifications</h2>
+            <ul class="list-disc pl-4 space-y-0.5 text-[10px] text-slate-800">${r.certifications.map(c => `<li>${escapeHtml(c)}</li>`).join('')}</ul>
+          </section>
+          <section>
+            <h2 class="text-[10.5px] font-bold uppercase tracking-widest border-b border-slate-300 pb-0.5 mb-1">Achievements</h2>
+            <ul class="list-disc pl-4 space-y-0.5 text-[10px] text-slate-800">${r.achievements.map(a => `<li>${escapeHtml(a)}</li>`).join('')}</ul>
+          </section>
+        </div>
+        <section>
+          <h2 class="text-[10.5px] font-bold uppercase tracking-widest border-b border-slate-300 pb-0.5 mb-1">Education</h2>
+          <div class="space-y-0.5 text-[10.2px] text-slate-800">
+            ${r.education.map(ed => `<div class="flex justify-between gap-2"><div><strong>${escapeHtml(ed.degree)}</strong> — ${escapeHtml(ed.school)}</div><div class="text-[9.8px] text-slate-600 whitespace-nowrap">${escapeHtml(ed.years)}</div></div>`).join('')}
+          </div>
+        </section>
+      `;
+    }
+
+    function populateEditorFields() {
+      document.getElementById('edit-name').value = currentResume.name;
+      document.getElementById('edit-headline').value = currentResume.headline;
+      document.getElementById('edit-contact').value = currentResume.contact;
+      document.getElementById('edit-summary').value = currentResume.summary;
+      document.getElementById('edit-skills-container').innerHTML = currentResume.skills.map((s, i) => `
+        <div><label class="block text-[10px] font-bold text-slate-500">${escapeHtml(s.label)}</label><input type="text" value="${escapeAttr(s.items)}" oninput="currentResume.skills[${i}].items=this.value;renderResumePreview();" class="w-full px-2.5 py-1.5 rounded-lg bg-slate-50 dark:bg-slate-800 border border-slate-300 dark:border-slate-700 text-xs" /></div>
+      `).join('');
+      document.getElementById('edit-experience-container').innerHTML = currentResume.experience.map((e, ei) => `
+        <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 space-y-1.5">
+          <div class="text-[11px] font-bold">${escapeHtml(e.company)}</div>
+          ${e.bullets.map((b, bi) => `<textarea rows="2" oninput="currentResume.experience[${ei}].bullets[${bi}]=this.value;renderResumePreview();" class="w-full p-2 rounded-lg bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 text-[11px]">${escapeHtml(b)}</textarea>`).join('')}
+        </div>
+      `).join('');
+    }
+
+    function syncFromEditor() {
+      currentResume.name = document.getElementById('edit-name').value;
+      currentResume.headline = document.getElementById('edit-headline').value;
+      currentResume.contact = document.getElementById('edit-contact').value;
+      currentResume.summary = document.getElementById('edit-summary').value;
+      renderResumePreview();
+    }
+
+    function applyRolePreset(key) {
+      if (key === 'base') { resetToUpgradedBase(); return; }
+      const p = ROLE_PRESETS[key];
+      if (!p) return;
+      currentResume.headline = p.headline;
+      currentResume.summary = p.summary;
+      reorderBulletsByKeywords(p.priorityKeywords);
+      tailoredFields = { headline: true, summary: true, skills: false, bullets: true };
+      document.getElementById('tailor-status-text').textContent = p.label;
+      document.getElementById('tailor-status-banner').classList.remove('hidden');
+      populateEditorFields();
+      renderResumePreview();
+    }
+    function resetToBaseResume() { resetToUpgradedBase(); }
+
+    function resetToUpgradedBase() {
+      currentResume = deepClone(BASE_RESUME);
+      tailoredFields = { headline: false, summary: false, skills: false, bullets: false };
+      document.getElementById('role-preset-select').value = 'base';
+      document.getElementById('tailor-status-banner').classList.add('hidden');
+      document.getElementById('ats-results-card').classList.add('hidden');
+      populateEditorFields();
+      renderResumePreview();
+      showToast('Reset to ATS-upgraded base resume');
+    }
+
+    function openOriginalCVModal() {
+      document.getElementById('raw-original-cv-text').textContent = RAW_ORIGINAL_CV;
+      document.getElementById('original-cv-modal').classList.remove('hidden');
+    }
+
+    function closeOriginalCVModal() {
+      document.getElementById('original-cv-modal').classList.add('hidden');
+    }
+
+    function getResumePlainText(obj) {
+      const out = [obj.name, obj.headline, obj.contact, '', 'SUMMARY', obj.summary, '', 'SKILLS', ...obj.skills.map(s => `${s.label}: ${s.items}`), '', 'EXPERIENCE'];
+      obj.experience.forEach(e => { out.push(`${e.company} | ${e.role} | ${e.dates}`); e.bullets.forEach(b => out.push(`- ${b}`)); });
+      out.push('', 'CERTIFICATIONS', ...obj.certifications.map(c => `- ${c}`));
+      return out.join('\n');
+    }
+
+    function loadSampleJD() {
+      document.getElementById('jd-input').value = 'Senior Java Full-Stack Developer in Hyderabad. Requires Java 17, Spring Boot 3, Microservices, Angular 17+, RxJS, SQL, Oracle, CI/CD, Azure, OAuth2/SSO, JUnit, GitHub Copilot / GenAI.';
+      analyzeAndAutoTailor();
+    }
+
+        function reorderBulletsByKeywords(keywords) {
+      const kws = (keywords || []).map(k => String(k).toLowerCase());
+      currentResume.experience.forEach(exp => {
+        if (!Array.isArray(exp.bullets) || exp.bullets.length < 2) return;
+        exp.bullets = [...exp.bullets].sort((a, b) => {
+          const al = a.toLowerCase(), bl = b.toLowerCase();
+          const sa = kws.reduce((acc, k) => acc + (al.includes(k) ? 1 : 0), 0);
+          const sb = kws.reduce((acc, k) => acc + (bl.includes(k) ? 1 : 0), 0);
+          return sb - sa;
+        });
+      });
+    }
+
+    function analyzeAndAutoTailor() {
+      const jd = (document.getElementById('jd-input').value || '').trim();
+      if (!jd) { showToast('Paste a JD first'); return; }
+      const jdLow = jd.toLowerCase();
+      const demanded = [...new Set(JD_KEYWORDS.filter(k => jdLow.includes(k.toLowerCase())))];
+      if (!demanded.length) return;
+      const baseText = getResumePlainText(BASE_RESUME).toLowerCase();
+      const baseScore = Math.round((demanded.filter(k => baseText.includes(k.toLowerCase())).length / demanded.length) * 100);
+
+      const presetKey = jdLow.includes('copilot') || jdLow.includes('genai') ? 'ai-native' : jdLow.includes('angular') ? 'fullstack-angular' : 'backend-java';
+      document.getElementById('role-preset-select').value = presetKey;
+      currentResume.headline = ROLE_PRESETS[presetKey].headline;
+      currentResume.summary = ROLE_PRESETS[presetKey].summary;
+      reorderBulletsByKeywords(demanded);
+      tailoredFields = { headline: true, summary: true, skills: tailoredFields.skills, bullets: true };
+      document.getElementById('tailor-status-text').textContent = `Auto-tailored (${demanded.length} JD keywords)`;
+      document.getElementById('tailor-status-banner').classList.remove('hidden');
+      populateEditorFields();
+      renderResumePreview();
+
+      const curText = getResumePlainText(currentResume).toLowerCase();
+      const matched = demanded.filter(k => curText.includes(k.toLowerCase()));
+      const missing = demanded.filter(k => !curText.includes(k.toLowerCase()));
+      const afterScore = Math.round((matched.length / demanded.length) * 100);
+      document.getElementById('ats-score-before').textContent = `${baseScore}%`;
+      document.getElementById('ats-score-after').textContent = `${afterScore}%`;
+      document.getElementById('ats-score-delta').textContent = afterScore > baseScore ? `(+${afterScore - baseScore}%)` : '';
+      document.getElementById('matched-chips').innerHTML = matched.map(k => `<span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-emerald-100 text-emerald-800">✓ ${escapeHtml(k)}</span>`).join('');
+      document.getElementById('missing-chips').innerHTML = missing.length ? missing.map(k => `<button onclick="addMissingSkill('${escapeAttr(k)}')" class="px-2 py-0.5 rounded text-[11px] font-semibold bg-amber-100 text-amber-900">+ Add ${escapeHtml(k)}</button>`).join('') : '<span class="text-[11px] text-emerald-700 font-semibold">100% matched!</span>';
+      document.getElementById('ats-results-card').classList.remove('hidden');
+    }
+
+    function addMissingSkill(kw) {
+      const low = kw.toLowerCase();
+      let idx = 4;
+      if (['java 17','java 8','java','sql'].includes(low)) idx = 0;
+      else if (['spring boot','spring security','microservices','sso','oauth2','jwt'].includes(low)) idx = 1;
+      else if (['angular','react','rxjs','primeng'].includes(low)) idx = 2;
+      else if (['oracle','mysql','postgresql'].includes(low)) idx = 3;
+      else if (['genai','generative ai','github copilot'].includes(low)) idx = 5;
+      if (!currentResume.skills[idx].items.toLowerCase().includes(low)) currentResume.skills[idx].items += `, ${kw}`;
+      tailoredFields.skills = true;
+      populateEditorFields();
+      renderResumePreview();
+      analyzeAndAutoTailor();
+    }
+
+
+
+    function copyPlainTextATS() {
+      const ta = document.createElement('textarea');
+      ta.value = getResumePlainText(currentResume);
+      document.body.appendChild(ta); ta.select(); document.execCommand('copy'); document.body.removeChild(ta);
+      showToast('Copied plain text resume');
+    }
+
+    function downloadHTMLCopy() {
+      const docType = '<' + '!DOCTYPE html>';
+      const headOpen = '<' + 'html><' + 'head><meta charset="UTF-8">' + '<' + 'script src="https://cdn.tailwindcss.com"></' + 'script>' + '<style>body{background:#fff;padding:24px;font-family:' + (resumeFont === 'serif' ? 'Georgia,serif' : 'Inter,sans-serif') + '}.tailor-highlight{background:none!important;border:none!important;padding:0!important;margin:0!important}</style></head><' + 'body><article style="max-width:210mm;margin:0 auto">';
+      const tailClose = '</article></' + 'body></' + 'html>';
+      const cleanHtml = docType + headOpen + document.getElementById('resume-preview').innerHTML + tailClose;
+      const company = (document.getElementById('tailor-company-input').value || 'Tailored').replace(/\s+/g, '_');
+      downloadFile(cleanHtml, `Garima_Singh_Resume_${company}.html`, 'text/html');
+    }
+
+    function openSnapshotModal(andLogApp) {
+      pendingSnapshotAndLogApp = andLogApp;
+      const co = document.getElementById('tailor-company-input').value.trim();
+      const ro = document.getElementById('tailor-role-input').value.trim();
+      document.getElementById('snapshot-modal-title').textContent = andLogApp ? 'Save Snapshot & Log Application' : 'Save Resume Snapshot';
+      document.getElementById('snapshot-label-input').value = [co, ro].filter(Boolean).join(' - ') || currentResume.headline;
+      document.getElementById('snapshot-modal').classList.remove('hidden');
+    }
+
+    function closeSnapshotModal() { document.getElementById('snapshot-modal').classList.add('hidden'); }
+
+    function confirmSaveSnapshot() {
+      const label = document.getElementById('snapshot-label-input').value.trim() || 'Tailored Copy';
+      const snapId = 'snap-' + Date.now();
+      snapshots.unshift({ id: snapId, label, date: new Date().toLocaleString('en-IN', { day:'numeric', month:'short', hour:'2-digit', minute:'2-digit' }), data: deepClone(currentResume) });
+      saveSnapshots();
+      renderSnapshots();
+      closeSnapshotModal();
+      showToast(`Saved snapshot: ${label}`);
+
+      if (pendingSnapshotAndLogApp) {
+        const co = document.getElementById('tailor-company-input').value.trim() || label.split('-')[0].trim();
+        const ro = document.getElementById('tailor-role-input').value.trim() || currentResume.headline;
+        applications.unshift({ id: 'app-' + Date.now(), company: co, role: ro, source: 'Tailored Export', status: 'Applied', ctc: '', notes: 'Linked to tailored resume snapshot.', snapshotId: snapId, snapshotLabel: label });
+        saveApps();
+        renderTracker();
+        switchTab('tracker');
+      }
+    }
+
+    function restoreSnapshot(id) {
+      const s = snapshots.find(x => x.id === id);
+      if (!s) return;
+      currentResume = deepClone(s.data);
+      tailoredFields = { headline: true, summary: true, skills: false, bullets: false };
+      populateEditorFields();
+      renderResumePreview();
+      showToast(`Loaded "${s.label}"`);
+    }
+
+    function deleteSnapshot(id) {
+      snapshots = snapshots.filter(x => x.id !== id);
+      saveSnapshots();
+      renderSnapshots();
+    }
+
+    function renderSnapshots() {
+      const el = document.getElementById('snapshots-list');
+      if (!snapshots.length) { el.innerHTML = '<p class="text-xs text-slate-500 text-center py-6">No snapshots yet.</p>'; return; }
+      el.innerHTML = snapshots.map(s => `
+        <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 space-y-2">
+          <div class="flex justify-between items-start"><div class="text-xs font-bold">${escapeHtml(s.label)}</div><button onclick="deleteSnapshot('${s.id}')" class="text-[11px] text-rose-600">Delete</button></div>
+          <div class="text-[10px] text-slate-400">${escapeHtml(s.date)}</div>
+          <button onclick="restoreSnapshot('${s.id}')" class="w-full py-1.5 rounded-lg bg-indigo-600 text-white text-[11px] font-bold">Load Copy</button>
+        </div>
+      `).join('');
+    }
+
+    // ==================== TAB 4: CV ANALYZER & SCRIPTS ====================
+    function loadGarimaBaseCVIntoAnalyzer() {
+      const src = currentResume || BASE_RESUME;
+      document.getElementById('cv-input-text').value = getResumePlainText(src);
+      analyzeCV();
+      showToast('Loaded Sindhu ATS-upgraded CV into Analyzer');
+    }
+
+    function normalizeAuditText(raw) {
+      return String(raw || '')
+        .toLowerCase()
+        .replace(/java\s*\(?\s*8\s*,?\s*17\s*\)?/g, 'java 8 java 17 java')
+        .replace(/java\s*17\+?/g, 'java 17 java')
+        .replace(/spring\s*boot\s*3(\.x|\.2)?/g, 'spring boot')
+        .replace(/angular\s*17\+?/g, 'angular')
+        .replace(/generative\s*ai/g, 'generative ai genai');
+    }
+
+    function analyzeCV() {
+      const textarea = document.getElementById('cv-input-text');
+      let raw = (textarea.value || '').trim();
+      if (!raw) {
+        raw = getResumePlainText(currentResume || BASE_RESUME);
+        textarea.value = raw;
+      }
+      const txt = normalizeAuditText(raw);
+      const matched = JD_KEYWORDS.filter(k => txt.includes(normalizeAuditText(k)));
+      const missing = JD_KEYWORDS.filter(k => !txt.includes(normalizeAuditText(k)));
+      const pct = Math.round((matched.length / JD_KEYWORDS.length) * 100);
+      document.getElementById('cv-score-text').textContent = `${pct}% (${matched.length}/${JD_KEYWORDS.length})`;
+      document.getElementById('cv-matched-keywords').innerHTML = matched.map(k => `<span class="px-2 py-0.5 rounded text-xs bg-emerald-100 text-emerald-800">✓ ${k}</span>`).join('');
+      document.getElementById('cv-missing-keywords').innerHTML = missing.length
+        ? missing.map(k => `<span class="px-2 py-0.5 rounded text-xs bg-rose-100 text-rose-800">+ ${k}</span>`).join('')
+        : '<span class="text-xs text-emerald-700 font-semibold">All tracked keywords matched</span>';
+      document.getElementById('cv-analysis-output').classList.remove('hidden');
+      showToast(`ATS Audit complete: ${pct}% match`);
+    }
+
+    const PITCH_SCRIPTS = {
+      "linkedin": "Hi [Name], I am Potala Rama Sindhusha, a Java Full-Stack Engineer in Hyderabad with 2.5 years of experience at TriNet (Java, Spring Boot, Angular, React, SQL, AWS, Kafka). Current CTC is ₹4.8 LPA and I am open to early transition. Would you be open to referring me for [Role]?",
+      "hr": "I have 2.5 years of Java Full-Stack experience at TriNet working on compliance and benefits microservices. My current CTC is ₹4.8 LPA and I am targeting ₹9–16 LPA in Hyderabad.",
+      "naukri": "Java Full-Stack Engineer (2.5 Yrs) | Java • Spring Boot • Microservices • Angular • React • AWS • Kafka | Current CTC: ₹4.8 LPA | Hyderabad"
+};
+
+    function showPitchScript(t) {
+      currentPitchTab = t;
+      document.querySelectorAll('.pitch-btn').forEach(b => b.className = 'pitch-btn flex-1 py-2 rounded-xl text-xs font-semibold bg-slate-100 dark:bg-slate-800');
+      document.getElementById(`pitch-btn-${t}`).className = 'pitch-btn flex-1 py-2 rounded-xl text-xs font-semibold bg-indigo-600 text-white';
+      document.getElementById('pitch-script-box').value = PITCH_SCRIPTS[t];
+    }
+
+    function copyPitchScript() {
+      const b = document.getElementById('pitch-script-box'); b.select(); document.execCommand('copy'); showToast('Copied script');
+    }
+
+    // ==================== TAB 5: 90-DAY CHECKLIST ====================
+    function renderPrepChecklist() {
+      let total = 0;
+      document.getElementById('prep-checklist-grid').innerHTML = PREP_TOPICS.map((c, ci) => {
+        total += c.items.length;
+        return `<div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-800 space-y-2">
+          <h3 class="text-xs font-bold uppercase text-indigo-600 dark:text-indigo-400">${c.category}</h3>
+          ${c.items.map((it, ii) => {
+            const id = `p-${ci}-${ii}`; const chk = completedPrepIds.includes(id);
+            return `<label class="flex items-start gap-2 text-xs cursor-pointer"><input type="checkbox" ${chk?'checked':''} onchange="togglePrep('${id}')" class="mt-0.5 rounded text-indigo-600"><span class="${chk?'line-through text-slate-400':''}">${it}</span></label>`;
+          }).join('')}
+        </div>`;
+      }).join('');
+      const pct = total ? Math.round((completedPrepIds.length / total) * 100) : 0;
+      document.getElementById('prep-progress-bar').style.width = `${pct}%`;
+      document.getElementById('prep-progress-text').textContent = `${pct}%`;
+    }
+
+    function togglePrep(id) {
+      completedPrepIds = completedPrepIds.includes(id) ? completedPrepIds.filter(x => x !== id) : [...completedPrepIds, id];
+      localStorage.setItem('sindhu_u_prep_v1', JSON.stringify(completedPrepIds));
+      renderPrepChecklist();
+    }
+
+    // ==================== TAB 6: ROLE INTERVIEW PREP ====================
+    let activeRoleId = 'product';
+    function renderRolePrepSection() {
+      const totalQ = ROLE_ARCHETYPES.reduce((s, r) => s + r.qas.length, 0);
+      document.getElementById('badge-roleprep-pct').textContent = `${Math.round((masteredRoleQAs.length / totalQ) * 100)}%`;
+      document.getElementById('role-archetype-cards').innerHTML = ROLE_ARCHETYPES.map(r => {
+        const active = r.id === activeRoleId;
+        const done = r.qas.filter(q => masteredRoleQAs.includes(q.id)).length;
+        return `<button onclick="activeRoleId='${r.id}';allQAsExpanded=false;renderRolePrepSection();" class="text-left p-4 rounded-2xl border transition ${active ? 'bg-indigo-600 text-white border-indigo-600 shadow' : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800'}">
+          <span class="px-2 py-0.5 text-[10px] font-bold rounded ${active ? 'bg-white/20' : r.badgeClass}">${r.shortTitle}</span>
+          <div class="text-sm font-bold mt-2">${r.companies}</div>
+          <div class="text-[11px] mt-1 opacity-80">${done}/${r.qas.length} mastered</div>
+        </button>`;
+      }).join('');
+      const r = ROLE_ARCHETYPES.find(x => x.id === activeRoleId) || ROLE_ARCHETYPES[0];
+      document.getElementById('selected-role-header').innerHTML = `<span class="px-2.5 py-0.5 text-[11px] font-bold rounded-full ${r.badgeClass}">${r.companies}</span><h2 class="text-lg font-extrabold mt-1">${r.shortTitle}</h2><p class="text-xs text-slate-500 mt-0.5">${r.focusSummary}</p>`;
+      document.getElementById('role-rounds-list').innerHTML = r.rounds.map((x, i) => `<li><strong>${i+1}. ${x.label}:</strong> <span class="text-slate-500">${x.desc}</span></li>`).join('');
+      document.getElementById('role-company-tips').innerHTML = r.tips.map(t => `<li>• ${t}</li>`).join('');
+      document.getElementById('role-qa-list').innerHTML = r.qas.map((q, i) => {
+        const m = masteredRoleQAs.includes(q.id);
+        return `<div class="p-4 rounded-xl border ${m ? 'bg-emerald-50/40 dark:bg-emerald-950/15 border-emerald-200 dark:border-emerald-800' : 'bg-slate-50 dark:bg-slate-800/40 border-slate-200 dark:border-slate-800'} space-y-2">
+          <div class="flex justify-between gap-2"><p class="text-sm font-semibold">Q${i+1}. ${q.q}</p><label class="text-xs font-semibold shrink-0 cursor-pointer"><input type="checkbox" ${m?'checked':''} onchange="toggleMasteredQA('${q.id}')" class="rounded text-emerald-600"> Mastered</label></div>
+          <button onclick="const el=document.getElementById('qa-${q.id}');el.classList.toggle('hidden')" class="text-xs font-semibold text-indigo-600 dark:text-indigo-400 hover:underline">Toggle Model Answer</button>
+          <div id="qa-${q.id}" class="${allQAsExpanded?'':'hidden'} text-xs text-slate-600 dark:text-slate-300 pt-2 border-t border-slate-200 dark:border-slate-700">${q.a}</div>
+        </div>`;
+      }).join('');
+    }
+
+    function toggleMasteredQA(id) {
+      masteredRoleQAs = masteredRoleQAs.includes(id) ? masteredRoleQAs.filter(x => x !== id) : [...masteredRoleQAs, id];
+      localStorage.setItem('sindhu_u_qa_v1', JSON.stringify(masteredRoleQAs));
+      renderRolePrepSection();
+    }
+
+    function expandAllRoleQAs() { allQAsExpanded = !allQAsExpanded; renderRolePrepSection(); }
+
+    // Mock Timer
+    function setMockTimer(mins) {
+      clearInterval(mockTimerInterval); mockTimerRunning = false; mockTimerPresetMins = mins; mockTimerRemainingSecs = mins * 60;
+      document.querySelectorAll('.timer-preset-btn').forEach(b => b.className = `timer-preset-btn py-1.5 rounded-lg text-xs font-semibold ${parseInt(b.dataset.preset,10)===mins?'bg-indigo-600 text-white':'bg-slate-100 dark:bg-slate-800'}`);
+      document.getElementById('timer-start-btn').textContent = 'Start Timer';
+      updateTimerDisplay();
+    }
+    function toggleMockTimer() {
+      const btn = document.getElementById('timer-start-btn');
+      if (mockTimerRunning) { clearInterval(mockTimerInterval); mockTimerRunning = false; btn.textContent = 'Resume Timer'; }
+      else {
+        mockTimerRunning = true; btn.textContent = 'Pause Timer';
+        mockTimerInterval = setInterval(() => {
+          mockTimerRemainingSecs--; updateTimerDisplay();
+          if (mockTimerRemainingSecs <= 0) { clearInterval(mockTimerInterval); mockTimerRunning = false; btn.textContent = 'Start Timer'; playChime(); showToast("Time's up!"); }
+        }, 1000);
+      }
+    }
+    function resetMockTimer() { setMockTimer(mockTimerPresetMins); }
+    function updateTimerDisplay() {
+      const m = Math.floor(Math.max(0, mockTimerRemainingSecs)/60), s = Math.max(0, mockTimerRemainingSecs)%60;
+      document.getElementById('mock-timer-display').textContent = `${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
+    }
+    function playChime() {
+      try { const Ctx = window.AudioContext || window.webkitAudioContext; const ctx = new Ctx(); const o = ctx.createOscillator(); const g = ctx.createGain(); o.frequency.setValueAtTime(587.33, ctx.currentTime); g.gain.setValueAtTime(0.15, ctx.currentTime); g.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.5); o.connect(g); g.connect(ctx.destination); o.start(); o.stop(ctx.currentTime + 0.5); } catch {}
+    }
+
+    function loadScratchpad() { const v = localStorage.getItem('sindhu_u_pad_v1'); if (v !== null) document.getElementById('practice-scratchpad').value = v; }
+    function saveScratchpad() { localStorage.setItem('sindhu_u_pad_v1', document.getElementById('practice-scratchpad').value); }
+    function copyScratchpad() { const el = document.getElementById('practice-scratchpad'); el.select(); document.execCommand('copy'); showToast('Copied notes'); }
+    function clearScratchpad() { localStorage.removeItem('sindhu_u_pad_v1'); document.getElementById('practice-scratchpad').value = ''; }
+
+    function openBuyoutModal() { updateReleaseCalc(); document.getElementById('buyout-modal').classList.remove('hidden'); }
+    function closeBuyoutModal() { document.getElementById('buyout-modal').classList.add('hidden'); }
+    function updateReleaseCalc() {
+      const d = parseInt(document.getElementById('calc-days-slider').value, 10);
+      document.getElementById('calc-days-label').textContent = `${d} days`;
+      const dt = new Date((document.getElementById('calc-start-date').value || '2027-01-14') + 'T00:00:00');
+      dt.setDate(dt.getDate() + d);
+      document.getElementById('calc-result-date').textContent = dt.toLocaleDateString('en-IN', { year:'numeric', month:'long', day:'numeric' });
+    }
+
+    function initTheme() {
+      const t = localStorage.getItem('sindhu_u_theme_v1');
+      if (t === 'light') document.documentElement.classList.remove('dark');
+      else document.documentElement.classList.add('dark');
+      updateThemeIcons();
+    }
+    function toggleTheme() {
+      const dark = document.documentElement.classList.toggle('dark');
+      localStorage.setItem('sindhu_u_theme_v1', dark ? 'dark' : 'light');
+      updateThemeIcons();
+    }
+    function updateThemeIcons() {
+      const dark = document.documentElement.classList.contains('dark');
+      const path = dark ? '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path>' : '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path>';
+      document.getElementById('theme-icon-desktop').innerHTML = path;
+      document.getElementById('theme-icon-mobile').innerHTML = path;
+    }
+
+    function showToast(msg) {
+      const c = document.getElementById('toast-container');
+      const el = document.createElement('div');
+      el.className = 'bg-slate-900 text-white text-xs font-semibold px-4 py-2.5 rounded-xl shadow-lg border border-slate-700';
+      el.textContent = msg; c.appendChild(el);
+      setTimeout(() => { el.style.opacity = '0'; setTimeout(() => el.remove(), 250); }, 2300);
+    }
+
+    function escapeHtml(s) { return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+    function escapeAttr(s) { return escapeHtml(s).replace(/'/g,'&#39;'); }
+  </script>
+
+  </body>
+</html>
