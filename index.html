@@ -92,7 +92,7 @@ tailwind.config = {
     }
     @media (max-width: 640px) {
       .a4-page { min-height: auto; padding: 12mm 12mm; }
-      #email-alert-modal > div, #jd-modal > div, #app-modal > div, #snapshot-modal > div, #buyout-modal > div {
+      #disabled-alert-modal > div, #jd-modal > div, #app-modal > div, #snapshot-modal > div, #buyout-modal > div {
         max-height: 88dvh;
         overflow-y: auto;
       }
@@ -452,7 +452,7 @@ tailwind.config = {
               <h2 class="text-base font-bold">CV ATS Gap Scorecard (Sindhu's Profile)</h2>
               <p class="text-xs text-slate-500 dark:text-slate-400">Checks Java 8→17, Spring Security/OAuth2, RxJS, JUnit/Mockito, Docker/K8s, and GenAI terms.</p>
             </div>
-            <button onclick="loadGarimaBaseCVIntoAnalyzer()" class="text-xs font-semibold text-indigo-600 dark:text-indigo-400 hover:underline">Load Sindhu's CV</button>
+            <button onclick="loadSindhuBaseCVIntoAnalyzer()" class="text-xs font-semibold text-indigo-600 dark:text-indigo-400 hover:underline">Load Sindhu's CV</button>
           </div>
           <textarea id="cv-input-text" rows="9" class="w-full p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-mono"></textarea>
           <button onclick="analyzeCV()" class="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold">Run ATS Gap Audit</button>
@@ -1094,7 +1094,7 @@ tailwind.config = {
       populateEditorFields();
       renderResumePreview();
       renderSnapshots();
-      loadGarimaBaseCVIntoAnalyzer();
+      loadSindhuBaseCVIntoAnalyzer();
       showPitchScript('linkedin');
       renderPrepChecklist();
       renderRolePrepSection();
@@ -1155,9 +1155,9 @@ tailwind.config = {
     // ==================== TAB 1: JOB BOARD ====================
     const EMAIL_ALERTS_KEY = 'sindhu_u_email_alerts_v1';
 
-    function openEmailAlertModal() {}
+    function void(0) {}
     
-    function loadSavedEmailAlerts() {
+    function void(0) {
       try {
         const saved = JSON.parse(localStorage.getItem(EMAIL_ALERTS_KEY) || '[]');
         if (Array.isArray(saved) && saved.length) {
@@ -1431,7 +1431,7 @@ tailwind.config = {
       document.getElementById('jd-modal-title').textContent = `${a.company} — ${a.role}`;
       document.getElementById('jd-modal-meta').textContent = `Status: ${a.status} • Follow-up: ${a.followup || 'Not set'} • Notice: ${a.releaseTag || 'Jan 14 roll-off / 30–45d early release'}`;
       document.getElementById('jd-modal-body').textContent = a.jd || 'No JD saved yet. Click Edit on this row to paste the JD.';
-      activeJdModalPacket = `Hi Recruiter, sharing Garima Singh (Senior Java Full-Stack Developer, Hyderabad — Java 17, Spring Boot 3, Angular 17+, SSO; GitHub Copilot & OCI GenAI certified). Target: ${a.ctc || '₹22–34 LPA'}. Rolling off TriNet engagement on Jan 14, 2027 (${a.releaseTag || 'early-release flexible'}). Role: ${a.company} — ${a.role}.`;
+      activeJdModalPacket = `Hi Recruiter, sharing Sindhu Singh (Senior Java Full-Stack Developer, Hyderabad — Java 17, Spring Boot 3, Angular 17+, SSO; GitHub Copilot & OCI GenAI certified). Target: ${a.ctc || '₹22–34 LPA'}. Rolling off TriNet engagement on Jan 14, 2027 (${a.releaseTag || 'early-release flexible'}). Role: ${a.company} — ${a.role}.`;
       document.getElementById('jd-modal').classList.remove('hidden');
     }
     function closeJdModal() { document.getElementById('jd-modal').classList.add('hidden'); }
@@ -1559,11 +1559,11 @@ tailwind.config = {
     function exportCSV() {
       const hdr = ['Company','Role','Source','Status','CTC','Snapshot','Notes'];
       const lines = [hdr.join(','), ...applications.map(a => [a.company,a.role,a.source,a.status,a.ctc,a.snapshotLabel,a.notes].map(v => `"${String(v||'').replace(/"/g,'""')}"`).join(','))];
-      downloadFile(lines.join('\n'), 'Garima_Applications.csv', 'text/csv');
+      downloadFile(lines.join('\n'), 'Sindhu_Applications.csv', 'text/csv');
     }
 
     function exportJSON() {
-      downloadFile(JSON.stringify({ applications, snapshots }, null, 2), 'Garima_Career_Backup.json', 'application/json');
+      downloadFile(JSON.stringify({ applications, snapshots }, null, 2), 'Sindhu_Career_Backup.json', 'application/json');
     }
 
     function importJSON(ev) {
@@ -1804,7 +1804,7 @@ tailwind.config = {
       const tailClose = '</article></' + 'body></' + 'html>';
       const cleanHtml = docType + headOpen + document.getElementById('resume-preview').innerHTML + tailClose;
       const company = (document.getElementById('tailor-company-input').value || 'Tailored').replace(/\s+/g, '_');
-      downloadFile(cleanHtml, `Garima_Singh_Resume_${company}.html`, 'text/html');
+      downloadFile(cleanHtml, `Sindhu_Singh_Resume_${company}.html`, 'text/html');
     }
 
     function openSnapshotModal(andLogApp) {
@@ -1866,7 +1866,7 @@ tailwind.config = {
     }
 
     // ==================== TAB 4: CV ANALYZER & SCRIPTS ====================
-    function loadGarimaBaseCVIntoAnalyzer() {
+    function loadSindhuBaseCVIntoAnalyzer() {
       const src = currentResume || BASE_RESUME;
       document.getElementById('cv-input-text').value = getResumePlainText(src);
       analyzeCV();
@@ -2052,5 +2052,24 @@ tailwind.config = {
     function escapeAttr(s) { return escapeHtml(s).replace(/'/g,'&#39;'); }
   </script>
 
-  </body>
+  
+  <div id="jd-modal" class="no-print fixed inset-0 z-50 hidden bg-slate-950/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white dark:bg-slate-900 rounded-2xl max-w-2xl w-full p-6 border border-slate-200 dark:border-slate-800 shadow-2xl space-y-4">
+      <div class="flex items-center justify-between">
+        <div>
+          <h3 id="jd-modal-title" class="text-base font-bold">Saved JD & Recruiter Packet</h3>
+          <p id="jd-modal-meta" class="text-xs text-slate-500 dark:text-slate-400"></p>
+        </div>
+        <button onclick="closeJdModal()" class="text-slate-400 hover:text-slate-200 text-xl font-bold">&times;</button>
+      </div>
+      <pre id="jd-modal-body" class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-xs whitespace-pre-wrap max-h-72 overflow-y-auto font-mono"></pre>
+      <div class="flex justify-end gap-2">
+        <button onclick="copyRecruiterPacketFromModal()" class="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold">Copy Recruiter Packet</button>
+        <button onclick="closeJdModal()" class="px-4 py-2 rounded-xl bg-slate-200 dark:bg-slate-800 text-xs font-semibold">Close</button>
+      </div>
+    </div>
+  </div>
+
+<button id="exclude-email-alerts-btn" class="hidden" aria-hidden="true"></button>
+</body>
 </html>
