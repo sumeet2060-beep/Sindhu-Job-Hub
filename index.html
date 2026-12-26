@@ -1171,7 +1171,10 @@ tailwind.config = {
     const LIVE_JOBS_URL = './jobs.json';
     const LIVE_JOBS_CACHE_KEY = 'sindhu_u_live_jobs_v1';
 
-    function updateFeedStatusUI_(sourceText, updatedText) {
+    function updateFeedStatusUI_(sourceText, updatedText, liveCount) {
+      if (typeof liveCount === 'number' && liveCount > 0) {
+        sourceText = `${sourceText} • ${liveCount} live`;
+      }
       const srcEl = document.getElementById('feed-source-label');
       const updEl = document.getElementById('feed-updated-label');
       if (srcEl) srcEl.textContent = sourceText;
@@ -1197,14 +1200,14 @@ tailwind.config = {
         const remoteJobs = Array.isArray(payload) ? payload : (payload.jobs || []);
         const updatedAt = payload.updatedAt || new Date().toISOString();
         if (!remoteJobs.length) {
-          updateFeedStatusUI_('Curated Hyderabad (25) + jobs.json (0 new)', new Date(updatedAt).toLocaleString('en-IN'));
+          updateFeedStatusUI_('Curated Hyderabad (25) + jobs.json', new Date(updatedAt).toLocaleString('en-IN'), typeof data !== 'undefined' ? data.sourceCount : undefined);
           if (isManual) showToast('No new jobs in jobs.json yet');
           return;
         }
         localStorage.setItem(LIVE_JOBS_CACHE_KEY, JSON.stringify({ updatedAt, jobs: remoteJobs }));
         mergeRemoteJobs_(remoteJobs);
         renderJobBoard();
-        updateFeedStatusUI_(`Live Feed (+${remoteJobs.length} from jobs.json)`, new Date(updatedAt).toLocaleString('en-IN'));
+        updateFeedStatusUI_(`Live Feed (+${remoteJobs.length} from jobs.json)`, new Date(updatedAt).toLocaleString('en-IN'), data.sourceCount);
         showToast(`Refreshed ${remoteJobs.length} live jobs`);
       } catch {
         try {
