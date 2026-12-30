@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T04:28:34Z",
-  "sourceCount": 195,
+  "updatedAt": "2026-12-30T03:13:51Z",
+  "sourceCount": 205,
   "jobs": [
     {
       "id": "live-gh-zenoti-2b6fc46592",
@@ -5291,6 +5291,906 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767143005",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Razorpay%20Lead%20Software%20Development%20Engineer",
+      "source": "GH-Razorpay",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-8d98fc97ed",
+      "type": "Global / Remote",
+      "company": "Doctolib",
+      "role": "Technical Onboarding Engineer (x/f/m) - Praxissoftware",
+      "location": "Berlin",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/doctolib/technical-onboarding-engineer-praxissoftware-berlin-81745",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Doctolib%20Technical%20Onboarding%20Engineer%20%28x/f/m%29%20-%20Praxissoftware",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-802852da60",
+      "type": "Global / Remote",
+      "company": "thinkcellsoftware",
+      "role": "Software Engineer in Test (f/m/d)",
+      "location": "Global / Remote",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/thinkcellsoftware/software-engineer-in-test-191783",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=thinkcellsoftware%20Software%20Engineer%20in%20Test%20%28f/m/d%29",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-c5425fc247",
+      "type": "Global / Remote",
+      "company": "Agilerobotsse",
+      "role": "Electronics Test Engineer (m/f/d)",
+      "location": "Munich, Bavaria",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/electronics-test-engineer-munich-bavaria-253787",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Agilerobotsse%20Electronics%20Test%20Engineer%20%28m/f/d%29",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-c52e735aa0",
+      "type": "Global / Remote",
+      "company": "sumup",
+      "role": "Data Platform Engineer (Mid-Level)",
+      "location": "Berlin",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/sumup/data-platform-engineer-mid-level-berlin-329247",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=sumup%20Data%20Platform%20Engineer%20%28Mid-Level%29",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-222792bb9f",
+      "type": "Global / Remote",
+      "company": "Quantum-Systems GmbH",
+      "role": "Rust Software Engineer - Rust / C++ (m/f/d)",
+      "location": "Gilching, Bayern, Germany",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/rust-software-engineer-rust-c-gilching-447236",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Quantum-Systems%20GmbH%20Rust%20Software%20Engineer%20-%20Rust%20/%20C%2B%2B%20%28m/f/d%29",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-238add9020",
+      "type": "Global / Remote",
+      "company": "Mischok GmbH",
+      "role": "Lead Engineer (m/w/d)",
+      "location": "Augsburg",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/mischok-gmbh/lead-engineer-augsburg-478214",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Mischok%20GmbH%20Lead%20Engineer%20%28m/w/d%29",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-d113b8aba4",
+      "type": "Global / Remote",
+      "company": "advanced engineering GmbH",
+      "role": "Forward Deployed AI Engineer (m/w/d) – Multi-Agent Systems & AI Venture Building",
+      "location": "Munich",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/advanced-engineering-gmbh/forward-deployed-ai-engineer-multi-agent-systems-ai-venture-building-munich-232597",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=advanced%20engineering%20GmbH%20Forward%20Deployed%20AI%20Engineer%20%28m/w/d%29%20%E2%80%93%20Multi-Agent%20Systems%20%26%20AI%20Venture%20Building",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-bb2ae29363",
+      "type": "Global / Remote",
+      "company": "advanced engineering GmbH",
+      "role": "Konfigurationsmanager ITIL / Datenbanken (m/w/d)",
+      "location": "Frankfurt am Main",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/advanced-engineering-gmbh/konfigurationsmanager-itil-datenbanken-frankfurt-am-main-115103",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=advanced%20engineering%20GmbH%20Konfigurationsmanager%20ITIL%20/%20Datenbanken%20%28m/w/d%29",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-6cf7355b0c",
+      "type": "Global / Remote",
+      "company": "Resourceful Talent Group",
+      "role": "Senior Front-End Developer",
+      "location": "Berlin",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/resourceful-talent-group/senior-front-end-developer-berlin-63333",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Resourceful%20Talent%20Group%20Senior%20Front-End%20Developer",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-a0ffc3bd86",
+      "type": "Global / Remote",
+      "company": "wolt",
+      "role": "Senior Software Engineer, Backend Frameworks",
+      "location": "Berlin",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/wolt/senior-software-engineer-backend-frameworks-berlin-22593",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=wolt%20Senior%20Software%20Engineer%2C%20Backend%20Frameworks",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-a0ce7bb0d5",
+      "type": "Global / Remote",
+      "company": "TYTAN Technologies GmbH",
+      "role": "Flight Simulation Software Engineer (m/f/d)",
+      "location": "Munich, Bayern, Germany",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/flight-simulation-software-engineer-munich-60802",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=TYTAN%20Technologies%20GmbH%20Flight%20Simulation%20Software%20Engineer%20%28m/f/d%29",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-0cdfa977ef",
+      "type": "Global / Remote",
+      "company": "TYTAN Technologies GmbH",
+      "role": "Cyber Security Engineer (m/f/d)",
+      "location": "Berlin, Berlin, Germany",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/cyber-security-engineer-berlin-387916",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=TYTAN%20Technologies%20GmbH%20Cyber%20Security%20Engineer%20%28m/f/d%29",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-531076d7cd",
+      "type": "Global / Remote",
+      "company": "Driftrock",
+      "role": "Senior Elixir Engineer",
+      "location": "Germany",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/driftrock/remote-senior-elixir-engineer-germany-106507",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Driftrock%20Senior%20Elixir%20Engineer",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-661fb1ab8b",
+      "type": "Global / Remote",
+      "company": "ehotel AG",
+      "role": "AI Product Engineer Java (m/w/d)",
+      "location": "Berlin",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/ehotel-ag/ai-product-engineer-java-berlin-39918",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=ehotel%20AG%20AI%20Product%20Engineer%20Java%20%28m/w/d%29",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-8bf2483e39",
+      "type": "Global / Remote",
+      "company": "Yoummday",
+      "role": "(Senior) Full Stack Engineer (m/f/d) Python",
+      "location": "Munich",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/yoummday/senior-full-stack-engineer-python-munich-27971",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Yoummday%20%28Senior%29%20Full%20Stack%20Engineer%20%28m/f/d%29%20Python",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-46d22a213d",
+      "type": "Global / Remote",
+      "company": "NetBird",
+      "role": "Growth Engineer",
+      "location": "Berlin",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/netbird/growth-engineer-berlin-416498",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=NetBird%20Growth%20Engineer",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-4f2b3340f5",
+      "type": "Global / Remote",
+      "company": "NetBird",
+      "role": "Open Source Engineer",
+      "location": "Berlin",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/netbird/open-source-engineer-berlin-81498",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=NetBird%20Open%20Source%20Engineer",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-a7394f0d2d",
+      "type": "Global / Remote",
+      "company": "Clipbook",
+      "role": "Founding Senior Software Engineer (Germany)",
+      "location": "Germany",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/clipbook/founding-senior-software-engineer-germany-berlin-349580",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Clipbook%20Founding%20Senior%20Software%20Engineer%20%28Germany%29",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-6fdd61c6ff",
+      "type": "Global / Remote",
+      "company": "Probatix Health GmbH",
+      "role": "Senior Full-Stack Developer (m/w/d)",
+      "location": "Berlin",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/probatix-health-gmbh/senior-full-stack-developer-berlin-18735",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Probatix%20Health%20GmbH%20Senior%20Full-Stack%20Developer%20%28m/w/d%29",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-0b6a093f91",
+      "type": "Global / Remote",
+      "company": "Coeo",
+      "role": "Senior Consultant (Data Engineer)",
+      "location": "Reading",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/coeo/senior-consultant-data-engineer-reading-195946",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Coeo%20Senior%20Consultant%20%28Data%20Engineer%29",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-cf7641e5c4",
+      "type": "Global / Remote",
+      "company": "Telnyx",
+      "role": "Senior Dataplane Engineer, VPP / DPU (Security Network)",
+      "location": "London",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/telnyx/senior-dataplane-engineer-vpp-dpu-security-network-london-155182",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Telnyx%20Senior%20Dataplane%20Engineer%2C%20VPP%20/%20DPU%20%28Security%20Network%29",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-80c60a97ed",
+      "type": "Global / Remote",
+      "company": "purestorage",
+      "role": "Systems Engineering Manager, UK Government and Public Sector.",
+      "location": "Remote",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/purestorage/remote-systems-engineering-manager-uk-government-and-public-sector-443736",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=purestorage%20Systems%20Engineering%20Manager%2C%20UK%20Government%20and%20Public%20Sector.",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-b960331874",
+      "type": "Global / Remote",
+      "company": "Hargreaves Lansdown",
+      "role": "Database SysOps Engineer",
+      "location": "Bristol",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/hargreaves-lansdown/database-sysops-engineer-bristol-163743",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Hargreaves%20Lansdown%20Database%20SysOps%20Engineer",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-c81ced1449",
+      "type": "Global / Remote",
+      "company": "contentful",
+      "role": "DACH Senior Solution Engineer (f/m/d)",
+      "location": "London",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/contentful/dach-senior-solution-engineer-london-11194",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=contentful%20DACH%20Senior%20Solution%20Engineer%20%28f/m/d%29",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-e530c5523d",
+      "type": "Global / Remote",
+      "company": "Andurilindustries",
+      "role": "Senior Systems Engineer",
+      "location": "Sydney, Australia",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/andurilindustries/senior-systems-engineer-sydney-australia-458903",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Andurilindustries%20Senior%20Systems%20Engineer",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-58dc660e80",
+      "type": "Global / Remote",
+      "company": "Andurilindustries",
+      "role": "Senior Quality Systems Engineer, United Kingdom",
+      "location": "London",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/andurilindustries/senior-quality-systems-engineer-united-kingdom-london-124501",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Andurilindustries%20Senior%20Quality%20Systems%20Engineer%2C%20United%20Kingdom",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-dbb5440630",
+      "type": "Global / Remote",
+      "company": "OnTarget Communications",
+      "role": "Presales Solution Engineer/Architect",
+      "location": "London, Greater London, United Kingdom",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/ontarget-communications/presales-solution-engineer-architect-london-116942",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=OnTarget%20Communications%20Presales%20Solution%20Engineer/Architect",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-74b17b7d2e",
+      "type": "Global / Remote",
+      "company": "Mazehq",
+      "role": "Security Solutions Engineer",
+      "location": "Remote (UK)",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/mazehq/remote-security-solutions-engineer-180435",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Mazehq%20Security%20Solutions%20Engineer",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-ad1906aadb",
+      "type": "Global / Remote",
+      "company": "Square Enix Europe",
+      "role": "Senior Data Engineer",
+      "location": "London, UK",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/square-enix-europe/senior-data-engineer-london-304763",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Square%20Enix%20Europe%20Senior%20Data%20Engineer",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-0974dd09cb",
+      "type": "Global / Remote",
+      "company": "Permutive",
+      "role": "Senior Security Engineer",
+      "location": "London, England",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/permutive/senior-security-engineer-london-364374",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Permutive%20Senior%20Security%20Engineer",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-b97c669afc",
+      "type": "Global / Remote",
+      "company": "Invokore",
+      "role": "Compiler and Tools - Engineer",
+      "location": "Cambridge, UK",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/invokore/compiler-and-tools-engineer-cambridge-330499",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Invokore%20Compiler%20and%20Tools%20-%20Engineer",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-6fb1cdfd65",
+      "type": "Global / Remote",
+      "company": "Invokore",
+      "role": "Digital IC Design - Engineer",
+      "location": "Cambridge, UK",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/invokore/digital-ic-design-engineer-cambridge-320176",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Invokore%20Digital%20IC%20Design%20-%20Engineer",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-36e34993f0",
+      "type": "Global / Remote",
+      "company": "Invokore",
+      "role": "Software - Engineer",
+      "location": "Cambridge, UK",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/invokore/software-engineer-cambridge-457766",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Invokore%20Software%20-%20Engineer",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-c4f2d29d12",
+      "type": "Global / Remote",
+      "company": "Arthur",
+      "role": "Robotics Research Engineer",
+      "location": "London",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/arthur/robotics-research-engineer-london-375581",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Arthur%20Robotics%20Research%20Engineer",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-c74968476d",
+      "type": "Global / Remote",
+      "company": "Navys",
+      "role": "Product Engineer",
+      "location": "London",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/navys/product-engineer-london-39628",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Navys%20Product%20Engineer",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-b02c315015",
+      "type": "Global / Remote",
+      "company": "Navys",
+      "role": "AI Engineer",
+      "location": "London",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/navys/ai-engineer-london-348768",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Navys%20AI%20Engineer",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-fa8b9c327d",
+      "type": "Global / Remote",
+      "company": "veeamsoftware",
+      "role": "Lead Sales Systems Engineer",
+      "location": "Paris",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/veeamsoftware/lead-sales-systems-engineer-paris-10087",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=veeamsoftware%20Lead%20Sales%20Systems%20Engineer",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-4d56576cbb",
+      "type": "Global / Remote",
+      "company": "Akur8",
+      "role": "Product Engineer",
+      "location": "Paris",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/akur8/product-engineer-paris-43108",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Akur8%20Product%20Engineer",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-cf1c16b841",
+      "type": "Global / Remote",
+      "company": "Laboratoires Jerodia",
+      "role": "Business Developer – Pharmacie & Cosmétique (H/F)",
+      "location": "Toulouse",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/laboratoires-jerodia/business-developer-pharmacie-cosmetique-h-f-toulouse-419660",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Laboratoires%20Jerodia%20Business%20Developer%20%E2%80%93%20Pharmacie%20%26%20Cosm%C3%A9tique%20%28H/F%29",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-c23aaff49a",
+      "type": "Global / Remote",
+      "company": "Excelya",
+      "role": "Engineering Project Manager - Clean Utilities & CIP H/F",
+      "location": "Lyon, France",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/excelya/engineering-project-manager-clean-utilities-cip-h-f-lyon-271139",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Excelya%20Engineering%20Project%20Manager%20-%20Clean%20Utilities%20%26%20CIP%20H/F",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-arbeitnow-79c1c29d09",
+      "type": "Global / Remote",
+      "company": "Photoroom",
+      "role": "Senior Backend Engineer - (Django)",
+      "location": "Paris",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/photoroom/senior-backend-engineer-django-paris-369567",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Photoroom%20Senior%20Backend%20Engineer%20-%20%28Django%29",
+      "source": "Arbeitnow",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-remoteok-cf766d202b",
+      "type": "Global / Remote",
+      "company": "NVIDIA",
+      "role": "Cloud Services Software Engineer",
+      "location": "US Only",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-cloud-services-software-engineer-nvidia-1139558",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=NVIDIA%20Cloud%20Services%20Software%20Engineer",
+      "source": "RemoteOK",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-remoteok-976cc4c9f3",
+      "type": "Global / Remote",
+      "company": "Mirantis",
+      "role": "Senior HPC Networking Engineer",
+      "location": "US Only",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-hpc-networking-engineer-mirantis-1139549",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Mirantis%20Senior%20HPC%20Networking%20Engineer",
+      "source": "RemoteOK",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-remoteok-e1ba3c28b1",
+      "type": "Global / Remote",
+      "company": "PDI Technologies",
+      "role": "Senior Director of Engineering, Security Solutions (AI-First)",
+      "location": "US Only",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-director-of-engineering-security-solutions-ai-first-pdi-technologies-1139541",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=PDI%20Technologies%20Senior%20Director%20of%20Engineering%2C%20Security%20Solutions%20%28AI-First%29",
+      "source": "RemoteOK",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-08a83d8fc9",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Sales Engineering Director - Emerging Markets",
+      "location": "Remote - United Arab Emirates",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5300689007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Sales%20Engineering%20Director%20-%20Emerging%20Markets",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-dd9f879b95",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Senior Sales Engineer - Utility and Auto",
+      "location": "Tokyo, JPN",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5159502007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Senior%20Sales%20Engineer%20-%20Utility%20and%20Auto",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-9929651ff6",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Senior Security Automation Engineer, AI & Business Processes",
+      "location": "Remote - USA",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5319126007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Senior%20Security%20Automation%20Engineer%2C%20AI%20%26%20Business%20Processes",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-8d6b14a1b0",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Senior Software Development Engineer",
+      "location": "Bangalore, IND; Mohali, IND",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5298643007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Senior%20Software%20Development%20Engineer",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-zscaler-1471b17ec5",
+      "type": "ATS / Greenhouse",
+      "company": "Zscaler",
+      "role": "Senior Software Engineer - AI Security",
+      "location": "Zagreb, HRV",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5297271007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Senior%20Software%20Engineer%20-%20AI%20Security",
+      "source": "GH-Zscaler",
+      "priorityScore": 50
+    },
+    {
+      "id": "live-gh-razorpay-d6df768f05",
+      "type": "ATS / Greenhouse",
+      "company": "Razorpay",
+      "role": "Senior Software Development Engineer",
+      "location": "Bengaluru",
+      "ctc": "Market / Check JD",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767141005",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Razorpay%20Senior%20Software%20Development%20Engineer",
       "source": "GH-Razorpay",
       "priorityScore": 50
     },
